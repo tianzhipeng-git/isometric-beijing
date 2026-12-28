@@ -1,0 +1,56 @@
+node_modules
+dist/
+.venv*/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.tsbuildinfo
+.dev-errors.jsonl
+.env
+.env.*
+!.env.example
+*.sqlite3-wal
+*.sqlite3-shm
+storage/**/task-locks/
+storage/**/studio-pyramids/
+storage/**/*.lock
+data/scenes/*/art/*/.generate-art.lock
+data/scenes/*/batches/*/logs/
+
+# Local development assets; Git stores code, metadata and hash manifests.
+.local/
+*.bin
+*.blend
+*.db
+*.geojson
+*.jpg
+*.npz
+*.pbf
+*.png
+*.sqlite3
+*.tif
+*.webp
+*.jpeg
+*.tiff
+*.zip
+*.gz
+*.tar
+*.bundle
+*.safetensors
+# Raw GIS inputs stay local regardless of their encoding.
+data/**/raw/
+data/pilot/
+data/imagery/osm-cache/
+data/golden/**/compare.html
+
+
+# Local recipes for lossless image deltas and aliases
+*.png.delta.json
+
+docs/todo.md
+# Phase 1/2 city-wide inference windows & outputs (PNGs, manifest, buffer tile list)
+data/city-coarse/
+data/city-fine/
+# Local LoRA training datasets, checkpoints, and run artifacts
+data/train/

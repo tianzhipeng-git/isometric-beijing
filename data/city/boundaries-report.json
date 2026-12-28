@@ -1,0 +1,1085 @@
+{
+  "status": "validated",
+  "districtCount": 16,
+  "expectedDistrictCount": 16,
+  "names": {
+    "expected": [
+      "东城区",
+      "丰台区",
+      "大兴区",
+      "密云区",
+      "平谷区",
+      "延庆区",
+      "怀柔区",
+      "房山区",
+      "昌平区",
+      "朝阳区",
+      "海淀区",
+      "石景山区",
+      "西城区",
+      "通州区",
+      "门头沟区",
+      "顺义区"
+    ],
+    "actual": [
+      "东城区",
+      "丰台区",
+      "大兴区",
+      "密云区",
+      "平谷区",
+      "延庆区",
+      "怀柔区",
+      "房山区",
+      "昌平区",
+      "朝阳区",
+      "海淀区",
+      "石景山区",
+      "西城区",
+      "通州区",
+      "门头沟区",
+      "顺义区"
+    ],
+    "passed": true
+  },
+  "geometryAssembly": "Explicit outer/inner ways; polygonize_full rejects dangling/cut/invalid rings; no buffer, make_valid or snapping",
+  "areaCrs": "EPSG:32650",
+  "numericalAreaToleranceM2": 1e-06,
+  "districts": [
+    {
+      "id": "osm/relation/2988894",
+      "name": "昌平区",
+      "nameEn": "Changping District",
+      "osmRelationId": 2988894,
+      "osmVersion": 25,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "adminLevel": "6",
+      "areaKm2": 1341.657291147919,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988894.xml",
+      "sourceSha256": "cc2190e94d78737abb5758105cb897129acb494c33bf5435420fd059a481d578",
+      "outer": {
+        "ways": 41,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "admin_centre": 1,
+        "subarea": 20
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            115.838203,
+            40.0352977,
+            116.499938,
+            40.391492
+          ],
+          "areaKm2": 1341.657291147919
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988933",
+      "name": "朝阳区",
+      "nameEn": "Chaoyang District",
+      "osmRelationId": 2988933,
+      "osmVersion": 43,
+      "osmTimestamp": "2026-02-18T13:39:45Z",
+      "adminLevel": "6",
+      "areaKm2": 464.5905678149681,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988933.xml",
+      "sourceSha256": "8778ea061830d4bc5d4fe0588dfd8b01f69cdf9c4f75f8caa56fca7936f71a27",
+      "outer": {
+        "ways": 67,
+        "rings": 2,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 43
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "MultiPolygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.3447169,
+            39.8089821,
+            116.6392727,
+            40.088838
+          ],
+          "areaKm2": 454.38579518563336
+        },
+        {
+          "index": 1,
+          "boundsWgs84": [
+            116.5676343,
+            40.0401315,
+            116.6026647,
+            40.1101399
+          ],
+          "areaKm2": 10.20477262933473
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988895",
+      "name": "大兴区",
+      "nameEn": "Daxing District",
+      "osmRelationId": 2988895,
+      "osmVersion": 23,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "adminLevel": "6",
+      "areaKm2": 1035.483594947501,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988895.xml",
+      "sourceSha256": "f87423a266bddb55240920ec78282e80aa0fdd378a7e6d3ad599ae28d9d7c969",
+      "outer": {
+        "ways": 43,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 23
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.2097452,
+            39.4416113,
+            116.7210572,
+            39.8305511
+          ],
+          "areaKm2": 1035.483594947501
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/288600",
+      "name": "东城区",
+      "nameEn": "Dongcheng District",
+      "osmRelationId": 288600,
+      "osmVersion": 131,
+      "osmTimestamp": "2025-11-06T07:34:30Z",
+      "adminLevel": "6",
+      "areaKm2": 41.88420075382724,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-288600.xml",
+      "sourceSha256": "95aba6ae4ff706f7f933079a8e10f267fd53deb138ee1be477d77f5dc854ac30",
+      "outer": {
+        "ways": 42,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 17
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.3722747,
+            39.8572032,
+            116.4446766,
+            39.9726465
+          ],
+          "areaKm2": 41.88420075382724
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988896",
+      "name": "房山区",
+      "nameEn": "Fangshan District",
+      "osmRelationId": 2988896,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "adminLevel": "6",
+      "areaKm2": 1993.403228334379,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988896.xml",
+      "sourceSha256": "f8a332a733f812e46f184f154afbb2a35993538ebe614d7b821dd525bfe69f50",
+      "outer": {
+        "ways": 33,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "admin_centre": 1,
+        "subarea": 28
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            115.4187509,
+            39.5058351,
+            116.2472566,
+            39.923996
+          ],
+          "areaKm2": 1993.403228334379
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988946",
+      "name": "丰台区",
+      "nameEn": "Fengtai District",
+      "osmRelationId": 2988946,
+      "osmVersion": 37,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "adminLevel": "6",
+      "areaKm2": 305.49200041807336,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988946.xml",
+      "sourceSha256": "a001c9237605074ab525a1221e464edd496b92515af190a15c3379d0bf97b82a",
+      "outer": {
+        "ways": 46,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 26
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.048362,
+            39.7611436,
+            116.461754,
+            39.8956979
+          ],
+          "areaKm2": 305.49200041807336
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/5505984",
+      "name": "海淀区",
+      "nameEn": "Haidian District",
+      "osmRelationId": 5505984,
+      "osmVersion": 32,
+      "osmTimestamp": "2026-02-18T15:03:42Z",
+      "adminLevel": "6",
+      "areaKm2": 430.5164199610189,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-5505984.xml",
+      "sourceSha256": "085ea496c4e5765a375781ee32d53fb0e94b32f41b6aa562634e9201bb5fb742",
+      "outer": {
+        "ways": 52,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 29
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.042541,
+            39.8853083,
+            116.3888261,
+            40.159687
+          ],
+          "areaKm2": 430.5164199610189
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988897",
+      "name": "怀柔区",
+      "nameEn": "Huairou District",
+      "osmRelationId": 2988897,
+      "osmVersion": 21,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "adminLevel": "6",
+      "areaKm2": 2121.039489633618,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988897.xml",
+      "sourceSha256": "5812d81faa84aace878b43d61ddf362e0b66ab3576247bc5b3871300f6ed1095",
+      "outer": {
+        "ways": 35,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "admin_centre": 1,
+        "subarea": 16
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.277696,
+            40.232495,
+            116.880929,
+            41.059236
+          ],
+          "areaKm2": 2121.039489633618
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988898",
+      "name": "门头沟区",
+      "nameEn": "Mentougou District",
+      "osmRelationId": 2988898,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-02-08T06:10:22Z",
+      "adminLevel": "6",
+      "areaKm2": 1447.2114787069083,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988898.xml",
+      "sourceSha256": "ab04db36bf5d357b52c3878b4c9b2afedddbd57f45882be3770e8efd8357fde7",
+      "outer": {
+        "ways": 33,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "subarea": 13,
+        "label": 1
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            115.416849,
+            39.810906,
+            116.169188,
+            40.177509
+          ],
+          "areaKm2": 1447.2114787069083
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988899",
+      "name": "密云区",
+      "nameEn": "Miyun District",
+      "osmRelationId": 2988899,
+      "osmVersion": 26,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "adminLevel": "6",
+      "areaKm2": 2224.206015052196,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988899.xml",
+      "sourceSha256": "0488f456ec07e54d0a2c569b60f90af433dc28e088a7da5589dcfad183d3751d",
+      "outer": {
+        "ways": 29,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 20
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.659767,
+            40.219052,
+            117.508108,
+            40.799709
+          ],
+          "areaKm2": 2224.206015052196
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988900",
+      "name": "平谷区",
+      "nameEn": "Pinggu District",
+      "osmRelationId": 2988900,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-05-18T13:10:39Z",
+      "adminLevel": "6",
+      "areaKm2": 947.2164930417101,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988900.xml",
+      "sourceSha256": "ecc86217c05b73b42b60c09ed52005ddcaa22fe9bf4c1aa49b4d15c8ac258363",
+      "outer": {
+        "ways": 23,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 18
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.923493,
+            40.028351,
+            117.40099,
+            40.376439
+          ],
+          "areaKm2": 947.2164930417101
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/5505985",
+      "name": "石景山区",
+      "nameEn": "Shijingshan District",
+      "osmRelationId": 5505985,
+      "osmVersion": 17,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "adminLevel": "6",
+      "areaKm2": 84.06327659852379,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-5505985.xml",
+      "sourceSha256": "79e9505b8ab2e863711e3839bf99d7032129c71035a5c0550bd994e99345c2e1",
+      "outer": {
+        "ways": 20,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 9
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.1057956,
+            39.8725233,
+            116.253448,
+            39.992283
+          ],
+          "areaKm2": 84.06327659852379
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988901",
+      "name": "顺义区",
+      "nameEn": "Shunyi District",
+      "osmRelationId": 2988901,
+      "osmVersion": 19,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "adminLevel": "6",
+      "areaKm2": 1008.3972864564287,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988901.xml",
+      "sourceSha256": "bd0eda2c8ce6257c6fce2ef25877e9d452aea1f3f288581afb115ed697975f20",
+      "outer": {
+        "ways": 36,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 4,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "admin_centre": 1,
+        "subarea": 24
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.458544,
+            40.0072123,
+            116.980168,
+            40.310063
+          ],
+          "areaKm2": 1008.3972864564287
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988902",
+      "name": "通州区",
+      "nameEn": "Tongzhou District",
+      "osmRelationId": 2988902,
+      "osmVersion": 34,
+      "osmTimestamp": "2026-05-17T23:58:47Z",
+      "adminLevel": "6",
+      "areaKm2": 905.3188567818419,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988902.xml",
+      "sourceSha256": "2ca46075ecadad0ab13584654ed9a9745017011ec3bef0f4eb2b8afbc70ff763",
+      "outer": {
+        "ways": 44,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 22
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.5141293,
+            39.5920527,
+            116.9480272,
+            40.030624
+          ],
+          "areaKm2": 905.3188567818419
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/568660",
+      "name": "西城区",
+      "nameEn": "Xicheng District",
+      "osmRelationId": 568660,
+      "osmVersion": 99,
+      "osmTimestamp": "2025-11-06T07:34:30Z",
+      "adminLevel": "6",
+      "areaKm2": 160.4832623871737,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-568660.xml",
+      "sourceSha256": "ff9342c867e28b6837581c2ddb8fc2c06673eced4fde441fd7b877012d447138",
+      "outer": {
+        "ways": 39,
+        "rings": 3,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 15
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "MultiPolygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            116.3149201,
+            39.8675361,
+            116.3930058,
+            39.9716171
+          ],
+          "areaKm2": 50.538043195503604
+        },
+        {
+          "index": 1,
+          "boundsWgs84": [
+            117.499269,
+            39.1771597,
+            117.6292024,
+            39.2247562
+          ],
+          "areaKm2": 36.96431005360653
+        },
+        {
+          "index": 2,
+          "boundsWgs84": [
+            117.5983616,
+            39.1707096,
+            117.7371243,
+            39.2767956
+          ],
+          "areaKm2": 72.98090913806357
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988903",
+      "name": "延庆区",
+      "nameEn": "Yanqing District",
+      "osmRelationId": 2988903,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "adminLevel": "6",
+      "areaKm2": 1993.8379755260767,
+      "source": "OpenStreetMap",
+      "sourcePath": "data/city/raw/relation-2988903.xml",
+      "sourceSha256": "fb39c66a84dc6d99d571f5c407d2e9903ff6d6bdd2524f95ea76c7c3ef9cd0cc",
+      "outer": {
+        "ways": 23,
+        "rings": 1,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "inner": {
+        "ways": 0,
+        "rings": 0,
+        "cutEdges": 0,
+        "dangles": 0,
+        "invalidRings": 0
+      },
+      "ignoredMembers": {
+        "label": 1,
+        "subarea": 18
+      },
+      "validity": "Valid Geometry",
+      "geometryType": "Polygon",
+      "autoRepaired": false,
+      "components": [
+        {
+          "index": 0,
+          "boundsWgs84": [
+            115.729714,
+            40.264479,
+            116.568904,
+            40.790308
+          ],
+          "areaKm2": 1993.8379755260767
+        }
+      ]
+    }
+  ],
+  "pairwiseOverlaps": [],
+  "noAreaOverlap": true,
+  "cityComparison": {
+    "cityAreaKm2": 16504.80143756211,
+    "districtUnionAreaKm2": 16504.801437562157,
+    "sumDistrictAreaKm2": 16504.801437562164,
+    "outsideCityM2": 0.0,
+    "cityNotCoveredM2": 0.0,
+    "symmetricDifferenceM2": 0.0,
+    "symmetricDifferenceFraction": 0.0,
+    "exactTopologicalMatch": true,
+    "withinNumericalTolerance": true
+  },
+  "membershipSource": {
+    "url": "https://api.openstreetmap.org/api/0.6/relation/912940.json",
+    "sha256": "fb397241e93f4a084218715107d9353482c1366e98451f6764522aad8a730c5c",
+    "accessedAt": "2026-10-25T17:14:31.407569+00:00",
+    "license": "ODbL1.0"
+  },
+  "districtSources": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988894/full",
+      "accessedAt": "2026-10-25T17:18:14.700382+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:14 GMT",
+      "relationId": 2988894,
+      "osmVersion": 25,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "path": "data/city/raw/relation-2988894.xml",
+      "sha256": "cc2190e94d78737abb5758105cb897129acb494c33bf5435420fd059a481d578",
+      "bytes": 629248,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988933/full",
+      "accessedAt": "2026-10-25T17:18:14.594512+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:14 GMT",
+      "relationId": 2988933,
+      "osmVersion": 43,
+      "osmTimestamp": "2026-02-18T13:39:45Z",
+      "path": "data/city/raw/relation-2988933.xml",
+      "sha256": "8778ea061830d4bc5d4fe0588dfd8b01f69cdf9c4f75f8caa56fca7936f71a27",
+      "bytes": 310989,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988895/full",
+      "accessedAt": "2026-10-25T17:18:16.116168+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:15 GMT",
+      "relationId": 2988895,
+      "osmVersion": 23,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "path": "data/city/raw/relation-2988895.xml",
+      "sha256": "f87423a266bddb55240920ec78282e80aa0fdd378a7e6d3ad599ae28d9d7c969",
+      "bytes": 297335,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/288600/full",
+      "accessedAt": "2026-10-25T17:18:16.116373+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:15 GMT",
+      "relationId": 288600,
+      "osmVersion": 131,
+      "osmTimestamp": "2025-11-06T07:34:30Z",
+      "path": "data/city/raw/relation-288600.xml",
+      "sha256": "95aba6ae4ff706f7f933079a8e10f267fd53deb138ee1be477d77f5dc854ac30",
+      "bytes": 140575,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988896/full",
+      "accessedAt": "2026-10-25T17:18:17.744251+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:17 GMT",
+      "relationId": 2988896,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "path": "data/city/raw/relation-2988896.xml",
+      "sha256": "f8a332a733f812e46f184f154afbb2a35993538ebe614d7b821dd525bfe69f50",
+      "bytes": 448910,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988946/full",
+      "accessedAt": "2026-10-25T17:18:17.935834+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:17 GMT",
+      "relationId": 2988946,
+      "osmVersion": 37,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "path": "data/city/raw/relation-2988946.xml",
+      "sha256": "a001c9237605074ab525a1221e464edd496b92515af190a15c3379d0bf97b82a",
+      "bytes": 245522,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5505984/full",
+      "accessedAt": "2026-10-25T17:18:19.235783+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:18 GMT",
+      "relationId": 5505984,
+      "osmVersion": 32,
+      "osmTimestamp": "2026-02-18T15:03:42Z",
+      "path": "data/city/raw/relation-5505984.xml",
+      "sha256": "085ea496c4e5765a375781ee32d53fb0e94b32f41b6aa562634e9201bb5fb742",
+      "bytes": 283546,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988897/full",
+      "accessedAt": "2026-10-25T17:18:19.806695+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:19 GMT",
+      "relationId": 2988897,
+      "osmVersion": 21,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "path": "data/city/raw/relation-2988897.xml",
+      "sha256": "5812d81faa84aace878b43d61ddf362e0b66ab3576247bc5b3871300f6ed1095",
+      "bytes": 1301651,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988898/full",
+      "accessedAt": "2026-10-25T17:18:20.907636+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:20 GMT",
+      "relationId": 2988898,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-02-08T06:10:22Z",
+      "path": "data/city/raw/relation-2988898.xml",
+      "sha256": "ab04db36bf5d357b52c3878b4c9b2afedddbd57f45882be3770e8efd8357fde7",
+      "bytes": 634471,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988899/full",
+      "accessedAt": "2026-10-25T17:18:21.683969+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:21 GMT",
+      "relationId": 2988899,
+      "osmVersion": 26,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "path": "data/city/raw/relation-2988899.xml",
+      "sha256": "0488f456ec07e54d0a2c569b60f90af433dc28e088a7da5589dcfad183d3751d",
+      "bytes": 1172692,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988900/full",
+      "accessedAt": "2026-10-25T17:18:22.569441+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:22 GMT",
+      "relationId": 2988900,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-05-18T13:10:39Z",
+      "path": "data/city/raw/relation-2988900.xml",
+      "sha256": "ecc86217c05b73b42b60c09ed52005ddcaa22fe9bf4c1aa49b4d15c8ac258363",
+      "bytes": 671592,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5505985/full",
+      "accessedAt": "2026-10-25T17:18:22.870801+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:22 GMT",
+      "relationId": 5505985,
+      "osmVersion": 17,
+      "osmTimestamp": "2026-02-07T15:19:25Z",
+      "path": "data/city/raw/relation-5505985.xml",
+      "sha256": "79e9505b8ab2e863711e3839bf99d7032129c71035a5c0550bd994e99345c2e1",
+      "bytes": 101745,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988901/full",
+      "accessedAt": "2026-10-25T17:18:24.091010+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:23 GMT",
+      "relationId": 2988901,
+      "osmVersion": 19,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "path": "data/city/raw/relation-2988901.xml",
+      "sha256": "bd0eda2c8ce6257c6fce2ef25877e9d452aea1f3f288581afb115ed697975f20",
+      "bytes": 378628,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988902/full",
+      "accessedAt": "2026-10-25T17:18:23.686524+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:23 GMT",
+      "relationId": 2988902,
+      "osmVersion": 34,
+      "osmTimestamp": "2026-05-17T23:58:47Z",
+      "path": "data/city/raw/relation-2988902.xml",
+      "sha256": "2ca46075ecadad0ab13584654ed9a9745017011ec3bef0f4eb2b8afbc70ff763",
+      "bytes": 238245,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/568660/full",
+      "accessedAt": "2026-10-25T17:18:25.076862+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:24 GMT",
+      "relationId": 568660,
+      "osmVersion": 99,
+      "osmTimestamp": "2025-11-06T07:34:30Z",
+      "path": "data/city/raw/relation-568660.xml",
+      "sha256": "ff9342c867e28b6837581c2ddb8fc2c06673eced4fde441fd7b877012d447138",
+      "bytes": 122621,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/2988903/full",
+      "accessedAt": "2026-10-25T17:18:25.779466+00:00",
+      "httpDate": "Sun, 25 Oct 2026 17:18:25 GMT",
+      "relationId": 2988903,
+      "osmVersion": 20,
+      "osmTimestamp": "2026-04-29T14:49:08Z",
+      "path": "data/city/raw/relation-2988903.xml",
+      "sha256": "fb39c66a84dc6d99d571f5c407d2e9903ff6d6bdd2524f95ea76c7c3ef9cd0cc",
+      "bytes": 823491,
+      "license": "ODbL 1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "licenseUrl": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "cityBoundarySource": {
+    "path": "data/scenes/site-survey/beijing-boundary-search.json",
+    "sha256": "9b64e7a3dddb487248fd5c4d662ca23ae360b807fe3e5ef28744a431024ead70",
+    "osmRelationId": 912940,
+    "provider": "Nominatim / OpenStreetMap",
+    "accessedAt": null,
+    "note": "Existing snapshot lacks fetch timestamp; do not invent one"
+  },
+  "outputs": {
+    "districts.geojson": {
+      "sha256": "02446b75a789956b31cc01159209db56b560c47ed5b9d7ffa1203bdfbcbac395",
+      "bytes": 2863125
+    },
+    "beijing.geojson": {
+      "sha256": "345ef066917d775329b68ee887ecda2c10557620e81ec92f0e87bcc7943d2b5c",
+      "bytes": 1097901
+    }
+  },
+  "limitations": [
+    "OpenStreetMap administrative boundary snapshots are not a certified legal boundary survey",
+    "OSM API district timestamps and existing Nominatim city snapshot may differ",
+    "All disconnected polygon components are retained; source area need not equal official statistical area",
+    "No geometry repair or boundary substitution is applied"
+  ]
+}

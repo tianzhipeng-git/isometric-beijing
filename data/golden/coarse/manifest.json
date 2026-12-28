@@ -1,0 +1,786 @@
+{
+  "scale": "coarse",
+  "mpp": 12.5,
+  "zoom": 14,
+  "size": 1024,
+  "resampling": "average",
+  "watermark_removed": true,
+  "osm_guided": true,
+  "style_anchor": "c04-west-hills-summer-palace/output.png",
+  "prompt_file": "scripts/dataset/prompts/coarse.txt",
+  "total": 24,
+  "train_count": 20,
+  "val_count": 4,
+  "missing_tile_count": 0,
+  "samples": [
+    {
+      "id": "c01-center-core",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 0,
+      "row": 0,
+      "bounds_32650": [
+        446485.61,
+        4408187.658,
+        459285.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.373647,
+        39.821994,
+        116.524255,
+        39.938028
+      ],
+      "tags": [
+        "historic",
+        "urban-core",
+        "rings"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c01-center-core/input.png",
+      "output": "c01-center-core/output.png",
+      "input_guided": "c01-center-core/input_guided.png",
+      "guide": "c01-center-core/guide.png"
+    },
+    {
+      "id": "c02-west-core",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -1,
+      "row": 0,
+      "bounds_32650": [
+        433685.61,
+        4408187.658,
+        446485.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.223842,
+        39.821092,
+        116.374695,
+        39.937315
+      ],
+      "tags": [
+        "urban-core",
+        "rings",
+        "rail"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c02-west-core/input.png",
+      "output": "c02-west-core/output.png",
+      "input_guided": "c02-west-core/input_guided.png",
+      "guide": "c02-west-core/guide.png"
+    },
+    {
+      "id": "c03-north-olympic",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 0,
+      "row": -1,
+      "bounds_32650": [
+        446485.61,
+        4420987.658,
+        459285.61,
+        4433787.658
+      ],
+      "bbox_wgs84": [
+        116.372592,
+        39.937315,
+        116.523457,
+        40.053349
+      ],
+      "tags": [
+        "parks",
+        "urban",
+        "rings"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c03-north-olympic/input.png",
+      "output": "c03-north-olympic/output.png",
+      "input_guided": "c03-north-olympic/input_guided.png",
+      "guide": "c03-north-olympic/guide.png"
+    },
+    {
+      "id": "c04-west-hills-summer-palace",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -1,
+      "row": -1,
+      "bounds_32650": [
+        433685.61,
+        4420987.658,
+        446485.61,
+        4433787.658
+      ],
+      "bbox_wgs84": [
+        116.222536,
+        39.936409,
+        116.373647,
+        40.052634
+      ],
+      "tags": [
+        "mountain",
+        "lake",
+        "urban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c04-west-hills-summer-palace/input.png",
+      "output": "c04-west-hills-summer-palace/output.png",
+      "input_guided": "c04-west-hills-summer-palace/input_guided.png",
+      "guide": "c04-west-hills-summer-palace/guide.png"
+    },
+    {
+      "id": "c05-chaoyang-east",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 1,
+      "row": 0,
+      "bounds_32650": [
+        459285.61,
+        4408187.658,
+        472085.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.523457,
+        39.822704,
+        116.673819,
+        39.938547
+      ],
+      "tags": [
+        "suburban",
+        "river",
+        "urban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c05-chaoyang-east/input.png",
+      "output": "c05-chaoyang-east/output.png",
+      "input_guided": "c05-chaoyang-east/input_guided.png",
+      "guide": "c05-chaoyang-east/guide.png"
+    },
+    {
+      "id": "c06-tongzhou-subcenter",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 2,
+      "row": 0,
+      "bounds_32650": [
+        472085.61,
+        4408187.658,
+        484885.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.673272,
+        39.823221,
+        116.823387,
+        39.938872
+      ],
+      "tags": [
+        "river",
+        "canal",
+        "suburban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c06-tongzhou-subcenter/input.png",
+      "output": "c06-tongzhou-subcenter/output.png",
+      "input_guided": "c06-tongzhou-subcenter/input_guided.png",
+      "guide": "c06-tongzhou-subcenter/guide.png"
+    },
+    {
+      "id": "c07-yizhuang-industrial",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 0,
+      "row": 1,
+      "bounds_32650": [
+        446485.61,
+        4395387.658,
+        459285.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.374695,
+        39.706671,
+        116.525048,
+        39.822704
+      ],
+      "tags": [
+        "industrial",
+        "highway",
+        "suburban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c07-yizhuang-industrial/input.png",
+      "output": "c07-yizhuang-industrial/output.png",
+      "input_guided": "c07-yizhuang-industrial/input_guided.png",
+      "guide": "c07-yizhuang-industrial/guide.png"
+    },
+    {
+      "id": "c08-fengtai-southwest",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -1,
+      "row": 1,
+      "bounds_32650": [
+        433685.61,
+        4395387.658,
+        446485.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.225141,
+        39.705772,
+        116.375737,
+        39.821994
+      ],
+      "tags": [
+        "urban",
+        "river",
+        "rail"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c08-fengtai-southwest/input.png",
+      "output": "c08-fengtai-southwest/output.png",
+      "input_guided": "c08-fengtai-southwest/input_guided.png",
+      "guide": "c08-fengtai-southwest/guide.png"
+    },
+    {
+      "id": "c09-shijingshan-yongding",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -2,
+      "row": 0,
+      "bounds_32650": [
+        420885.61,
+        4408187.658,
+        433685.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.074045,
+        39.819997,
+        116.225141,
+        39.936409
+      ],
+      "tags": [
+        "industrial",
+        "river",
+        "foothills"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c09-shijingshan-yongding/input.png",
+      "output": "c09-shijingshan-yongding/output.png",
+      "input_guided": "c09-shijingshan-yongding/input_guided.png",
+      "guide": "c09-shijingshan-yongding/guide.png"
+    },
+    {
+      "id": "c10-capital-airport",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 1,
+      "row": -2,
+      "bounds_32650": [
+        459285.61,
+        4433787.658,
+        472085.61,
+        4446587.658
+      ],
+      "bbox_wgs84": [
+        116.521848,
+        40.053349,
+        116.672722,
+        40.169192
+      ],
+      "tags": [
+        "airport",
+        "highway",
+        "suburban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c10-capital-airport/input.png",
+      "output": "c10-capital-airport/output.png",
+      "input_guided": "c10-capital-airport/input_guided.png",
+      "guide": "c10-capital-airport/guide.png"
+    },
+    {
+      "id": "c11-changping-shahe",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -1,
+      "row": -2,
+      "bounds_32650": [
+        433685.61,
+        4433787.658,
+        446485.61,
+        4446587.658
+      ],
+      "bbox_wgs84": [
+        116.221221,
+        40.051724,
+        116.372592,
+        40.16795
+      ],
+      "tags": [
+        "suburban",
+        "reservoir",
+        "farmland"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c11-changping-shahe/input.png",
+      "output": "c11-changping-shahe/output.png",
+      "input_guided": "c11-changping-shahe/input_guided.png",
+      "guide": "c11-changping-shahe/guide.png"
+    },
+    {
+      "id": "c12-shunyi-chaobai",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 2,
+      "row": -2,
+      "bounds_32650": [
+        472085.61,
+        4433787.658,
+        484885.61,
+        4446587.658
+      ],
+      "bbox_wgs84": [
+        116.672169,
+        40.053871,
+        116.822793,
+        40.16952
+      ],
+      "tags": [
+        "river",
+        "farmland",
+        "suburban"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c12-shunyi-chaobai/input.png",
+      "output": "c12-shunyi-chaobai/output.png",
+      "input_guided": "c12-shunyi-chaobai/input_guided.png",
+      "guide": "c12-shunyi-chaobai/guide.png"
+    },
+    {
+      "id": "c13-daxing-farmland",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -1,
+      "row": 2,
+      "bounds_32650": [
+        433685.61,
+        4382587.658,
+        446485.61,
+        4395387.658
+      ],
+      "bbox_wgs84": [
+        116.226433,
+        39.59045,
+        116.376774,
+        39.706671
+      ],
+      "tags": [
+        "farmland",
+        "highway",
+        "town"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c13-daxing-farmland/input.png",
+      "output": "c13-daxing-farmland/output.png",
+      "input_guided": "c13-daxing-farmland/input_guided.png",
+      "guide": "c13-daxing-farmland/guide.png"
+    },
+    {
+      "id": "c14-daxing-airport",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 0,
+      "row": 3,
+      "bounds_32650": [
+        446485.61,
+        4369787.658,
+        459285.61,
+        4382587.658
+      ],
+      "bbox_wgs84": [
+        116.376774,
+        39.476018,
+        116.52662,
+        39.592049
+      ],
+      "tags": [
+        "airport",
+        "farmland",
+        "river"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c14-daxing-airport/input.png",
+      "output": "c14-daxing-airport/output.png",
+      "input_guided": "c14-daxing-airport/input_guided.png",
+      "guide": "c14-daxing-airport/guide.png"
+    },
+    {
+      "id": "c15-fangshan-plain",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -2,
+      "row": 1,
+      "bounds_32650": [
+        420885.61,
+        4395387.658,
+        433685.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.075595,
+        39.704682,
+        116.226433,
+        39.821092
+      ],
+      "tags": [
+        "town",
+        "foothills",
+        "farmland"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c15-fangshan-plain/input.png",
+      "output": "c15-fangshan-plain/output.png",
+      "input_guided": "c15-fangshan-plain/input_guided.png",
+      "guide": "c15-fangshan-plain/guide.png"
+    },
+    {
+      "id": "c16-mentougou-mountains",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -4,
+      "row": -1,
+      "bounds_32650": [
+        395285.61,
+        4420987.658,
+        408085.61,
+        4433787.658
+      ],
+      "bbox_wgs84": [
+        115.772417,
+        39.93253,
+        115.924257,
+        40.049322
+      ],
+      "tags": [
+        "mountain",
+        "valley",
+        "river"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c16-mentougou-mountains/input.png",
+      "output": "c16-mentougou-mountains/output.png",
+      "input_guided": "c16-mentougou-mountains/input_guided.png",
+      "guide": "c16-mentougou-mountains/guide.png"
+    },
+    {
+      "id": "c17-badaling-yanqing",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -3,
+      "row": -4,
+      "bounds_32650": [
+        408085.61,
+        4459387.658,
+        420885.61,
+        4472187.658
+      ],
+      "bbox_wgs84": [
+        115.916951,
+        40.279925,
+        116.069342,
+        40.396538
+      ],
+      "tags": [
+        "mountain",
+        "highway",
+        "valley"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c17-badaling-yanqing/input.png",
+      "output": "c17-badaling-yanqing/output.png",
+      "input_guided": "c17-badaling-yanqing/input_guided.png",
+      "guide": "c17-badaling-yanqing/guide.png"
+    },
+    {
+      "id": "c18-huairou-reservoir",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 1,
+      "row": -4,
+      "bounds_32650": [
+        459285.61,
+        4459387.658,
+        472085.61,
+        4472187.658
+      ],
+      "bbox_wgs84": [
+        116.52022,
+        40.283986,
+        116.671613,
+        40.399828
+      ],
+      "tags": [
+        "reservoir",
+        "mountain",
+        "town"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c18-huairou-reservoir/input.png",
+      "output": "c18-huairou-reservoir/output.png",
+      "input_guided": "c18-huairou-reservoir/input_guided.png",
+      "guide": "c18-huairou-reservoir/guide.png"
+    },
+    {
+      "id": "c19-miyun-reservoir",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 3,
+      "row": -5,
+      "bounds_32650": [
+        484885.61,
+        4472187.658,
+        497685.61,
+        4484987.658
+      ],
+      "bbox_wgs84": [
+        116.821584,
+        40.400158,
+        116.972727,
+        40.515609
+      ],
+      "tags": [
+        "reservoir",
+        "mountain",
+        "water"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c19-miyun-reservoir/input.png",
+      "output": "c19-miyun-reservoir/output.png",
+      "input_guided": "c19-miyun-reservoir/input_guided.png",
+      "guide": "c19-miyun-reservoir/guide.png"
+    },
+    {
+      "id": "c20-pinggu-basin",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 4,
+      "row": -2,
+      "bounds_32650": [
+        497685.61,
+        4433787.658,
+        510485.61,
+        4446587.658
+      ],
+      "bbox_wgs84": [
+        116.972819,
+        40.054268,
+        117.123145,
+        40.169653
+      ],
+      "tags": [
+        "farmland",
+        "foothills",
+        "town"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "c20-pinggu-basin/input.png",
+      "output": "c20-pinggu-basin/output.png",
+      "input_guided": "c20-pinggu-basin/input_guided.png",
+      "guide": "c20-pinggu-basin/guide.png"
+    },
+    {
+      "id": "v01-wangjing-northeast",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 1,
+      "row": -1,
+      "bounds_32650": [
+        459285.61,
+        4420987.658,
+        472085.61,
+        4433787.658
+      ],
+      "bbox_wgs84": [
+        116.522655,
+        39.938028,
+        116.673272,
+        40.053871
+      ],
+      "tags": [
+        "urban",
+        "interchange",
+        "val"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "v01-wangjing-northeast/input.png",
+      "output": "v01-wangjing-northeast/output.png",
+      "input_guided": "v01-wangjing-northeast/input_guided.png",
+      "guide": "v01-wangjing-northeast/guide.png"
+    },
+    {
+      "id": "v02-yanqing-guanting",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": -4,
+      "row": -5,
+      "bounds_32650": [
+        395285.61,
+        4472187.658,
+        408085.61,
+        4484987.658
+      ],
+      "bbox_wgs84": [
+        115.764047,
+        40.393712,
+        115.916951,
+        40.510519
+      ],
+      "tags": [
+        "farmland",
+        "basin",
+        "mountain",
+        "val"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "v02-yanqing-guanting/input.png",
+      "output": "v02-yanqing-guanting/output.png",
+      "input_guided": "v02-yanqing-guanting/input_guided.png",
+      "guide": "v02-yanqing-guanting/guide.png"
+    },
+    {
+      "id": "v03-miyun-east-hills",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 4,
+      "row": -5,
+      "bounds_32650": [
+        497685.61,
+        4472187.658,
+        510485.61,
+        4484987.658
+      ],
+      "bbox_wgs84": [
+        116.97268,
+        40.40023,
+        117.123776,
+        40.515609
+      ],
+      "tags": [
+        "mountain",
+        "valley",
+        "val"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "v03-miyun-east-hills/input.png",
+      "output": "v03-miyun-east-hills/output.png",
+      "input_guided": "v03-miyun-east-hills/input_guided.png",
+      "guide": "v03-miyun-east-hills/guide.png"
+    },
+    {
+      "id": "v04-tongzhou-south-farmland",
+      "scale": "coarse",
+      "mpp": 12.5,
+      "zoom": 14,
+      "size": 1024,
+      "col": 2,
+      "row": 1,
+      "bounds_32650": [
+        472085.61,
+        4395387.658,
+        484885.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.673819,
+        39.707893,
+        116.823681,
+        39.823545
+      ],
+      "tags": [
+        "farmland",
+        "canal",
+        "val"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "v04-tongzhou-south-farmland/input.png",
+      "output": "v04-tongzhou-south-farmland/output.png",
+      "input_guided": "v04-tongzhou-south-farmland/input_guided.png",
+      "guide": "v04-tongzhou-south-farmland/guide.png"
+    }
+  ]
+}

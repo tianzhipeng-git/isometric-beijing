@@ -1,0 +1,593 @@
+/* ==========================================================================
+   CLOUD WINGS · 云端飞翼 — Pixel-Arcade Design System
+   Warm vermilion, glazed gold, jade-turquoise, midnight lacquer.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* Core Lacquer & Ink Surfaces */
+  --bg-lacquer: #121622;
+  --bg-lacquer-deep: #0b0e17;
+  --bg-lacquer-panel: rgba(18, 22, 34, 0.9);
+  --bg-lacquer-card: rgba(24, 30, 46, 0.94);
+  --bg-lacquer-glass: rgba(16, 20, 32, 0.78);
+  --ink-border: #0a0c12;
+  --ink-line: rgba(243, 199, 94, 0.28);
+  --ink-line-strong: rgba(243, 199, 94, 0.62);
+
+  /* Arcade Palette Accents */
+  --vermilion: #c93b2b;
+  --vermilion-bright: #e65540;
+  --vermilion-dark: #85251a;
+  --gold: #d49638;
+  --gold-bright: #f3c75e;
+  --gold-dark: #8e5e1c;
+  --jade: #18c4b0;
+  --jade-bright: #5de8d6;
+  --jade-dark: #0e7c70;
+  --sky-cyan: #42e3f5;
+
+  /* Typography Ink */
+  --text-ivory: #f6efe0;
+  --text-stone: #cfc4ac;
+  --text-muted: #938b7d;
+  --paper-cream: #f4ead2;
+
+  /* Typography Stacks */
+  --font-display: 'PingFang SC', 'Noto Sans SC', 'Hiragino Sans GB', 'Microsoft YaHei', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SFMono-Regular', ui-monospace, 'Cascadia Mono', Menlo, monospace;
+
+  /* Crisp Pixel Arcade Radii & Shadows */
+  --radius-px: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --shadow-pixel: 0 4px 0 rgba(8, 10, 16, 0.85), 0 12px 28px rgba(6, 8, 14, 0.55);
+  --shadow-btn: 0 3px 0 rgba(8, 10, 16, 0.92);
+  --shadow-gold-glow: 0 0 0 1px rgba(243, 199, 94, 0.45), 0 8px 24px rgba(212, 150, 56, 0.25);
+
+  /* Safe Area Insets & Dynamic Viewport */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --app-w: 100vw;
+  --app-h: 100dvh;
+
+  /* Motion */
+  --ease-arcade: cubic-bezier(0.2, 0.9, 0.25, 1.15);
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-display);
+  color: var(--text-ivory);
+  background: var(--bg-lacquer-deep);
+  -webkit-font-smoothing: antialiased;
+}
+
+.sky-app-root {
+  position: relative;
+  width: var(--app-w, 100vw);
+  height: var(--app-h, 100vh);
+  height: var(--app-h, 100dvh);
+  overflow: hidden;
+  background: var(--bg-lacquer-deep);
+}
+
+.sky-game-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* Tabular Numbers for Arcade Telemetry */
+.mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Lacquer Panel Surface */
+.lacquer-panel {
+  background:
+    linear-gradient(180deg, rgba(255, 245, 220, 0.04) 0%, rgba(255, 245, 220, 0) 40%),
+    var(--bg-lacquer-panel);
+  border: 2px solid var(--ink-line-strong);
+  box-shadow:
+    inset 0 0 0 1px rgba(10, 12, 18, 0.85),
+    inset 0 1px 0 rgba(255, 232, 178, 0.2),
+    var(--shadow-pixel);
+  border-radius: var(--radius-sm);
+  backdrop-filter: blur(8px);
+}
+
+.lacquer-pill {
+  background: var(--bg-lacquer-glass);
+  border: 1.5px solid var(--ink-line);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 238, 196, 0.14),
+    0 3px 0 rgba(8, 10, 16, 0.72);
+  border-radius: var(--radius-px);
+  backdrop-filter: blur(6px);
+}
+
+/* Tactile Arcade Buttons */
+.arcade-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  color: var(--text-ivory);
+  background: linear-gradient(180deg, #273049 0%, #1a2033 100%);
+  border: 2px solid var(--ink-line-strong);
+  border-radius: var(--radius-px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 240, 200, 0.2),
+    var(--shadow-btn);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, filter 0.15s ease;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .arcade-btn {
+    transition:
+      transform 0.14s var(--ease-arcade),
+      box-shadow 0.14s ease,
+      background-color 0.15s ease,
+      border-color 0.15s ease,
+      filter 0.15s ease;
+  }
+
+  .arcade-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    filter: brightness(1.08);
+    border-color: var(--gold-bright);
+  }
+
+  .arcade-btn:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 rgba(8, 10, 16, 0.92);
+  }
+}
+
+.arcade-btn:hover:not(:disabled) {
+  filter: brightness(1.08);
+  border-color: var(--gold-bright);
+}
+
+.arcade-btn:focus-visible,
+.icon-btn:focus-visible,
+.mode-card:focus-visible,
+.draft-card:focus-visible,
+.hangar-card:focus-visible,
+.filter-chip:focus-visible {
+  outline: 2.5px solid var(--jade-bright);
+  outline-offset: 3px;
+}
+
+.arcade-btn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+
+.arcade-btn--primary {
+  color: #fffaf0;
+  background: linear-gradient(180deg, var(--vermilion-bright) 0%, var(--vermilion) 56%, var(--vermilion-dark) 100%);
+  border-color: var(--gold-bright);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 184, 0.45),
+    0 4px 0 #4d130c,
+    0 10px 24px rgba(201, 59, 43, 0.36);
+}
+
+.arcade-btn--gold {
+  color: #1a1207;
+  background: linear-gradient(180deg, #fae094 0%, var(--gold-bright) 50%, var(--gold) 100%);
+  border-color: #fff0c2;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.65),
+    0 4px 0 #5f3c0d,
+    0 10px 22px rgba(212, 150, 56, 0.32);
+}
+
+.arcade-btn--jade {
+  color: #06211d;
+  background: linear-gradient(180deg, #74f2e1 0%, var(--jade) 62%, var(--jade-dark) 100%);
+  border-color: #c2fff7;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.5),
+    0 4px 0 #07443d;
+}
+
+.arcade-btn--ghost {
+  background: rgba(18, 22, 34, 0.72);
+  border-color: rgba(243, 199, 94, 0.36);
+}
+
+.arcade-btn--sm {
+  padding: 6px 11px;
+  font-size: 12px;
+  gap: 6px;
+}
+
+.arcade-btn--lg {
+  padding: 13px 28px;
+  font-size: 17px;
+  letter-spacing: 0.06em;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  color: var(--text-ivory);
+  background: rgba(18, 22, 34, 0.84);
+  border: 1.5px solid var(--ink-line-strong);
+  border-radius: var(--radius-px);
+  box-shadow: 0 3px 0 rgba(8, 10, 16, 0.85);
+  cursor: pointer;
+  transition: background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.icon-btn:hover {
+  border-color: var(--gold-bright);
+  background: rgba(34, 42, 62, 0.94);
+}
+
+.icon-btn--active {
+  border-color: var(--jade-bright);
+  color: var(--jade-bright);
+}
+
+/* Keycap Badge */
+.keycap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 21px;
+  padding: 0 6px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--gold-bright);
+  background: #171c2b;
+  border: 1px solid rgba(243, 199, 94, 0.5);
+  border-bottom-width: 3px;
+  border-radius: 3px;
+  line-height: 1;
+}
+
+/* Vermilion Chinese Seal Stamp (印) */
+.seal-stamp {
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 2px;
+  font-family: 'STKaiti', 'KaiTi', 'Songti SC', 'Noto Serif SC', serif;
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 1.05;
+  letter-spacing: 0.04em;
+  color: #d63526;
+  background: rgba(201, 59, 43, 0.12);
+  border: 2.5px solid #d63526;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 1px rgba(214, 53, 38, 0.35);
+  transform: rotate(-4deg);
+  flex-shrink: 0;
+}
+
+.seal-stamp--solid {
+  color: #fff4e4;
+  background: #c43022;
+  border-color: #f3c75e;
+  box-shadow: 0 2px 0 #5b140d;
+}
+
+.seal-stamp--muted {
+  color: rgba(147, 139, 125, 0.45);
+  background: rgba(255, 255, 255, 0.03);
+  border: 2px dashed rgba(147, 139, 125, 0.32);
+  box-shadow: none;
+  transform: none;
+}
+
+/* ==========================================================================
+   Native <dialog> Modal & Top-Layer Animations (Modern Web Guidance)
+   ========================================================================== */
+
+dialog.arcade-dialog {
+  margin: auto;
+  padding: 0;
+  width: min(92vw, var(--dialog-max-w, 760px));
+  max-height: min(90dvh, 840px);
+  color: var(--text-ivory);
+  background:
+    radial-gradient(circle at top right, rgba(212, 150, 56, 0.12), transparent 52%),
+    linear-gradient(180deg, #1b2234 0%, #121622 100%);
+  border: 2px solid var(--gold);
+  border-radius: var(--radius-sm);
+  box-shadow:
+    inset 0 0 0 2px #0b0e17,
+    inset 0 1px 0 rgba(243, 199, 94, 0.36),
+    0 18px 50px rgba(4, 6, 12, 0.78);
+  overflow: hidden;
+
+  opacity: 0;
+  transition-property: opacity, transform, display, overlay;
+  transition-duration: 0.22s;
+  transition-timing-function: var(--ease-snappy);
+  transition-behavior: allow-discrete;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.arcade-dialog {
+    transform: translateY(10px) scale(0.97);
+  }
+}
+
+dialog.arcade-dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog.arcade-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.arcade-dialog[open] {
+    transform: translateY(0) scale(1);
+  }
+}
+
+@starting-style {
+  dialog.arcade-dialog[open] {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @starting-style {
+    dialog.arcade-dialog[open] {
+      transform: translateY(12px) scale(0.96);
+    }
+  }
+}
+
+dialog.arcade-dialog::backdrop {
+  background-color: rgba(8, 10, 18, 0);
+  overflow: hidden;
+  overscroll-behavior: contain;
+  transition-property: background-color, display, overlay;
+  transition-duration: 0.22s;
+  transition-timing-function: ease-out;
+  transition-behavior: allow-discrete;
+}
+
+dialog.arcade-dialog[open]::backdrop {
+  background-color: rgba(8, 10, 18, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+@starting-style {
+  dialog.arcade-dialog[open]::backdrop {
+    background-color: rgba(8, 10, 18, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  dialog.arcade-dialog,
+  dialog.arcade-dialog::backdrop {
+    transition-duration: 0.08s;
+  }
+}
+
+.arcade-dialog__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+  background: linear-gradient(90deg, rgba(201, 59, 43, 0.26) 0%, rgba(212, 150, 56, 0.14) 55%, rgba(24, 196, 176, 0.1) 100%);
+  border-bottom: 1.5px solid rgba(243, 199, 94, 0.34);
+  flex-shrink: 0;
+}
+
+.arcade-dialog__title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.arcade-dialog__title {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--gold-bright);
+  text-shadow: 0 2px 0 rgba(10, 12, 18, 0.8);
+}
+
+.arcade-dialog__subtitle {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--text-stone);
+}
+
+.arcade-dialog__body {
+  padding: 16px 18px 18px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+  -webkit-overflow-scrolling: touch;
+  flex: 1 1 auto;
+}
+
+.arcade-dialog__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 12px 18px;
+  border-top: 1px solid rgba(243, 199, 94, 0.2);
+  background: rgba(11, 14, 23, 0.65);
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Custom Scrollbars (Standard scrollbar-color/width + WebKit fallback)
+   ========================================================================== */
+
+.lacquer-scroll {
+  --scrollbar-thumb: rgba(212, 150, 56, 0.62);
+  --scrollbar-track: rgba(11, 14, 23, 0.55);
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+@supports not (scrollbar-color: auto) {
+  .lacquer-scroll {
+    scrollbar-width: auto;
+  }
+
+  .lacquer-scroll::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  .lacquer-scroll::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 4px;
+  }
+
+  .lacquer-scroll::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+}
+
+/* ==========================================================================
+   Native Range Slider (Brand-Consistent, Accessible, Cross-Browser)
+   ========================================================================== */
+
+input[type='range'].arcade-slider {
+  --slider-track-size: 8px;
+  --slider-thumb-size: 18px;
+  --slider-track-radius: 3px;
+  --slider-thumb-radius: 3px;
+  --slider-track-color: #29324a;
+  --slider-fill-color: var(--gold-bright);
+  --slider-thumb-color: var(--vermilion-bright);
+  --slider-direction: to right;
+
+  --attr-min: attr(min type(<number>), 0);
+  --attr-max: attr(max type(<number>), 100);
+  --control-value: attr(value type(<number>), 50);
+  --slider-progress: calc(progress(var(--control-value), var(--attr-min), var(--attr-max)) * 100%);
+
+  appearance: none;
+  inline-size: 100%;
+  block-size: 28px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+@supports not (opacity: progress(1, 0, 100)) {
+  input[type='range'].arcade-slider {
+    --slider-progress: calc(
+      (var(--control-value) - var(--attr-min)) /
+      (var(--attr-max) - var(--attr-min)) * 100%
+    );
+  }
+}
+
+input[type='range'].arcade-slider:focus-visible {
+  outline: 2px solid var(--jade-bright);
+  outline-offset: 4px;
+}
+
+input[type='range'].arcade-slider::-webkit-slider-runnable-track {
+  block-size: var(--slider-track-size);
+  border: 1px solid rgba(243, 199, 94, 0.35);
+  border-radius: var(--slider-track-radius);
+  background: linear-gradient(
+    var(--slider-direction),
+    var(--slider-fill-color) var(--slider-progress),
+    var(--slider-track-color) var(--slider-progress)
+  );
+}
+
+input[type='range'].arcade-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  margin-block-start: calc((var(--slider-track-size) - var(--slider-thumb-size)) / 2 - 1px);
+  border: 2px solid #fff3cf;
+  border-radius: var(--slider-thumb-radius);
+  background: var(--slider-thumb-color);
+  box-shadow: 0 2px 0 rgba(8, 10, 16, 0.9);
+}
+
+input[type='range'].arcade-slider::-moz-range-track {
+  block-size: var(--slider-track-size);
+  border: 1px solid rgba(243, 199, 94, 0.35);
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-track-color);
+}
+
+input[type='range'].arcade-slider::-moz-range-progress {
+  block-size: var(--slider-track-size);
+  border-radius: var(--slider-track-radius);
+  background: var(--slider-fill-color);
+}
+
+input[type='range'].arcade-slider::-moz-range-thumb {
+  inline-size: var(--slider-thumb-size);
+  block-size: var(--slider-thumb-size);
+  border: 2px solid #fff3cf;
+  border-radius: var(--slider-thumb-radius);
+  background: var(--slider-thumb-color);
+  box-shadow: 0 2px 0 rgba(8, 10, 16, 0.9);
+}
+
+/* Shared Subtle Keyframes */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.65; }
+}
+
+@keyframes pop-in {
+  0% {
+    opacity: 0;
+    transform: translateY(-8px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

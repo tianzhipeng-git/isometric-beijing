@@ -1,0 +1,33 @@
+{
+  "id": "beijing-core-v1",
+  "version": 1,
+  "name": "故宫—景山—北海",
+  "crs": "EPSG:32650",
+  "geographicCrs": "EPSG:4326",
+  "verticalDatum": null,
+  "projection": "orthographic-north-up",
+  "orientation": {
+    "northUp": true,
+    "rotationDegrees": 0
+  },
+  "width": 2048,
+  "height": 2048,
+  "metersPerPixel": 1.5625,
+  "bounds": {
+    "minX": 446485.609853025,
+    "minY": 4417787.65754997,
+    "maxX": 449685.609853025,
+    "maxY": 4420987.65754997
+  },
+  "origin": {
+    "x": 446485.609853025,
+    "y": 4420987.65754997
+  },
+  "center": {
+    "longitude": 116.3925,
+    "latitude": 39.923
+  },
+  "reference": "/data/reference.png",
+  "status": "structural-reference-unreviewed",
+  "notes": "OSM二维结构底稿；高程未校准，不是三维场景或已验收像素美术。"
+}

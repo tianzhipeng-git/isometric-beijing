@@ -1,0 +1,37 @@
+{
+  "sceneId": "beijing-overview-25m-v1",
+  "version": "version-7cfd3456b8ed",
+  "candidate": "candidate-119",
+  "candidateReviewStatus": "approved",
+  "sourceSha256": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+  "name": "全市制作进度 · 试制图覆盖100.00%",
+  "status": "pending",
+  "dzi_url": "/scenes/beijing-overview-25m-v1/previews/candidate-119/map.dzi",
+  "bounds": [
+    0,
+    0,
+    9216,
+    9216
+  ],
+  "sourceWidth": 9216,
+  "sourceHeight": 9216,
+  "artCoverageFraction": 1.0,
+  "artCoveragePixels": 26407703,
+  "scopePixels": 26407703,
+  "notes": "已接入区域为待验收试制图，其余显示真实地理参考；比例按北京真实边界计算，不是正式发布面积。",
+  "detailRegions": [
+    {
+      "id": "core-version-267cabd7dd2d",
+      "bounds": [
+        4096.0,
+        5120.0,
+        128.0,
+        128.0
+      ],
+      "sourceWidth": 2048,
+      "sourceHeight": 2048,
+      "dzi_url": "/releases/release-2cfd752779ac/map.dzi",
+      "maxZoom": 2
+    }
+  ]
+}

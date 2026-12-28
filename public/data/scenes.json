@@ -1,0 +1,16 @@
+{
+  "defaultSceneId": "beijing-coarse-v2",
+  "scenes": [
+    {
+      "id": "beijing-coarse-v2",
+      "name": "北京全市（12.5 m/px 基底）",
+      "category": "city-overview",
+      "status": "ready",
+      "sceneUrl": "/scenes/beijing-coarse-v2/scene.json",
+      "placesUrl": "/scenes/beijing-coarse-v2/places.json",
+      "referenceDziUrl": "/scenes/beijing-coarse-v2/reference.dzi",
+      "publishedManifestUrl": "/scenes/beijing-coarse-v2/published.json",
+      "previewManifestUrl": "/scenes/beijing-coarse-v2/preview.json"
+    }
+  ]
+}

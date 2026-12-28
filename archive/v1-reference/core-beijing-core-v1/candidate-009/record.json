@@ -1,0 +1,74 @@
+{
+  "id": "candidate-009",
+  "tool": "built-in ImageGen",
+  "modelId": null,
+  "status": "approved",
+  "sceneId": "beijing-core-v1",
+  "taskId": "task-bc2cb959218e",
+  "inputVersion": "version-202dc23ecd31",
+  "rect": [
+    1024,
+    0,
+    1024,
+    512
+  ],
+  "window": [
+    1024,
+    0,
+    1024,
+    1024
+  ],
+  "promptFile": "data/art/candidate-009/prompt.txt",
+  "inputSha256": "f146cdad512bdf729b77a7fa834759877d00c3de0357a0d345af704bdc118946",
+  "cashCost": null,
+  "humanMinutes": null,
+  "costNote": "Billing unavailable; unknown is not zero.",
+  "preparedAt": "2026-10-25T16:43:11.327869+00:00",
+  "versionId": "version-267cabd7dd2d",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "importSize": [
+    1024,
+    1024
+  ],
+  "outputSha256": "757aa146cd835b7d8856d749d5f46597a67ebea02505f57951b72db0df8dc15f",
+  "importSha256": "8167e04a5168c0854980f66e25c7c7ec6055433463968be4c3b983f2fb32e0bf",
+  "masterSha256": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb",
+  "transform": {
+    "engine": "libvips",
+    "kernel": "nearest",
+    "scale": 0.8165869218500797
+  },
+  "outsideRectUnchanged": true,
+  "changedBounds": [
+    1024,
+    0,
+    2048,
+    512
+  ],
+  "importedAt": "2026-10-25T16:44:25.166278+00:00",
+  "referencedImages": [
+    {
+      "path": "data/art/candidate-009/input-template.png",
+      "role": "edit target: structure plus frozen accepted context",
+      "sha256": "f146cdad512bdf729b77a7fa834759877d00c3de0357a0d345af704bdc118946"
+    },
+    {
+      "path": "data/art/candidate-008/window.png",
+      "role": "western neighboring style/context reference",
+      "sha256": "8d992dd0eac82436f62e6c8377c0be01b9b5964ec1add2fea255206a9837cb3d"
+    }
+  ],
+  "observedToolSeconds": 44.0,
+  "timingScope": "Observed built-in ImageGen tool call wall time only; excludes preparation/review and is not billed compute time.",
+  "promptSha256": "1cdd44f861558719ab22fa5ec85a08d33cf6bfacc4854dae28556cb4018e1003",
+  "review": {
+    "reviewer": "Codex",
+    "notes": "完整4×4连续试制母版审核：用户认可首块风格并接受建筑细节简化；续画增强立体感。独立视觉检查全部24段边界与9个交点，未发现重大断路、截楼、重复大地标或明显色带。真实资产链校验通过，故宫首块未变。覆盖仅限10.24平方公里样区，不是全北京或测绘级复原。",
+    "releaseEligible": true,
+    "releaseNote": "样区33项依赖复验已登记，完整覆盖，已发布可回退本地版本"
+  },
+  "releaseId": "release-2cfd752779ac"
+}

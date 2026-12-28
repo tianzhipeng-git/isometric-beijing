@@ -1,0 +1,40 @@
+{
+  "source": "Geovis Earth 影像图2025",
+  "service": "https://api.open.geovisearth.com/pj/base/v1/2025/{z}/{x}/{y}",
+  "documentation": "https://open.geovisearth.com/support/document?docId=1001004",
+  "accessedAt": "2026-10-27T15:28:56.441311+00:00",
+  "zoom": 18,
+  "crs": "EPSG:3857 (Web Mercator), XYZ scheme, tmsIds=w",
+  "requestedBboxWgs84": {
+    "west": 116.383,
+    "south": 39.904,
+    "east": 116.413,
+    "north": 39.93
+  },
+  "mosaicBoundsWgs84": {
+    "west": 116.38229370117188,
+    "east": 116.41387939453125,
+    "north": 39.930800820752765,
+    "south": 39.903415595134085
+  },
+  "tileRange": {
+    "x0": 215819,
+    "x1": 215841,
+    "y0": 99308,
+    "y1": 99333,
+    "cols": 23,
+    "rows": 26,
+    "total": 598,
+    "downloadedThisRun": 598
+  },
+  "image": {
+    "width": 5888,
+    "height": 6656,
+    "metersPerPixelAtCenter": 0.4580092308612589
+  },
+  "files": {
+    "png": "geovis-palace-z18.png",
+    "jpg": "geovis-palace-z18.jpg"
+  },
+  "notes": "Local research preview; not a formal map asset. Tiles are Web Mercator and not reprojected to the project UTM scenes. Imagery dates vary by tile."
+}

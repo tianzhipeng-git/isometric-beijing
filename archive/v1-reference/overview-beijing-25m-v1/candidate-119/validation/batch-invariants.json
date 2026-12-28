@@ -1,0 +1,589 @@
+{
+  "verifiedAt": "2026-10-27T11:36:32.672717+00:00",
+  "status": "passed",
+  "selection": {
+    "scene": "beijing-overview-25m-v1",
+    "candidate": "candidate-119"
+  },
+  "scope": "Asset provenance, database binding and pixel invariants only; not art/geometry approval or city coverage acceptance",
+  "databaseAccess": "SQLite URI mode=ro, PRAGMA query_only=ON, snapshot transaction; no Production instance",
+  "summary": {
+    "recordCount": 1,
+    "importedAssetChainsPassed": 1,
+    "queuedOrIncompleteCandidates": 0,
+    "failedChecksOrGroups": 0,
+    "skippedPreviewGroups": 1,
+    "allGenerationChecksComplete": true
+  },
+  "candidates": [
+    {
+      "sceneId": "beijing-overview-25m-v1",
+      "candidate": "candidate-119",
+      "checks": [
+        {
+          "name": "scene directory identity",
+          "passed": true,
+          "actual": "beijing-overview-25m-v1",
+          "expected": "beijing-overview-25m-v1"
+        },
+        {
+          "name": "scene configuration identity",
+          "passed": true,
+          "actual": "beijing-overview-25m-v1",
+          "expected": "beijing-overview-25m-v1"
+        },
+        {
+          "name": "candidate directory identity",
+          "passed": true,
+          "actual": "candidate-119",
+          "expected": "candidate-119"
+        },
+        {
+          "name": "database scene count",
+          "passed": true,
+          "actual": 1,
+          "expected": 1
+        },
+        {
+          "name": "database scene configuration",
+          "passed": true,
+          "actual": {
+            "id": "beijing-overview-25m-v1",
+            "version": 1,
+            "name": "北京16区 · 25米概览底稿",
+            "category": "overview",
+            "crs": "EPSG:32650",
+            "geographicCrs": "EPSG:4326",
+            "verticalDatum": null,
+            "projection": "orthographic-north-up",
+            "orientation": {
+              "northUp": true,
+              "rotationDegrees": 0
+            },
+            "width": 9216,
+            "height": 9216,
+            "metersPerPixel": 25,
+            "bounds": {
+              "minX": 344085.609853025,
+              "minY": 4318587.65754997,
+              "maxX": 574485.6098530251,
+              "maxY": 4548987.65754997
+            },
+            "origin": {
+              "x": 344085.609853025,
+              "y": 4548987.65754997
+            },
+            "center": {
+              "longitude": 116.52265488434905,
+              "latitude": 40.05334949301469
+            },
+            "reference": "reference/combined.png",
+            "status": "reference-only",
+            "scaleRelation": {
+              "coreSceneId": "beijing-core-v1",
+              "corePixelsPerPixel": 16,
+              "coreOriginInImage": [
+                4096.0,
+                5120.0
+              ]
+            },
+            "coverageMask": "reference/city-mask.png",
+            "notes": "Full rectangular GIS context; actual Beijing production scope uses the retained OSM polygon, including disconnected components. No artwork coverage.",
+            "coverageMaskSha256": "9ed2eee8b97012255c6cdb28ab833790170da0f56c9f823c631114e239687ba2"
+          },
+          "expected": {
+            "id": "beijing-overview-25m-v1",
+            "version": 1,
+            "name": "北京16区 · 25米概览底稿",
+            "category": "overview",
+            "crs": "EPSG:32650",
+            "geographicCrs": "EPSG:4326",
+            "verticalDatum": null,
+            "projection": "orthographic-north-up",
+            "orientation": {
+              "northUp": true,
+              "rotationDegrees": 0
+            },
+            "width": 9216,
+            "height": 9216,
+            "metersPerPixel": 25,
+            "bounds": {
+              "minX": 344085.609853025,
+              "minY": 4318587.65754997,
+              "maxX": 574485.6098530251,
+              "maxY": 4548987.65754997
+            },
+            "origin": {
+              "x": 344085.609853025,
+              "y": 4548987.65754997
+            },
+            "center": {
+              "longitude": 116.52265488434905,
+              "latitude": 40.05334949301469
+            },
+            "reference": "reference/combined.png",
+            "status": "reference-only",
+            "scaleRelation": {
+              "coreSceneId": "beijing-core-v1",
+              "corePixelsPerPixel": 16,
+              "coreOriginInImage": [
+                4096.0,
+                5120.0
+              ]
+            },
+            "coverageMask": "reference/city-mask.png",
+            "notes": "Full rectangular GIS context; actual Beijing production scope uses the retained OSM polygon, including disconnected components. No artwork coverage.",
+            "coverageMaskSha256": "9ed2eee8b97012255c6cdb28ab833790170da0f56c9f823c631114e239687ba2"
+          }
+        },
+        {
+          "name": "task input-version binding",
+          "passed": true,
+          "actual": "version-89359d755bc8",
+          "expected": "version-89359d755bc8"
+        },
+        {
+          "name": "task rect binding",
+          "passed": true,
+          "actual": [
+            8192,
+            7680,
+            1024,
+            1024
+          ],
+          "expected": [
+            8192,
+            7680,
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "task window binding",
+          "passed": true,
+          "actual": [
+            8192,
+            7680,
+            1024,
+            1024
+          ],
+          "expected": [
+            8192,
+            7680,
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "task prompt binding",
+          "passed": true,
+          "actual": "Continue the accepted Beijing 25 metres-per-pixel pixel atlas. \n\nImage 1 is the exact registered 1024x1024 window, north up. The masked area (window x=0..1023, y=0..1023) is still unpainted real geographic reference; everything outside the mask is accepted artwork and must stay identical.\nImage 2 is the registered road/river guide: RED lines are mapped roads, BLUE lines are mapped rivers and water, YELLOW dots are real source intersections and not new features. Image 3 is the binary edit mask: white may change, black stays identical.\n\nDraw only the white mask area as finished artwork in the exact style of the accepted context: muted olive and yellow-green fields, dark green tree lines, restrained beige/gray/brick roofs, soft cream roads of matching width, and fine crisp pixel grain. Do not brighten the ground, do not add glare, reflections, sparkles, waves or foam, and do not lay down a flat wash or blur.\n\nNo accepted art touches this rectangle, so there is no seam to match; keep every mapped feature inside the masked area.\n\nSource control vertices are not all intersections; keep mapped positions and footprint scale fixed.\nSource control vertices: R1 津汉线 (road, window 524,505); R2 长深高速 (road, window 560,531); R3 长深高速 (road, window 514,602); R4 长深高速 (road, window 559,532); R5 津汉复线 (road, window 518,610); R6 津汉复线 (road, window 543,625).\nRivers and water stay muted blue-green and slightly above the surrounding land in blue; do not paint vivid electric blue and do not add a pale outline along the banks.\nThe source DSM is about -1.9 to 4.2 metres: keep the terrain consistent with that range and do not invent a mountain ridge.\n\nAdditional requirements (within the frozen geography and mask constraints):\n加强建筑、山体和植被的体积、层次与阴影，保持现有像素风格。合并同一1024像素窗口内所有尚未绘制的市域像素，保留已画区域和范围外内容。道路水系差异不大及细微未对齐均接受现状；保留主要河流的水体属性、主干道路及地标的大体位置与数量。使用内置图像生成工具。连续生成整组后统一目视检查，生产中不逐块打开参考图或成图。 对与主图分离的市域片区，按冻结GIS参考与二值市域蒙版同样绘制，沿用统一像素风格，不扩展到市域以外。\n\nProhibit: text, labels, numbers, coordinate grid, border, legend, arrow, watermark or any UI; an invented airport, railway, stadium, extra lake, mountain ridge or landmark; ordinary built-up texture that replaces mapped farms, wetlands or open ground with dense city blocks. This is flat top-down 2D pixel artwork, not a perspective or 3D view.\n\nReturn the complete same 1024x1024 window, north up, with changes confined to the white mask.",
+          "expected": "Continue the accepted Beijing 25 metres-per-pixel pixel atlas. \n\nImage 1 is the exact registered 1024x1024 window, north up. The masked area (window x=0..1023, y=0..1023) is still unpainted real geographic reference; everything outside the mask is accepted artwork and must stay identical.\nImage 2 is the registered road/river guide: RED lines are mapped roads, BLUE lines are mapped rivers and water, YELLOW dots are real source intersections and not new features. Image 3 is the binary edit mask: white may change, black stays identical.\n\nDraw only the white mask area as finished artwork in the exact style of the accepted context: muted olive and yellow-green fields, dark green tree lines, restrained beige/gray/brick roofs, soft cream roads of matching width, and fine crisp pixel grain. Do not brighten the ground, do not add glare, reflections, sparkles, waves or foam, and do not lay down a flat wash or blur.\n\nNo accepted art touches this rectangle, so there is no seam to match; keep every mapped feature inside the masked area.\n\nSource control vertices are not all intersections; keep mapped positions and footprint scale fixed.\nSource control vertices: R1 津汉线 (road, window 524,505); R2 长深高速 (road, window 560,531); R3 长深高速 (road, window 514,602); R4 长深高速 (road, window 559,532); R5 津汉复线 (road, window 518,610); R6 津汉复线 (road, window 543,625).\nRivers and water stay muted blue-green and slightly above the surrounding land in blue; do not paint vivid electric blue and do not add a pale outline along the banks.\nThe source DSM is about -1.9 to 4.2 metres: keep the terrain consistent with that range and do not invent a mountain ridge.\n\nAdditional requirements (within the frozen geography and mask constraints):\n加强建筑、山体和植被的体积、层次与阴影，保持现有像素风格。合并同一1024像素窗口内所有尚未绘制的市域像素，保留已画区域和范围外内容。道路水系差异不大及细微未对齐均接受现状；保留主要河流的水体属性、主干道路及地标的大体位置与数量。使用内置图像生成工具。连续生成整组后统一目视检查，生产中不逐块打开参考图或成图。 对与主图分离的市域片区，按冻结GIS参考与二值市域蒙版同样绘制，沿用统一像素风格，不扩展到市域以外。\n\nProhibit: text, labels, numbers, coordinate grid, border, legend, arrow, watermark or any UI; an invented airport, railway, stadium, extra lake, mountain ridge or landmark; ordinary built-up texture that replaces mapped farms, wetlands or open ground with dense city blocks. This is flat top-down 2D pixel artwork, not a perspective or 3D view.\n\nReturn the complete same 1024x1024 window, north up, with changes confined to the white mask."
+        },
+        {
+          "name": "task model binding",
+          "passed": true,
+          "actual": "built-in ImageGen",
+          "expected": "built-in ImageGen"
+        },
+        {
+          "name": "task rectangle in scene",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "task window in scene",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "task window contains modification rect",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "scene: data/scenes/beijing-overview-25m-v1/scene.json",
+          "passed": true,
+          "actual": "de031a326ac73277a3b2b27e0a36496f2ab51ba08f7a3f3f544293cb86791246",
+          "expected": "de031a326ac73277a3b2b27e0a36496f2ab51ba08f7a3f3f544293cb86791246"
+        },
+        {
+          "name": "prompt: data/scenes/beijing-overview-25m-v1/art/candidate-119/prompt.txt",
+          "passed": true,
+          "actual": "4f57f04f1e2e1456d43d244567dc48e20a0604ef1aeeee2951d63ffaee0b9b56",
+          "expected": "4f57f04f1e2e1456d43d244567dc48e20a0604ef1aeeee2951d63ffaee0b9b56"
+        },
+        {
+          "name": "frozen task template: data/scenes/beijing-overview-25m-v1/art/candidate-119/input-template.png",
+          "passed": true,
+          "actual": "b69f8f7bcad2077e759b60ba7ab2b5a3f9c350c93d2f3c00fb160c193739570b",
+          "expected": "b69f8f7bcad2077e759b60ba7ab2b5a3f9c350c93d2f3c00fb160c193739570b"
+        },
+        {
+          "name": "database task template: storage/scenes/beijing-overview-25m-v1/templates/task-d2f60bb05c0f.png",
+          "passed": true,
+          "actual": "b69f8f7bcad2077e759b60ba7ab2b5a3f9c350c93d2f3c00fb160c193739570b",
+          "expected": "b69f8f7bcad2077e759b60ba7ab2b5a3f9c350c93d2f3c00fb160c193739570b"
+        },
+        {
+          "name": "input version: storage/scenes/beijing-overview-25m-v1/versions/version-89359d755bc8.png",
+          "passed": true,
+          "actual": "40520f5294c174bcb9d0528706089cf6e108bb227bbe093be61c4e6d5ca1934f",
+          "expected": "40520f5294c174bcb9d0528706089cf6e108bb227bbe093be61c4e6d5ca1934f"
+        },
+        {
+          "name": "input version stays inside scene storage",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "reference ancestor: storage/scenes/beijing-overview-25m-v1/versions/reference-df463a4da744.png",
+          "passed": true,
+          "actual": "d986cc35c65eb106894d6d5de84a884c4517ca86f523465b434dafb42d0642f2",
+          "expected": "d986cc35c65eb106894d6d5de84a884c4517ca86f523465b434dafb42d0642f2"
+        },
+        {
+          "name": "frozen template rebuilt from bound input/reference changed pixels",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "frozen input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/input-1.png",
+          "passed": true,
+          "actual": "9e5689d1d029b8b3c7aabf45b66b3e65e40121139146694ac3c1e5dc46229d13",
+          "expected": "9e5689d1d029b8b3c7aabf45b66b3e65e40121139146694ac3c1e5dc46229d13"
+        },
+        {
+          "name": "original input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/model-input-hydro.png",
+          "passed": true,
+          "actual": "9e5689d1d029b8b3c7aabf45b66b3e65e40121139146694ac3c1e5dc46229d13",
+          "expected": "9e5689d1d029b8b3c7aabf45b66b3e65e40121139146694ac3c1e5dc46229d13"
+        },
+        {
+          "name": "frozen input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/input-2.png",
+          "passed": true,
+          "actual": "0ef6f5e7663788f680db912a14f148d200273f2a1e939acc7c008d716867b6b3",
+          "expected": "0ef6f5e7663788f680db912a14f148d200273f2a1e939acc7c008d716867b6b3"
+        },
+        {
+          "name": "original input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/hydro-road-guide.png",
+          "passed": true,
+          "actual": "0ef6f5e7663788f680db912a14f148d200273f2a1e939acc7c008d716867b6b3",
+          "expected": "0ef6f5e7663788f680db912a14f148d200273f2a1e939acc7c008d716867b6b3"
+        },
+        {
+          "name": "frozen input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/input-3.png",
+          "passed": true,
+          "actual": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802",
+          "expected": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+        },
+        {
+          "name": "original input reference: data/scenes/beijing-overview-25m-v1/art/candidate-119/model-mask.png",
+          "passed": true,
+          "actual": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802",
+          "expected": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+        },
+        {
+          "name": "imported task completed",
+          "passed": true,
+          "actual": "completed",
+          "expected": "completed"
+        },
+        {
+          "name": "version task binding",
+          "passed": true,
+          "actual": "task-d2f60bb05c0f",
+          "expected": "task-d2f60bb05c0f"
+        },
+        {
+          "name": "version parent binding",
+          "passed": true,
+          "actual": "version-89359d755bc8",
+          "expected": "version-89359d755bc8"
+        },
+        {
+          "name": "record/database review status",
+          "passed": true,
+          "actual": "pending",
+          "expected": "pending"
+        },
+        {
+          "name": "version path stays inside scene storage",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "raw ImageGen output: data/scenes/beijing-overview-25m-v1/art/candidate-119/raw.png",
+          "passed": true,
+          "actual": "3cf834b7b642b3197fde79dbd407e051fb8ffb83a0c03c4429615e3085836046",
+          "expected": "3cf834b7b642b3197fde79dbd407e051fb8ffb83a0c03c4429615e3085836046"
+        },
+        {
+          "name": "final candidate artwork: data/scenes/beijing-overview-25m-v1/art/candidate-119/artwork.png",
+          "passed": true,
+          "actual": "bc47d930065cb805a5995111d21daeab2d298b32d4ffa7c64f3d34b5dbfe96a4",
+          "expected": "bc47d930065cb805a5995111d21daeab2d298b32d4ffa7c64f3d34b5dbfe96a4"
+        },
+        {
+          "name": "record output version: storage/scenes/beijing-overview-25m-v1/versions/version-7cfd3456b8ed.png",
+          "passed": true,
+          "actual": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+          "expected": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270"
+        },
+        {
+          "name": "database output version: storage/scenes/beijing-overview-25m-v1/versions/version-7cfd3456b8ed.png",
+          "passed": true,
+          "actual": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+          "expected": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270"
+        },
+        {
+          "name": "retained database import bytes: storage/scenes/beijing-overview-25m-v1/versions/version-7cfd3456b8ed-input.bin",
+          "passed": true,
+          "actual": "bc47d930065cb805a5995111d21daeab2d298b32d4ffa7c64f3d34b5dbfe96a4",
+          "expected": "bc47d930065cb805a5995111d21daeab2d298b32d4ffa7c64f3d34b5dbfe96a4"
+        },
+        {
+          "name": "recorded native dimensions",
+          "passed": true,
+          "actual": [
+            1254,
+            1254
+          ],
+          "expected": [
+            1254,
+            1254
+          ]
+        },
+        {
+          "name": "recorded import dimensions",
+          "passed": true,
+          "actual": [
+            1024,
+            1024
+          ],
+          "expected": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "raw aspect ratio matches window",
+          "passed": true,
+          "actual": 1284096,
+          "expected": 1284096
+        },
+        {
+          "name": "normalization kernel",
+          "passed": true,
+          "actual": "nearest",
+          "expected": "nearest"
+        },
+        {
+          "name": "normalization scale",
+          "passed": true,
+          "actual": true,
+          "expected": true
+        },
+        {
+          "name": "normalization engine",
+          "passed": true,
+          "actual": "libvips",
+          "expected": "libvips"
+        },
+        {
+          "name": "normalized dimensions",
+          "passed": true,
+          "actual": [
+            1024,
+            1024
+          ],
+          "expected": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "fresh raw normalization equals saved model window changed pixels",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "frozen task mask: data/scenes/beijing-overview-25m-v1/art/candidate-119/task-mask.png",
+          "passed": true,
+          "actual": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802",
+          "expected": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+        },
+        {
+          "name": "retained task mask: storage/scenes/beijing-overview-25m-v1/versions/version-7cfd3456b8ed-mask.png",
+          "passed": true,
+          "actual": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802",
+          "expected": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+        },
+        {
+          "name": "task mask dimensions",
+          "passed": true,
+          "actual": [
+            1024,
+            1024
+          ],
+          "expected": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "name": "task mask binary",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "database master dimensions",
+          "passed": true,
+          "actual": [
+            9216,
+            9216
+          ],
+          "expected": [
+            9216,
+            9216
+          ]
+        },
+        {
+          "name": "database master equals bound parent and imported rect changed pixels",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "database master pixels changed outside task rect",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        },
+        {
+          "name": "database changed rectangle",
+          "passed": true,
+          "actual": [
+            8704,
+            8168,
+            77,
+            195
+          ],
+          "expected": [
+            8704,
+            8168,
+            77,
+            195
+          ]
+        },
+        {
+          "name": "saved composed master: data/scenes/beijing-overview-25m-v1/art/candidate-119/master.png",
+          "passed": true,
+          "actual": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+          "expected": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270"
+        },
+        {
+          "name": "saved master equals database version changed pixels",
+          "passed": true,
+          "actual": 0,
+          "expected": 0
+        }
+      ],
+      "pendingChecks": [],
+      "recordStatus": "pending",
+      "taskStatus": "completed",
+      "versionId": "version-7cfd3456b8ed",
+      "imported": true,
+      "visualReview": null,
+      "toolWallSeconds": null,
+      "cashCost": null,
+      "humanMinutes": null,
+      "databaseReviewStatus": "pending",
+      "status": "passed"
+    }
+  ],
+  "previews": [
+    {
+      "sceneId": "beijing-overview-25m-v1",
+      "checks": [],
+      "status": "skipped",
+      "candidate": "candidate-119",
+      "previewCandidate": "candidate-115",
+      "reason": "Active scene preview belongs to a different candidate"
+    }
+  ],
+  "coreProtection": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "protected core 009 master: data/art/candidate-009/master.png",
+        "passed": true,
+        "actual": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb",
+        "expected": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb"
+      },
+      {
+        "name": "protected core current manifest: public/data/manifest.json",
+        "passed": true,
+        "actual": "f40dd0d3a8a13397a3f2b923bfb6de8ddb22a42911a4a1126c88310e55c8f03a",
+        "expected": "f40dd0d3a8a13397a3f2b923bfb6de8ddb22a42911a4a1126c88310e55c8f03a"
+      },
+      {
+        "name": "protected immutable core manifest: public/releases/release-2cfd752779ac/manifest.json",
+        "passed": true,
+        "actual": "f40dd0d3a8a13397a3f2b923bfb6de8ddb22a42911a4a1126c88310e55c8f03a",
+        "expected": "f40dd0d3a8a13397a3f2b923bfb6de8ddb22a42911a4a1126c88310e55c8f03a"
+      },
+      {
+        "name": "core release identity",
+        "passed": true,
+        "actual": "release-2cfd752779ac",
+        "expected": "release-2cfd752779ac"
+      },
+      {
+        "name": "core release version",
+        "passed": true,
+        "actual": "version-267cabd7dd2d",
+        "expected": "version-267cabd7dd2d"
+      },
+      {
+        "name": "core release source SHA",
+        "passed": true,
+        "actual": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb",
+        "expected": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb"
+      },
+      {
+        "name": "core current version unchanged",
+        "passed": true,
+        "actual": "version-267cabd7dd2d",
+        "expected": "version-267cabd7dd2d"
+      },
+      {
+        "name": "core version remains approved",
+        "passed": true,
+        "actual": "approved",
+        "expected": "approved"
+      },
+      {
+        "name": "protected core database master: storage/versions/version-267cabd7dd2d.png",
+        "passed": true,
+        "actual": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb",
+        "expected": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb"
+      }
+    ],
+    "baseline": "Original core release-2cfd752779ac before independent scene production; expected hashes pinned in verifier"
+  },
+  "limitations": [
+    "Prepared/queued candidates retain pending output checks; no fabricated pass",
+    "Each scene database is a read-only snapshot; rerun after ongoing imports/reviews finish",
+    "RGB comparison uses max-channel absolute difference, including single-channel 1-level changes",
+    "Cash cost and manual minutes remain unknown unless recorded; observed tool wall time is not billing"
+  ]
+}

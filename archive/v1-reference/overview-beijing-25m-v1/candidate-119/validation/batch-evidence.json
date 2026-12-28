@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-10-27T11:36:34.385523+00:00",
+  "sceneId": "beijing-overview-25m-v1",
+  "candidate": "candidate-119",
+  "approval": {
+    "automatic": false,
+    "note": "Diagnostic evidence only; visual review and any decision remain external to this report."
+  },
+  "paths": {
+    "report": "data/scenes/beijing-overview-25m-v1/art/candidate-119/validation/batch-evidence.json",
+    "contactSheet": "data/scenes/beijing-overview-25m-v1/art/candidate-119/validation/review-contact.png"
+  },
+  "inputs": {
+    "record": "data/scenes/beijing-overview-25m-v1/art/candidate-119/record.json",
+    "inputAssembly": "data/scenes/beijing-overview-25m-v1/art/candidate-119/input-assembly.json",
+    "structure": "data/scenes/beijing-overview-25m-v1/art/candidate-119/structure-window.png",
+    "model": "data/scenes/beijing-overview-25m-v1/art/candidate-119/model-input.png",
+    "composed": "data/scenes/beijing-overview-25m-v1/art/candidate-119/master.png",
+    "writableMask": "data/scenes/beijing-overview-25m-v1/art/candidate-119/task-mask.png",
+    "adjacentCoverage": "storage/scenes/beijing-overview-25m-v1/versions/version-89359d755bc8-coverage.png",
+    "sha256": {
+      "master": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+      "sourceCoverage": "c76117b056b9d782218a4666aabd4bbbd669b34f57b7437910a45ba0b5fadd4d"
+    }
+  },
+  "metrics": {
+    "rect": [
+      8192,
+      7680,
+      1024,
+      1024
+    ],
+    "window": [
+      8192,
+      7680,
+      1024,
+      1024
+    ],
+    "targetWindowRect": [
+      0,
+      0,
+      1024,
+      1024
+    ],
+    "structureComparison": {
+      "structureVsModel": {
+        "changedPixels": 1036041,
+        "meanAbsoluteRgbDelta": 64.859
+      },
+      "structureVsComposedWindow": {
+        "changedPixels": 1036042,
+        "meanAbsoluteRgbDelta": 64.927
+      },
+      "structureVsComposedTarget": {
+        "changedPixels": 1036042,
+        "meanAbsoluteRgbDelta": 64.927
+      },
+      "structureVsComposedOutsideTarget": {
+        "changedPixels": 0,
+        "meanAbsoluteRgbDelta": 0.0
+      },
+      "modelVsComposed": {
+        "changedPixels": 7373,
+        "meanAbsoluteRgbDelta": 15.035
+      },
+      "modelVsComposedOutsideTarget": {
+        "changedPixels": 0,
+        "meanAbsoluteRgbDelta": 0.0
+      },
+      "modelVsComposedInsideTargetOutsideWritable": {
+        "changedPixels": 0,
+        "meanAbsoluteRgbDelta": 0.0
+      },
+      "targetWritablePixels": 7373,
+      "targetPixels": 1048576
+    },
+    "controls": {
+      "count": 6,
+      "items": [
+        {
+          "label": "R1",
+          "name": "津汉线",
+          "class": "road",
+          "windowPixels": [
+            524.2868913947768,
+            505.44142081297923
+          ],
+          "insideWindow": true
+        },
+        {
+          "label": "R2",
+          "name": "长深高速",
+          "class": "road",
+          "windowPixels": [
+            560.1250266464303,
+            531.2329171627389
+          ],
+          "insideWindow": true
+        },
+        {
+          "label": "R3",
+          "name": "长深高速",
+          "class": "road",
+          "windowPixels": [
+            513.845054064419,
+            601.7345431924241
+          ],
+          "insideWindow": true
+        },
+        {
+          "label": "R4",
+          "name": "长深高速",
+          "class": "road",
+          "windowPixels": [
+            559.254207153328,
+            531.5116130525621
+          ],
+          "insideWindow": true
+        },
+        {
+          "label": "R5",
+          "name": "津汉复线",
+          "class": "road",
+          "windowPixels": [
+            517.9085982697379,
+            610.3942668664458
+          ],
+          "insideWindow": true
+        },
+        {
+          "label": "R6",
+          "name": "津汉复线",
+          "class": "road",
+          "windowPixels": [
+            542.8410227892946,
+            624.8283092020447
+          ],
+          "insideWindow": true
+        }
+      ]
+    },
+    "continuation": {
+      "tolerancePixels": 2,
+      "matchingRule": "An outside class must appear inside the target within 2 px normal depth and 2 px tangent offset; exact uses the immediate paired boundary pixel.",
+      "sides": {
+        "west": {
+          "windowCrop": [
+            0,
+            0,
+            64,
+            1024
+          ],
+          "pairing": {
+            "outsidePaintedPixels": 164,
+            "writableSeamPixels": 0,
+            "writablePairedPixels": 0,
+            "outsidePaintedNotWritablePixels": 164,
+            "outsidePaintedWritableOutsideWindowPixels": 0
+          },
+          "classes": {
+            "road": {
+              "outside": 0,
+              "exact": 0,
+              "tolerance2": 0
+            },
+            "water": {
+              "outside": 0,
+              "exact": 0,
+              "tolerance2": 0
+            }
+          }
+        }
+      },
+      "totals": {
+        "road": {
+          "outside": 0,
+          "exact": 0,
+          "tolerance2": 0
+        },
+        "water": {
+          "outside": 0,
+          "exact": 0,
+          "tolerance2": 0
+        }
+      },
+      "rates": {
+        "road": {
+          "exact": null,
+          "tolerance2": null
+        },
+        "water": {
+          "exact": null,
+          "tolerance2": null
+        }
+      }
+    }
+  },
+  "classifier": {
+    "source": "scripts.art.city_prompt.classify",
+    "road": "R > 195, G > 180, B > 150, and abs(R-B) < 80",
+    "water": "B > R + 30",
+    "limitations": [
+      "The classifier uses colour channels only; it has no semantic road or water segmentation.",
+      "Roofs, dry surfaces, text, or other blue/cream pixels may enter the same class.",
+      "A tolerance-2 match can join different nearby features of the same colour class.",
+      "Pixel counts reflect visible edge area, not lane count, river width, topology, or cartographic correctness.",
+      "These metrics are review evidence and must not be interpreted as automatic approval."
+    ]
+  }
+}

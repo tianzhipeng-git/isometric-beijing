@@ -1,0 +1,393 @@
+/* ==========================================================================
+   Mobile Landscape UI, Safe-Area Insets, Portrait Rotate Top-Layer Dialog
+   & Touch-Friendly Modal/HUD Compaction (667x375 ~ 932x430 CSS px)
+   ========================================================================== */
+
+/* --- Top-Layer Portrait Rotate Overlay (always above native <dialog>) --- */
+dialog.portrait-rotate-dialog {
+  margin: 0; padding: 24px; width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0;
+  color: var(--text-ivory); background: radial-gradient(circle at 50% 42%, #192136 0%, #0b0e17 100%); overflow: hidden;
+}
+dialog.portrait-rotate-dialog[open] { display: grid; place-items: center; }
+dialog.portrait-rotate-dialog::backdrop { background: #0b0e17; }
+.portrait-rotate-card { display: flex; flex-direction: column; align-items: center; gap: 16px; text-align: center; }
+.portrait-rotate-icon {
+  position: relative; display: grid; place-items: center; width: 84px; height: 84px; border-radius: 16px;
+  color: var(--gold-bright); background: rgba(243, 199, 94, 0.1); border: 2px solid rgba(243, 199, 94, 0.45);
+}
+.portrait-rotate-phone { animation: portrait-tilt 2.2s ease-in-out infinite; }
+.portrait-rotate-arrow { position: absolute; right: 8px; top: 8px; color: var(--jade-bright); }
+@keyframes portrait-tilt {
+  0%, 25% { transform: rotate(0deg); }
+  55%, 80% { transform: rotate(-90deg); }
+  100% { transform: rotate(0deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portrait-rotate-phone { animation: none; transform: rotate(-90deg); }
+}
+.portrait-rotate-title { margin: 0; font-size: 20px; font-weight: 900; letter-spacing: 0.08em; color: var(--text-ivory); }
+.portrait-rotate-btn { min-height: 44px; padding: 10px 20px; }
+
+/* --- Default Mobile-Only Helpers --- */
+.hud-alt-mini { display: none; }
+.hud-more-wrap { position: relative; }
+.hud-more-popover {
+  position: absolute; top: calc(100% + 6px); right: 0; z-index: 40;
+  display: flex; flex-direction: column; gap: 4px; min-width: 136px; padding: 6px;
+  border-color: rgba(243, 199, 94, 0.56);
+}
+.hud-more-item {
+  display: flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 10px;
+  font-family: var(--font-display); font-size: 12.5px; font-weight: 800; color: var(--text-ivory);
+  background: rgba(14, 19, 31, 0.9); border: 1px solid rgba(243, 199, 94, 0.24);
+  border-radius: var(--radius-px); cursor: pointer; white-space: nowrap;
+}
+.hud-more-item--active {
+  color: var(--jade-bright); border-color: rgba(104, 228, 205, 0.65); background: rgba(24, 196, 176, 0.16);
+}
+.mobile-pref-group { display: flex; flex-direction: column; gap: 6px; }
+.mobile-pref-label { font-size: 12px; font-weight: 700; color: var(--text-stone); }
+.mobile-pref-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.mobile-pref-pills > .arcade-btn { flex: 1 1 auto; min-height: 36px; }
+.ff-mobile-toggle { min-height: 44px; padding: 8px 12px; font-size: 12.5px; }
+.ff-mobile-close { align-self: flex-start; min-height: 36px; }
+
+/* --- Touch Device Global Cleanup (hide desktop keycaps & sticky hover tips) --- */
+:root[data-touch-device="true"] .keycap,
+:root[data-mobile-landscape="true"] .keycap,
+:root[data-touch-device="true"] .hud-skill-keys,
+:root[data-mobile-landscape="true"] .hud-skill-keys,
+:root[data-touch-device="true"] .title-control-strip,
+:root[data-mobile-landscape="true"] .title-control-strip,
+:root[data-touch-device="true"] .exp-hud-tip-anchor[data-tip]::after,
+:root[data-mobile-landscape="true"] .exp-hud-tip-anchor[data-tip]::after {
+  display: none !important;
+}
+
+/* ==========================================================================
+   Mobile Landscape Layout (data-mobile-landscape="true")
+   ========================================================================== */
+
+:root[data-mobile-landscape="true"] .icon-btn {
+  position: relative; width: 34px; height: 34px;
+}
+:root[data-mobile-landscape="true"] .icon-btn::before {
+  content: ''; position: absolute; inset: -6px;
+}
+:root[data-mobile-landscape="true"] .map-loading-pill {
+  right: max(12px, var(--safe-right)); bottom: max(10px, var(--safe-bottom));
+}
+
+/* --- 1. Title Screen: Compact Multi-Column (NEVER collapse to 1-col) --- */
+:root[data-mobile-landscape="true"] .title-overlay {
+  padding: max(8px, var(--safe-top)) max(12px, var(--safe-right)) max(8px, var(--safe-bottom)) max(12px, var(--safe-left));
+  gap: 6px;
+}
+:root[data-mobile-landscape="true"] .title-top-bar { align-items: center; gap: 8px; }
+:root[data-mobile-landscape="true"] .title-top-left { flex-direction: row; align-items: center; gap: 6px; min-width: 0; }
+:root[data-mobile-landscape="true"] .title-pilot-badge { gap: 7px; padding: 4px 8px 4px 5px; min-height: 44px; }
+:root[data-mobile-landscape="true"] .title-pilot-sprite { width: 34px; height: 34px; }
+:root[data-mobile-landscape="true"] .title-pilot-sprite canvas { width: 30px !important; height: 30px !important; }
+:root[data-mobile-landscape="true"] .title-pilot-craft { font-size: 12.5px; }
+:root[data-mobile-landscape="true"] .title-pilot-stats { font-size: 10px; gap: 4px; }
+:root[data-mobile-landscape="true"] .title-pilot-switch { display: none; }
+:root[data-mobile-landscape="true"] .title-spawn-pill { min-height: 36px; padding: 4px 8px; font-size: 10.5px; max-width: 164px; }
+:root[data-mobile-landscape="true"] .title-spawn-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+:root[data-mobile-landscape="true"] .sky-coin-pill,
+:root[data-mobile-landscape="true"] .title-nav-btn { height: 40px; min-height: 40px; font-size: 12px; }
+:root[data-mobile-landscape="true"] .title-nav-btn--icon { width: 40px; min-width: 40px; }
+:root[data-mobile-landscape="true"] .title-center-stage { gap: 8px; }
+:root[data-mobile-landscape="true"] .title-emblem { gap: 2px; }
+:root[data-mobile-landscape="true"] .title-emblem__zh { font-size: clamp(24px, 4.4vw, 34px); }
+:root[data-mobile-landscape="true"] .title-emblem__en { font-size: 10px; letter-spacing: 0.22em; }
+:root[data-mobile-landscape="true"] .mode-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 7px; width: min(760px, 100%);
+}
+:root[data-mobile-landscape="true"] .mode-grid > :nth-child(1),
+:root[data-mobile-landscape="true"] .mode-grid > :nth-child(2) { grid-column: span 3; }
+:root[data-mobile-landscape="true"] .mode-grid > :nth-child(n + 3) { grid-column: span 2; }
+:root[data-mobile-landscape="true"] .mode-card { gap: 3px; padding: 7px 10px; min-height: 48px; }
+:root[data-mobile-landscape="true"] .mode-card__title { font-size: 13px; }
+:root[data-mobile-landscape="true"] .mode-card__badge { font-size: 9.5px; padding: 1px 5px; }
+:root[data-mobile-landscape="true"] .mode-card__desc {
+  font-size: 10.5px; line-height: 1.25; width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+
+/* --- 2. In-Flight HUD: Slim Translucent Chrome to Maximize Playable Sky --- */
+:root[data-mobile-landscape="true"] .flight-hud .lacquer-panel,
+:root[data-mobile-landscape="true"] .flight-hud .lacquer-pill {
+  background: rgba(12, 16, 26, 0.66);
+  border-width: 1px;
+  box-shadow: 0 2px 8px rgba(4, 6, 12, 0.42);
+}
+:root[data-mobile-landscape="true"] .compass-pin {
+  padding: 2px 6px; font-size: 9.5px; gap: 4px; max-width: 132px;
+  background: rgba(12, 16, 26, 0.72); border-width: 1px;
+}
+:root[data-mobile-landscape="true"] .compass-pin > span:nth-child(2) {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+:root[data-mobile-landscape="true"] .flight-hud__top {
+  top: max(5px, var(--safe-top)); left: max(8px, var(--safe-left)); right: max(8px, var(--safe-right));
+  grid-template-columns: minmax(124px, 144px) minmax(0, 1fr) minmax(128px, auto); grid-template-rows: auto; gap: 6px;
+}
+:root[data-mobile-landscape="true"] .hud-center-cluster {
+  grid-column: auto; order: 0; gap: 2px; min-width: 0;
+  justify-self: center; width: fit-content; max-width: 100%;
+}
+:root[data-mobile-landscape="true"] .hud-top-mission-row {
+  display: flex; flex-direction: row; align-items: stretch; justify-content: center;
+  gap: 4px; width: auto; max-width: 100%; min-width: 0;
+}
+:root[data-mobile-landscape="true"] .hud-score-cluster { gap: 3px; }
+:root[data-mobile-landscape="true"] .hud-score-box { padding: 3px 6px; gap: 4px; }
+:root[data-mobile-landscape="true"] .hud-score-value { font-size: 14px; }
+:root[data-mobile-landscape="true"] .hud-rank-badge { padding: 1px 4px; font-size: 8.5px; }
+:root[data-mobile-landscape="true"] .hud-vitals-card { padding: 3px 6px; gap: 2px; }
+:root[data-mobile-landscape="true"] .hud-vital-meter { gap: 1px; }
+:root[data-mobile-landscape="true"] .hud-speed-bar__head,
+:root[data-mobile-landscape="true"] .hud-boost-head { font-size: 9px; }
+:root[data-mobile-landscape="true"] .hud-speed-track,
+:root[data-mobile-landscape="true"] .boost-track { height: 3px; }
+:root[data-mobile-landscape="true"] .hud-vitals-foot { padding-top: 2px; gap: 3px; }
+:root[data-mobile-landscape="true"] .hud-integrity-label,
+:root[data-mobile-landscape="true"] .hud-location-bar,
+:root[data-mobile-landscape="true"] .hud-flight-tags { display: none; }
+:root[data-mobile-landscape="true"] .hud-vital-clock { font-size: 11px; }
+:root[data-mobile-landscape="true"] .hud-combo-pill { padding: 2px 6px; }
+:root[data-mobile-landscape="true"] .hud-combo-mult { font-size: 11px; }
+:root[data-mobile-landscape="true"] .hud-stage-panel {
+  flex: 0 0 auto; width: auto; min-width: 96px; max-width: 132px;
+  padding: 3px 6px; gap: 2px; justify-content: center;
+}
+:root[data-mobile-landscape="true"] .hud-stage-panel--expedition {
+  flex: 1 1 auto; max-width: 100%;
+}
+:root[data-mobile-landscape="true"] .hud-stage-row { font-size: 9.5px; gap: 5px; line-height: 1.15; }
+:root[data-mobile-landscape="true"] .hud-stage-meta { font-size: 9px; white-space: nowrap; }
+:root[data-mobile-landscape="true"] .hud-act-segments { height: 3px; gap: 3px; }
+:root[data-mobile-landscape="true"] .hud-contract-bar {
+  flex: 0 1 auto; min-width: 0; width: auto; max-width: 248px; padding: 3px 7px; gap: 5px;
+}
+:root[data-mobile-landscape="true"] .hud-contract-info { width: 100%; min-width: 0; gap: 5px; }
+:root[data-mobile-landscape="true"] .hud-tier-pill { padding: 1px 4px; font-size: 9px; line-height: 1.15; }
+:root[data-mobile-landscape="true"] .hud-contract-target {
+  display: flex; align-items: baseline; justify-content: space-between; gap: 6px; flex: 1; min-width: 0;
+}
+:root[data-mobile-landscape="true"] .hud-contract-name { font-size: 11px; line-height: 1.15; flex: 1 1 auto; min-width: 0; }
+:root[data-mobile-landscape="true"] .hud-contract-sub { font-size: 9.5px; gap: 4px; flex-shrink: 0; white-space: nowrap; }
+:root[data-mobile-landscape="true"] .hud-daily-objectives { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 3px; }
+:root[data-mobile-landscape="true"] .hud-daily-obj { padding: 1px 4px; font-size: 9px; }
+:root[data-mobile-landscape="true"] .hud-event-banner {
+  padding: 2px 7px; gap: 5px; max-width: 100%; border-width: 1px;
+}
+:root[data-mobile-landscape="true"] .hud-event-banner__seal {
+  width: auto; min-width: 16px; height: 16px; padding: 0 3px; border-width: 1px;
+  font-size: 9px; line-height: 1; white-space: nowrap; transform: none; box-shadow: none;
+}
+:root[data-mobile-landscape="true"] .hud-event-banner__body {
+  display: flex; align-items: baseline; gap: 5px; min-width: 0;
+}
+:root[data-mobile-landscape="true"] .hud-event-banner__title {
+  font-size: 10px; line-height: 1.15; white-space: nowrap; flex-shrink: 0;
+}
+:root[data-mobile-landscape="true"] .hud-event-banner__sub {
+  font-size: 9px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 168px;
+}
+:root[data-mobile-landscape="true"] .hud-action-row { gap: 5px; }
+
+/* Radar relocated to Top-Right directly under Pause/Mute/More (fixed compact 76px canvas -> 84px outer, tap to expand) */
+:root[data-mobile-landscape="true"] .hud-radar-wrap {
+  top: calc(max(5px, var(--safe-top)) + 42px); right: max(8px, var(--safe-right)); bottom: auto;
+  padding: 3px; gap: 2px; z-index: 19; box-sizing: border-box;
+}
+:root[data-mobile-landscape="true"] .hud-radar-wrap--expanded { z-index: 28; box-shadow: 0 12px 32px rgba(4, 6, 12, 0.88); }
+:root[data-mobile-landscape="true"] .hud-radar-head { font-size: 8.5px; line-height: 14px; }
+:root[data-mobile-landscape="true"] .hud-radar-toggle-btn { position: relative; padding: 1px 5px; font-size: 8.5px; }
+:root[data-mobile-landscape="true"] .hud-radar-toggle-btn::before { content: ''; position: absolute; inset: -10px -8px; }
+
+/* Right Rail: fixed-width readonly altitude strip docked 4px left of compact radar (84 + 4 = 88px offset) */
+:root[data-mobile-landscape="true"] .hud-right-rail {
+  top: calc(max(5px, var(--safe-top)) + 42px); right: calc(max(8px, var(--safe-right)) + 88px);
+  bottom: auto; justify-content: flex-start; pointer-events: none; transition: opacity 0.14s ease;
+}
+:root[data-mobile-landscape="true"] .flight-hud--radar-expanded .hud-right-rail {
+  opacity: 0; visibility: hidden;
+}
+:root[data-mobile-landscape="true"] .altitude-ladder--continuous,
+:root[data-mobile-landscape="true"] .hud-skills-zone { display: none; }
+:root[data-mobile-landscape="true"] .hud-alt-mini {
+  display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  gap: 3px; width: 44px; min-width: 44px; max-width: 44px; height: 98px;
+  padding: 4px 2px 3px; box-sizing: border-box;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__track {
+  position: relative; width: 6px; flex: 1 1 auto; min-height: 68px; border-radius: 3px;
+  background: rgba(8, 12, 20, 0.88); border: 1px solid rgba(255, 255, 255, 0.18);
+  overflow: visible;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__unlocked {
+  position: absolute; left: 0; right: 0; border-radius: 2px;
+  background: rgba(243, 199, 94, 0.16);
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__locked {
+  position: absolute; left: 0; right: 0;
+  background: repeating-linear-gradient(
+    -45deg,
+    rgba(6, 9, 16, 0.72) 0 2px,
+    rgba(255, 255, 255, 0.08) 2px 4px
+  );
+  pointer-events: none;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__locked--lower { border-radius: 0 0 2px 2px; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__locked--upper { border-radius: 2px 2px 0 0; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__fill {
+  position: absolute; left: 1px; right: 1px; border-radius: 2px; opacity: 0.88;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick {
+  position: absolute; left: -4px; right: -4px; height: 2px; border-radius: 1px;
+  transform: translateY(50%); pointer-events: none; z-index: 2;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--lower { background: #18e0c0; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--upper { background: #b86bff; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--locked { opacity: 0.62; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--unlocked { opacity: 1; }
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--lower.hud-alt-mini__tick--unlocked {
+  box-shadow: 0 0 5px #18e0c0;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__tick--upper.hud-alt-mini__tick--unlocked {
+  box-shadow: 0 0 5px #b86bff;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__dot {
+  position: absolute; left: 50%; width: 11px; height: 3px; border-radius: 2px;
+  transform: translate(-50%, 50%); border: 1px solid #fff; z-index: 3;
+}
+:root[data-mobile-landscape="true"] .hud-alt-mini__val {
+  width: 100%; font-size: 8px; font-weight: 900; line-height: 1;
+  text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums;
+}
+
+/* Mode HUDs: Eliminate Duplicate Combat Panel & Shrink Side Chrome */
+:root[data-mobile-landscape="true"] .exp-hud-combat-slot { display: none; }
+:root[data-mobile-landscape="true"] .hud-bottom-left {
+  left: max(8px, var(--safe-left)); bottom: max(136px, calc(var(--safe-bottom) + 132px)); max-width: 164px;
+}
+:root[data-mobile-landscape="true"] .flight-hud:has(.cr-hud) .hud-event-banner {
+  display: none;
+}
+:root[data-mobile-landscape="true"] .exp-hud-top-pills {
+  top: calc(max(5px, var(--safe-top)) + 42px); right: calc(max(8px, var(--safe-right)) + 138px);
+  gap: 3px; max-width: 170px;
+}
+:root[data-mobile-landscape="true"] .exp-hud-pill { padding: 2px 6px; font-size: 9.5px; gap: 4px; }
+:root[data-mobile-landscape="true"] .exp-hud-pill__sub { font-size: 9px; }
+:root[data-mobile-landscape="true"] .exp-hud-left-stack {
+  left: max(8px, var(--safe-left)); bottom: max(136px, calc(var(--safe-bottom) + 132px)); width: 152px; gap: 3px;
+}
+:root[data-mobile-landscape="true"] .exp-hud-valuation { padding: 4px 6px; gap: 3px; }
+:root[data-mobile-landscape="true"] .exp-hud-val-total { font-size: 13px; }
+:root[data-mobile-landscape="true"] .exp-hud-val-safe,
+:root[data-mobile-landscape="true"] .exp-hud-weight__row { font-size: 9px; }
+:root[data-mobile-landscape="true"] .exp-hud-weight__track { height: 3px; }
+:root[data-mobile-landscape="true"] .exp-hud-cargo-btn { padding: 3px 6px; font-size: 10px; }
+:root[data-mobile-landscape="true"] .exp-hud-cons-btn { padding: 3px 4px; font-size: 9.5px; }
+:root[data-mobile-landscape="true"] .sw-hud-bar { bottom: max(58px, calc(var(--safe-bottom) + 50px)); }
+:root[data-mobile-landscape="true"] .exp-hud-bounty { top: calc(max(5px, var(--safe-top)) + 40px); padding: 3px 8px; }
+:root[data-mobile-landscape="true"] .exp-hud-reveal { top: calc(max(5px, var(--safe-top)) + 72px); padding: 5px 10px; }
+:root[data-mobile-landscape="true"] .freeflight-dock {
+  left: max(8px, var(--safe-left)); top: calc(max(5px, var(--safe-top)) + 112px); bottom: auto;
+  max-width: min(340px, calc(var(--app-w, 100vw) - 24px));
+  max-height: calc(var(--app-h, 100dvh) - max(5px, var(--safe-top)) - max(8px, var(--safe-bottom)) - 120px);
+  overflow-y: auto; touch-action: pan-y;
+}
+:root[data-mobile-landscape="true"] .ff-mobile-toggle {
+  position: relative; min-height: 30px; padding: 4px 8px; font-size: 11px;
+}
+:root[data-mobile-landscape="true"] .ff-mobile-toggle::before { content: ''; position: absolute; inset: -6px; }
+:root[data-mobile-landscape="true"] .freeflight-dock--collapsed { overflow: visible; max-height: none; }
+:root[data-mobile-landscape="true"] .map-style-drawer {
+  top: calc(max(6px, var(--safe-top)) + 50px); right: max(8px, var(--safe-right));
+  max-height: calc(var(--app-h, 100dvh) - max(6px, var(--safe-top)) - max(8px, var(--safe-bottom)) - 58px);
+  overflow-y: auto; touch-action: pan-y;
+}
+:root[data-mobile-landscape="true"] .map-style-drawer__icon-btn { width: 36px; height: 36px; }
+:root[data-mobile-landscape="true"] .sw-hud-bar { padding: 6px 10px; gap: 5px; }
+:root[data-mobile-landscape="true"] .sw-hud-btn { min-height: 34px; padding: 4px 8px; }
+
+/* --- 3. Modals & Drawers: Landscape Multi-Column Compaction --- */
+:root[data-mobile-landscape="true"] dialog.arcade-dialog {
+  width: min(calc(var(--app-w, 100vw) - var(--safe-left) - var(--safe-right) - 16px), var(--dialog-max-w, 760px));
+  max-height: calc(var(--app-h, 100dvh) - var(--safe-top) - var(--safe-bottom) - 12px);
+}
+:root[data-mobile-landscape="true"] .arcade-dialog__header { padding: 7px 12px; }
+:root[data-mobile-landscape="true"] .arcade-dialog__title { font-size: 15px; }
+:root[data-mobile-landscape="true"] .arcade-dialog__body { padding: 10px 12px; }
+:root[data-mobile-landscape="true"] .arcade-dialog__footer { padding: 7px 12px; }
+:root[data-mobile-landscape="true"] .pause-floating-panel {
+  width: min(calc(var(--app-w, 100vw) - var(--safe-left) - var(--safe-right) - 24px), 600px);
+  max-height: calc(var(--app-h, 100dvh) - var(--safe-top) - var(--safe-bottom) - 16px);
+}
+:root[data-mobile-landscape="true"] .pause-floating-panel__head,
+:root[data-mobile-landscape="true"] .pause-floating-panel__foot { padding: 7px 12px; }
+:root[data-mobile-landscape="true"] .pause-floating-panel__body { padding: 9px 12px; }
+:root[data-mobile-landscape="true"] .pause-sections { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+:root[data-mobile-landscape="true"] .pause-card { padding: 10px; gap: 8px; }
+
+/* Upgrade Draft: ALWAYS 3 columns in landscape */
+:root[data-mobile-landscape="true"] .draft-rank-banner { padding: 6px 10px; margin-bottom: 8px; }
+:root[data-mobile-landscape="true"] .draft-rank-steps { display: none; }
+:root[data-mobile-landscape="true"] .draft-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+:root[data-mobile-landscape="true"] .draft-card { padding: 8px 10px; gap: 5px; }
+:root[data-mobile-landscape="true"] .draft-card--unified .draft-card__icon { width: 36px; height: 36px; }
+:root[data-mobile-landscape="true"] .draft-card__name { font-size: 13.5px; }
+:root[data-mobile-landscape="true"] .draft-card__summary,
+:root[data-mobile-landscape="true"] .draft-card__synergy { padding: 4px 6px; font-size: 10.5px; }
+
+/* Summary & Skywriting Studio: Keep 2-column landscape layout (Hangar rules live in hangar.css) */
+:root[data-mobile-landscape="true"] .summary-layout,
+:root[data-mobile-landscape="true"] .sw-studio-layout { grid-template-columns: minmax(220px, 44%) minmax(0, 1fr); gap: 10px; }
+:root[data-mobile-landscape="true"] .sw-preview-canvas { max-height: 196px; }
+:root[data-mobile-landscape="true"] .sw-postcard-portrait { max-height: 220px; }
+
+/* Codex / Guide / Prep Modals: Keep multi-column grids */
+:root[data-mobile-landscape="true"] .codex-skills-grid,
+:root[data-mobile-landscape="true"] .exp-guide-grid,
+:root[data-mobile-landscape="true"] .exp-prep-gear-grid,
+:root[data-mobile-landscape="true"] .exp-prep-split,
+:root[data-mobile-landscape="true"] .exp-hideout-grid,
+:root[data-mobile-landscape="true"] .exp-market-grid,
+:root[data-mobile-landscape="true"] .exp-sets-grid,
+:root[data-mobile-landscape="true"] .cr-prep-rigs,
+:root[data-mobile-landscape="true"] .cr-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+:root[data-mobile-landscape="true"] .exp-prep-diffs,
+:root[data-mobile-landscape="true"] .exp-contact-strip,
+:root[data-mobile-landscape="true"] .cr-prep-shifts { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
+:root[data-mobile-landscape="true"] .exp-prep-diffs--4,
+:root[data-mobile-landscape="true"] .exp-prep-weapons,
+:root[data-mobile-landscape="true"] .exp-prep-crafts,
+:root[data-mobile-landscape="true"] .cr-prep-crafts,
+:root[data-mobile-landscape="true"] .exp-museum-stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+:root[data-mobile-landscape="true"] .exp-prep-footer,
+:root[data-mobile-landscape="true"] .cr-prep-footer,
+:root[data-mobile-landscape="true"] .exp-museum-footer { flex-direction: row; align-items: center; }
+
+/* Museum Lightbox & Cargo/Courier Tactical Drawers */
+:root[data-mobile-landscape="true"] .exp-museum-lightbox__stage { min-height: 140px; padding: 10px; }
+:root[data-mobile-landscape="true"] .exp-museum-lightbox__img { width: 124px; height: 124px; }
+:root[data-mobile-landscape="true"] .exp-cargo-backdrop,
+:root[data-mobile-landscape="true"] .cr-drawer-backdrop {
+  padding: max(6px, var(--safe-top)) max(8px, var(--safe-right)) max(6px, var(--safe-bottom)) max(8px, var(--safe-left));
+}
+:root[data-mobile-landscape="true"] .exp-cargo-drawer,
+:root[data-mobile-landscape="true"] .cr-drawer {
+  width: 100%; max-height: calc(var(--app-h, 100dvh) - var(--safe-top) - var(--safe-bottom) - 12px);
+}
+:root[data-mobile-landscape="true"] .exp-cargo-body { flex-wrap: nowrap; gap: 10px; padding: 10px; touch-action: pan-y; }
+:root[data-mobile-landscape="true"] .exp-cargo-grid { --cell-size: 40px; }
+:root[data-mobile-landscape="true"] .exp-cargo-footer { flex-direction: row; align-items: center; min-height: 54px; padding: 7px 12px; }
+:root[data-mobile-landscape="true"] .exp-cargo-actions > .arcade-btn { min-height: 40px; padding: 6px 12px; }
+:root[data-mobile-landscape="true"] .cr-drawer-body {
+  grid-template-columns: minmax(220px, 0.92fr) minmax(260px, 1.18fr); gap: 8px; padding: 8px 10px; touch-action: pan-y;
+}
+:root[data-mobile-landscape="true"] .cr-pack-grid { --cell-size: 38px; }
+:root[data-mobile-landscape="true"] .cr-mini-btn { width: 34px; height: 34px; }

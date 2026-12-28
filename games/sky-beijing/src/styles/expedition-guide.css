@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Mode 2 Expedition Guide Modal & Active Interactable HUD Prompt
+   ========================================================================== */
+
+.exp-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.exp-guide-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 12px;
+  background: rgba(14, 18, 30, 0.9);
+  border: 1.5px solid color-mix(in srgb, var(--guide-accent, var(--gold-bright)) 40%, rgba(255, 255, 255, 0.1));
+  border-radius: var(--radius-sm);
+}
+
+.exp-guide-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--guide-accent, var(--gold-bright)) 16%, rgba(8, 12, 22, 0.9));
+  border: 1px solid color-mix(in srgb, var(--guide-accent, var(--gold-bright)) 45%, transparent);
+}
+
+.exp-guide-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.exp-guide-card__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 13.5px;
+  font-weight: 800;
+  color: var(--text-ivory);
+}
+
+.exp-guide-card__desc {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.48;
+  color: var(--text-stone);
+}
+
+.exp-guide-footer {
+  display: flex;
+  justify-content: flex-end;
+  width: 100%;
+}
+
+/* --- In-Flight Interactable Progress Prompt (Relay Hack / Vault / Buoy) --- */
+.exp-hud-interact {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 248px;
+  max-width: 320px;
+  padding: 9px 12px;
+  border-color: color-mix(in srgb, var(--interact-accent, #b86bff) 68%, transparent);
+}
+
+.exp-hud-interact__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12.5px;
+  font-weight: 800;
+  color: var(--text-ivory);
+}
+
+.exp-hud-interact__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.exp-hud-interact__pct {
+  color: var(--interact-accent, #b86bff);
+}
+
+.exp-hud-interact__hint {
+  font-size: 11px;
+  color: var(--text-stone);
+}
+
+.exp-hud-interact__track {
+  width: 100%;
+  height: 5px;
+  background: rgba(8, 12, 20, 0.85);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.exp-hud-interact__fill {
+  height: 100%;
+  background: var(--interact-accent, #b86bff);
+  transition: width 60ms linear;
+}
+
+@media (max-width: 640px) {
+  .exp-guide-grid {
+    grid-template-columns: 1fr;
+  }
+}

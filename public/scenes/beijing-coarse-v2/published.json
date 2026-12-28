@@ -1,0 +1,23 @@
+{
+  "id": "v2-coarse-step1000",
+  "version": "v2-coarse-step1000",
+  "status": "approved",
+  "sceneId": "beijing-coarse-v2",
+  "dzi_url": "/scenes/beijing-coarse-v2/art.dzi",
+  "maxZoom": 4,
+  "detailRegions": [
+    {
+      "id": "fine-6th-ring",
+      "bounds": [
+        5248,
+        8320,
+        4352,
+        4096
+      ],
+      "sourceWidth": 34816,
+      "sourceHeight": 32768,
+      "dzi_url": "/scenes/beijing-coarse-v2/details/fine-6th-ring/art.dzi",
+      "maxZoom": 4
+    }
+  ]
+}

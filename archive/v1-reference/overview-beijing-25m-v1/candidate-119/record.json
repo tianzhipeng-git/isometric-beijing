@@ -1,0 +1,68 @@
+{
+  "sceneId": "beijing-overview-25m-v1",
+  "candidate": "candidate-119",
+  "status": "approved",
+  "tool": "built-in ImageGen",
+  "modelId": null,
+  "taskId": "task-d2f60bb05c0f",
+  "inputVersion": "version-89359d755bc8",
+  "rect": [
+    8192,
+    7680,
+    1024,
+    1024
+  ],
+  "window": [
+    8192,
+    7680,
+    1024,
+    1024
+  ],
+  "inputTemplateSha256": "b69f8f7bcad2077e759b60ba7ab2b5a3f9c350c93d2f3c00fb160c193739570b",
+  "sceneSha256": "de031a326ac73277a3b2b27e0a36496f2ab51ba08f7a3f3f544293cb86791246",
+  "promptSha256": "4f57f04f1e2e1456d43d244567dc48e20a0604ef1aeeee2951d63ffaee0b9b56",
+  "referencedImages": [
+    {
+      "source": "data/scenes/beijing-overview-25m-v1/art/candidate-119/model-input-hydro.png",
+      "file": "input-1.png",
+      "sha256": "9e5689d1d029b8b3c7aabf45b66b3e65e40121139146694ac3c1e5dc46229d13"
+    },
+    {
+      "source": "data/scenes/beijing-overview-25m-v1/art/candidate-119/hydro-road-guide.png",
+      "file": "input-2.png",
+      "sha256": "0ef6f5e7663788f680db912a14f148d200273f2a1e939acc7c008d716867b6b3"
+    },
+    {
+      "source": "data/scenes/beijing-overview-25m-v1/art/candidate-119/model-mask.png",
+      "file": "input-3.png",
+      "sha256": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+    }
+  ],
+  "cashCost": null,
+  "humanMinutes": null,
+  "preparedAt": "2026-10-27T11:35:32.450733+00:00",
+  "taskMask": {
+    "file": "task-mask.png",
+    "sha256": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802"
+  },
+  "versionId": "version-7cfd3456b8ed",
+  "nativeSize": [
+    1254,
+    1254
+  ],
+  "importSize": [
+    1024,
+    1024
+  ],
+  "outputSha256": "3cf834b7b642b3197fde79dbd407e051fb8ffb83a0c03c4429615e3085836046",
+  "importSha256": "bc47d930065cb805a5995111d21daeab2d298b32d4ffa7c64f3d34b5dbfe96a4",
+  "versionSha256": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+  "transform": {
+    "engine": "libvips",
+    "kernel": "nearest",
+    "scale": 0.8165869218500797
+  },
+  "importedAt": "2026-10-27T11:36:23.055124+00:00",
+  "masterSha256": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+  "visualReview": "依据用户每10块生成后统一审图的指示，本块在自动资产链、范围及核心保护检查通过后暂接受为后续生成上下文；本步骤未逐块进行视觉审核，目视结论待整批生成后统一记录。道路水系细小差异按用户要求接受。"
+}

@@ -1,0 +1,21 @@
+Transform the north-up satellite map of Beijing (1.5625 m/px, 1.6×1.6 km) into a 1024×1024 crisp pixel-art game city map in **Lush Warm Indie Pixel-Art Style (Stardew Valley / Eastward palette)**, strictly matching the frozen fine-scale Style Anchor (`f01-forbidden-city-output.png`).
+
+Style & palette inheritance (CRITICAL):
+- Match the Style Anchor's EXACT pixel granularity, color palette, outline crispness, sandstone-cream road tone, turquoise-teal water color, lush chartreuse-to-emerald foliage, and warm golden afternoon lighting so adjacent and cross-district fine tiles stitch together seamlessly with zero tonal shift.
+
+Strict spatial & satellite fidelity:
+- Follow every building footprint, courtyard, road width, intersection, moat/canal/pond, plaza, sports court, and tree-lined avenue in the satellite input with exact 1:1 fidelity.
+- Keep ALL ground footprints strictly locked to the 1:1 north-up orthographic grid (no rotation, isometric tilt, crop, or perspective warp).
+- Do not invent missing buildings, roads, or water; no text, labels, borders, grids, UI elements, or watermarks.
+
+Pixel-art craft & street-block 2.5D relief:
+- Handcrafted indie pixel art with crisp hard-edged square pixel clusters, ZERO blurry anti-aliasing, ZERO watercolor wash, and ZERO photographic grain.
+- Proportional 2.5D architectural thickness appropriate for 1.5625 m/px: clearly distinguish building height tiers from the satellite input—low hutong courtyards (minimal wall strip, tight shadow), mid-rise slab blocks and public complexes (clean south-facing sunlit facades with subtle pixel window grids), and high-rise towers (taller south-facing facades, crisp rooftop details, longer compact cool indigo-plum drop shadows cast consistently toward the bottom-right under fixed northwest afternoon sunlight).
+
+Consistent Beijing material palette (locked to Style Anchor):
+- Historic imperial compounds (strictly only where present in the input): glowing imperial golden-amber glazed roofs with crisp ridge lines, rich vermilion walls, and warm cream stone courtyards.
+- Traditional hutongs & courtyards: dense grey-slate and warm charcoal tiled pitched roofs framing tiny sunlit inner courtyards and tree crowns.
+- Urban residential & commercial buildings: clean 2.5D pixel rooftops in warm slate-blue, terracotta orange-red, cream-ivory, and sunlit warm grey with crisp dark-brown/indigo pixel outlines.
+- Roads, avenues & plazas: warm sunlit sandstone-cream road surfaces with crisp warm-brown curbs, subtle pixel lane/crosswalk texture, and tidy warm-stone plazas.
+- Water (moats, canals, lakes, park ponds): luminous turquoise-teal flat pixel water with pale-mint stone embankments and delicate pixel ripples.
+- Parks, street trees & greenery: lush rounded individual pixel-art tree crowns and dense park canopies in warm sunlit chartreuse, rich mossy emerald, and deep blue-green shadows.

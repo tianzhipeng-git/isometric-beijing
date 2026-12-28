@@ -1,0 +1,5121 @@
+{
+  "generated_at": "2026-10-25T17:19:49.866374+00:00",
+  "source_path": "data/city/districts.geojson",
+  "source_sha256": "02446b75a789956b31cc01159209db56b560c47ed5b9d7ffa1203bdfbcbac395",
+  "crs": "EPSG:32650",
+  "grid_origin": {
+    "x": 446485.609853025,
+    "y": 4420987.65754997
+  },
+  "area_sum_km2": 16504.801437562164,
+  "districts": [
+    {
+      "id": "osm/relation/2988894",
+      "name": "昌平区",
+      "source_sha256": "cc2190e94d78737abb5758105cb897129acb494c33bf5435420fd059a481d578",
+      "projected_area_km2": 1341.657291147919,
+      "component_areas_km2": [
+        1341.657291147919
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -29,
+              -32,
+              7,
+              -6
+            ],
+            "bbox_cells": 936,
+            "intersecting_cells": 603,
+            "interior_cells": 441,
+            "boundary_cells": 162,
+            "clipped_area_km2": 1341.6572911479195,
+            "whole_active_cells_area_km2": 1543.68
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -58,
+              -64,
+              14,
+              -12
+            ],
+            "bbox_cells": 3744,
+            "intersecting_cells": 2274,
+            "interior_cells": 1925,
+            "boundary_cells": 349,
+            "clipped_area_km2": 1341.6572911479188,
+            "whole_active_cells_area_km2": 1455.36
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -29,
+              -64,
+              7,
+              -12
+            ],
+            "bbox_cells": 1872,
+            "intersecting_cells": 1170,
+            "interior_cells": 922,
+            "boundary_cells": 248,
+            "clipped_area_km2": 1341.657291147921,
+            "whole_active_cells_area_km2": 1497.6
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -58,
+              -32,
+              14,
+              -6
+            ],
+            "bbox_cells": 1872,
+            "intersecting_cells": 1175,
+            "interior_cells": 926,
+            "boundary_cells": 249,
+            "clipped_area_km2": 1341.6572911479186,
+            "whole_active_cells_area_km2": 1504.0
+          },
+          "half_grid_single_pass": 1170,
+          "quarter_grid_single_pass": 2274
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -8,
+              2,
+              -1
+            ],
+            "bbox_cells": 70,
+            "intersecting_cells": 49,
+            "interior_cells": 15,
+            "boundary_cells": 34,
+            "clipped_area_km2": 1341.65729114792,
+            "whole_active_cells_area_km2": 2007.04
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -16,
+              -16,
+              4,
+              -2
+            ],
+            "bbox_cells": 280,
+            "intersecting_cells": 166,
+            "interior_cells": 94,
+            "boundary_cells": 72,
+            "clipped_area_km2": 1341.6572911479202,
+            "whole_active_cells_area_km2": 1699.84
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -16,
+              2,
+              -2
+            ],
+            "bbox_cells": 140,
+            "intersecting_cells": 92,
+            "interior_cells": 41,
+            "boundary_cells": 51,
+            "clipped_area_km2": 1341.6572911479202,
+            "whole_active_cells_area_km2": 1884.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -16,
+              -8,
+              4,
+              -1
+            ],
+            "bbox_cells": 140,
+            "intersecting_cells": 89,
+            "interior_cells": 36,
+            "boundary_cells": 53,
+            "clipped_area_km2": 1341.657291147919,
+            "whole_active_cells_area_km2": 1822.72
+          },
+          "half_grid_single_pass": 89,
+          "quarter_grid_single_pass": 166
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -4,
+              1,
+              0
+            ],
+            "bbox_cells": 20,
+            "intersecting_cells": 16,
+            "interior_cells": 2,
+            "boundary_cells": 14,
+            "clipped_area_km2": 1341.6572911479195,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -8,
+              2,
+              0
+            ],
+            "bbox_cells": 80,
+            "intersecting_cells": 49,
+            "interior_cells": 15,
+            "boundary_cells": 34,
+            "clipped_area_km2": 1341.65729114792,
+            "whole_active_cells_area_km2": 2007.04
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -8,
+              1,
+              0
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 26,
+            "interior_cells": 5,
+            "boundary_cells": 21,
+            "clipped_area_km2": 1341.65729114792,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -4,
+              2,
+              0
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 30,
+            "interior_cells": 5,
+            "boundary_cells": 25,
+            "clipped_area_km2": 1341.6572911479198,
+            "whole_active_cells_area_km2": 2457.6
+          },
+          "half_grid_single_pass": 26,
+          "quarter_grid_single_pass": 49
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              1,
+              0
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 1341.657291147919,
+            "whole_active_cells_area_km2": 3932.16
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -4,
+              2,
+              0
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 16,
+            "interior_cells": 2,
+            "boundary_cells": 14,
+            "clipped_area_km2": 1341.6572911479195,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -4,
+              1,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 11,
+            "interior_cells": 1,
+            "boundary_cells": 10,
+            "clipped_area_km2": 1341.6572911479195,
+            "whole_active_cells_area_km2": 3604.48
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -2,
+              2,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 1341.6572911479195,
+            "whole_active_cells_area_km2": 3276.8
+          },
+          "half_grid_single_pass": 10,
+          "quarter_grid_single_pass": 16
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988933",
+      "name": "朝阳区",
+      "source_sha256": "8778ea061830d4bc5d4fe0588dfd8b01f69cdf9c4f75f8caa56fca7936f71a27",
+      "projected_area_km2": 464.5905678149681,
+      "component_areas_km2": [
+        454.38579518563336,
+        10.20477262933473
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -12,
+              15,
+              9
+            ],
+            "bbox_cells": 357,
+            "intersecting_cells": 238,
+            "interior_cells": 138,
+            "boundary_cells": 100,
+            "clipped_area_km2": 464.5905678149676,
+            "whole_active_cells_area_km2": 609.28
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -24,
+              30,
+              18
+            ],
+            "bbox_cells": 1428,
+            "intersecting_cells": 846,
+            "interior_cells": 630,
+            "boundary_cells": 216,
+            "clipped_area_km2": 464.59056781496827,
+            "whole_active_cells_area_km2": 541.44
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -24,
+              15,
+              18
+            ],
+            "bbox_cells": 714,
+            "intersecting_cells": 452,
+            "interior_cells": 292,
+            "boundary_cells": 160,
+            "clipped_area_km2": 464.5905678149676,
+            "whole_active_cells_area_km2": 578.56
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -12,
+              30,
+              9
+            ],
+            "bbox_cells": 714,
+            "intersecting_cells": 444,
+            "interior_cells": 299,
+            "boundary_cells": 145,
+            "clipped_area_km2": 464.5905678149681,
+            "whole_active_cells_area_km2": 568.32
+          },
+          "half_grid_single_pass": 444,
+          "quarter_grid_single_pass": 846
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -3,
+              4,
+              3
+            ],
+            "bbox_cells": 30,
+            "intersecting_cells": 25,
+            "interior_cells": 5,
+            "boundary_cells": 20,
+            "clipped_area_km2": 464.59056781496787,
+            "whole_active_cells_area_km2": 1024.0
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -6,
+              8,
+              6
+            ],
+            "bbox_cells": 120,
+            "intersecting_cells": 73,
+            "interior_cells": 28,
+            "boundary_cells": 45,
+            "clipped_area_km2": 464.59056781496776,
+            "whole_active_cells_area_km2": 747.52
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -6,
+              4,
+              6
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 45,
+            "interior_cells": 12,
+            "boundary_cells": 33,
+            "clipped_area_km2": 464.5905678149679,
+            "whole_active_cells_area_km2": 921.6
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -3,
+              8,
+              3
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 42,
+            "interior_cells": 11,
+            "boundary_cells": 31,
+            "clipped_area_km2": 464.5905678149676,
+            "whole_active_cells_area_km2": 860.16
+          },
+          "half_grid_single_pass": 42,
+          "quarter_grid_single_pass": 73
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              2,
+              2
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 464.59056781496776,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -4,
+              4,
+              4
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 25,
+            "interior_cells": 5,
+            "boundary_cells": 20,
+            "clipped_area_km2": 464.59056781496787,
+            "whole_active_cells_area_km2": 1024.0
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -4,
+              2,
+              4
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 14,
+            "interior_cells": 0,
+            "boundary_cells": 14,
+            "clipped_area_km2": 464.59056781496787,
+            "whole_active_cells_area_km2": 1146.88
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              4,
+              2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 16,
+            "interior_cells": 1,
+            "boundary_cells": 15,
+            "clipped_area_km2": 464.5905678149678,
+            "whole_active_cells_area_km2": 1310.72
+          },
+          "half_grid_single_pass": 14,
+          "quarter_grid_single_pass": 25
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              1,
+              1
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 464.590567814968,
+            "whole_active_cells_area_km2": 1966.08
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              2,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 464.59056781496776,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              1,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 5,
+            "interior_cells": 0,
+            "boundary_cells": 5,
+            "clipped_area_km2": 464.590567814968,
+            "whole_active_cells_area_km2": 1638.4
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              2,
+              1
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 5,
+            "interior_cells": 0,
+            "boundary_cells": 5,
+            "clipped_area_km2": 464.59056781496776,
+            "whole_active_cells_area_km2": 1638.4
+          },
+          "half_grid_single_pass": 5,
+          "quarter_grid_single_pass": 9
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988895",
+      "name": "大兴区",
+      "source_sha256": "f87423a266bddb55240920ec78282e80aa0fdd378a7e6d3ad599ae28d9d7c969",
+      "projected_area_km2": 1035.483594947501,
+      "component_areas_km2": [
+        1035.483594947501
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -9,
+              7,
+              19,
+              35
+            ],
+            "bbox_cells": 784,
+            "intersecting_cells": 480,
+            "interior_cells": 332,
+            "boundary_cells": 148,
+            "clipped_area_km2": 1035.483594947503,
+            "whole_active_cells_area_km2": 1228.8
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              14,
+              38,
+              70
+            ],
+            "bbox_cells": 3136,
+            "intersecting_cells": 1775,
+            "interior_cells": 1443,
+            "boundary_cells": 332,
+            "clipped_area_km2": 1035.4835949475028,
+            "whole_active_cells_area_km2": 1136.0
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -9,
+              14,
+              19,
+              70
+            ],
+            "bbox_cells": 1568,
+            "intersecting_cells": 928,
+            "interior_cells": 689,
+            "boundary_cells": 239,
+            "clipped_area_km2": 1035.4835949475025,
+            "whole_active_cells_area_km2": 1187.84
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              7,
+              38,
+              35
+            ],
+            "bbox_cells": 1568,
+            "intersecting_cells": 925,
+            "interior_cells": 696,
+            "boundary_cells": 229,
+            "clipped_area_km2": 1035.4835949475032,
+            "whole_active_cells_area_km2": 1184.0
+          },
+          "half_grid_single_pass": 925,
+          "quarter_grid_single_pass": 1775
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              1,
+              5,
+              9
+            ],
+            "bbox_cells": 64,
+            "intersecting_cells": 43,
+            "interior_cells": 11,
+            "boundary_cells": 32,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 1761.28
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              2,
+              10,
+              18
+            ],
+            "bbox_cells": 256,
+            "intersecting_cells": 139,
+            "interior_cells": 66,
+            "boundary_cells": 73,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 1423.36
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              2,
+              5,
+              18
+            ],
+            "bbox_cells": 128,
+            "intersecting_cells": 76,
+            "interior_cells": 25,
+            "boundary_cells": 51,
+            "clipped_area_km2": 1035.4835949475016,
+            "whole_active_cells_area_km2": 1556.48
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              1,
+              10,
+              9
+            ],
+            "bbox_cells": 128,
+            "intersecting_cells": 77,
+            "interior_cells": 29,
+            "boundary_cells": 48,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 1576.96
+          },
+          "half_grid_single_pass": 76,
+          "quarter_grid_single_pass": 139
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              3,
+              5
+            ],
+            "bbox_cells": 25,
+            "intersecting_cells": 17,
+            "interior_cells": 1,
+            "boundary_cells": 16,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 2785.28
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              6,
+              10
+            ],
+            "bbox_cells": 100,
+            "intersecting_cells": 43,
+            "interior_cells": 11,
+            "boundary_cells": 32,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 1761.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              3,
+              10
+            ],
+            "bbox_cells": 50,
+            "intersecting_cells": 27,
+            "interior_cells": 3,
+            "boundary_cells": 24,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 2211.84
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              6,
+              5
+            ],
+            "bbox_cells": 50,
+            "intersecting_cells": 26,
+            "interior_cells": 3,
+            "boundary_cells": 23,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "half_grid_single_pass": 26,
+          "quarter_grid_single_pass": 43
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              0,
+              2,
+              3
+            ],
+            "bbox_cells": 9,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 1035.4835949475014,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              4,
+              6
+            ],
+            "bbox_cells": 36,
+            "intersecting_cells": 17,
+            "interior_cells": 1,
+            "boundary_cells": 16,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 2785.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              0,
+              2,
+              6
+            ],
+            "bbox_cells": 18,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 1035.4835949475012,
+            "whole_active_cells_area_km2": 3604.48
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              4,
+              3
+            ],
+            "bbox_cells": 18,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 1035.4835949475018,
+            "whole_active_cells_area_km2": 3604.48
+          },
+          "half_grid_single_pass": 11,
+          "quarter_grid_single_pass": 17
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/288600",
+      "name": "东城区",
+      "source_sha256": "95aba6ae4ff706f7f933079a8e10f267fd53deb138ee1be477d77f5dc854ac30",
+      "projected_area_km2": 41.88420075382724,
+      "component_areas_km2": [
+        41.88420075382724
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -3,
+              4,
+              6
+            ],
+            "bbox_cells": 45,
+            "intersecting_cells": 30,
+            "interior_cells": 4,
+            "boundary_cells": 26,
+            "clipped_area_km2": 41.884200753827265,
+            "whole_active_cells_area_km2": 76.8
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -6,
+              8,
+              12
+            ],
+            "bbox_cells": 180,
+            "intersecting_cells": 96,
+            "interior_cells": 38,
+            "boundary_cells": 58,
+            "clipped_area_km2": 41.884200753827315,
+            "whole_active_cells_area_km2": 61.44
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -6,
+              4,
+              12
+            ],
+            "bbox_cells": 90,
+            "intersecting_cells": 58,
+            "interior_cells": 15,
+            "boundary_cells": 43,
+            "clipped_area_km2": 41.884200753827244,
+            "whole_active_cells_area_km2": 74.24
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -3,
+              8,
+              6
+            ],
+            "bbox_cells": 90,
+            "intersecting_cells": 52,
+            "interior_cells": 14,
+            "boundary_cells": 38,
+            "clipped_area_km2": 41.88420075382733,
+            "whole_active_cells_area_km2": 66.56
+          },
+          "half_grid_single_pass": 52,
+          "quarter_grid_single_pass": 96
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              1,
+              2
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 163.84
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              2,
+              4
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 41.88420075382729,
+            "whole_active_cells_area_km2": 102.4
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              1,
+              4
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 41.884200753827216,
+            "whole_active_cells_area_km2": 122.88
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              2,
+              2
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 41.884200753827294,
+            "whole_active_cells_area_km2": 143.36
+          },
+          "half_grid_single_pass": 6,
+          "quarter_grid_single_pass": 10
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              1,
+              1
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 491.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              2,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 163.84
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              1,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 327.68
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              2,
+              1
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 245.76
+          },
+          "half_grid_single_pass": 3,
+          "quarter_grid_single_pass": 4
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              1,
+              1
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 1966.08
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              2,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 491.52
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              1,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              2,
+              1
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 41.88420075382719,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "half_grid_single_pass": 3,
+          "quarter_grid_single_pass": 3
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988896",
+      "name": "房山区",
+      "source_sha256": "f8a332a733f812e46f184f154afbb2a35993538ebe614d7b821dd525bfe69f50",
+      "projected_area_km2": 1993.403228334379,
+      "component_areas_km2": [
+        1993.403228334379
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -52,
+              0,
+              -6,
+              30
+            ],
+            "bbox_cells": 1380,
+            "intersecting_cells": 880,
+            "interior_cells": 686,
+            "boundary_cells": 194,
+            "clipped_area_km2": 1993.4032283343784,
+            "whole_active_cells_area_km2": 2252.8
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -104,
+              0,
+              -12,
+              60
+            ],
+            "bbox_cells": 5520,
+            "intersecting_cells": 3334,
+            "interior_cells": 2921,
+            "boundary_cells": 413,
+            "clipped_area_km2": 1993.4032283343772,
+            "whole_active_cells_area_km2": 2133.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -52,
+              0,
+              -6,
+              60
+            ],
+            "bbox_cells": 2760,
+            "intersecting_cells": 1713,
+            "interior_cells": 1415,
+            "boundary_cells": 298,
+            "clipped_area_km2": 1993.4032283343797,
+            "whole_active_cells_area_km2": 2192.64
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -104,
+              0,
+              -12,
+              30
+            ],
+            "bbox_cells": 2760,
+            "intersecting_cells": 1716,
+            "interior_cells": 1416,
+            "boundary_cells": 300,
+            "clipped_area_km2": 1993.4032283343777,
+            "whole_active_cells_area_km2": 2196.48
+          },
+          "half_grid_single_pass": 1713,
+          "quarter_grid_single_pass": 3334
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -13,
+              0,
+              -1,
+              8
+            ],
+            "bbox_cells": 96,
+            "intersecting_cells": 70,
+            "interior_cells": 27,
+            "boundary_cells": 43,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 2867.2
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -26,
+              0,
+              -2,
+              16
+            ],
+            "bbox_cells": 384,
+            "intersecting_cells": 239,
+            "interior_cells": 148,
+            "boundary_cells": 91,
+            "clipped_area_km2": 1993.4032283343774,
+            "whole_active_cells_area_km2": 2447.36
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -13,
+              0,
+              -1,
+              16
+            ],
+            "bbox_cells": 192,
+            "intersecting_cells": 128,
+            "interior_cells": 63,
+            "boundary_cells": 65,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -26,
+              0,
+              -2,
+              8
+            ],
+            "bbox_cells": 192,
+            "intersecting_cells": 132,
+            "interior_cells": 66,
+            "boundary_cells": 66,
+            "clipped_area_km2": 1993.403228334377,
+            "whole_active_cells_area_km2": 2703.36
+          },
+          "half_grid_single_pass": 128,
+          "quarter_grid_single_pass": 239
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -7,
+              0,
+              0,
+              4
+            ],
+            "bbox_cells": 28,
+            "intersecting_cells": 23,
+            "interior_cells": 3,
+            "boundary_cells": 20,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 3768.32
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -14,
+              0,
+              0,
+              8
+            ],
+            "bbox_cells": 112,
+            "intersecting_cells": 70,
+            "interior_cells": 27,
+            "boundary_cells": 43,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 2867.2
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -7,
+              0,
+              0,
+              8
+            ],
+            "bbox_cells": 56,
+            "intersecting_cells": 40,
+            "interior_cells": 9,
+            "boundary_cells": 31,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 3276.8
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -14,
+              0,
+              0,
+              4
+            ],
+            "bbox_cells": 56,
+            "intersecting_cells": 41,
+            "interior_cells": 10,
+            "boundary_cells": 31,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 3358.72
+          },
+          "half_grid_single_pass": 40,
+          "quarter_grid_single_pass": 70
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              0,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 8,
+            "interior_cells": 0,
+            "boundary_cells": 8,
+            "clipped_area_km2": 1993.4032283343784,
+            "whole_active_cells_area_km2": 5242.88
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              0,
+              0,
+              4
+            ],
+            "bbox_cells": 32,
+            "intersecting_cells": 23,
+            "interior_cells": 3,
+            "boundary_cells": 20,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 3768.32
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              0,
+              4
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 14,
+            "interior_cells": 1,
+            "boundary_cells": 13,
+            "clipped_area_km2": 1993.4032283343777,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              0,
+              0,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 13,
+            "interior_cells": 0,
+            "boundary_cells": 13,
+            "clipped_area_km2": 1993.403228334378,
+            "whole_active_cells_area_km2": 4259.84
+          },
+          "half_grid_single_pass": 13,
+          "quarter_grid_single_pass": 23
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988946",
+      "name": "丰台区",
+      "source_sha256": "a001c9237605074ab525a1221e464edd496b92515af190a15c3379d0bf97b82a",
+      "projected_area_km2": 305.49200041807336,
+      "component_areas_km2": [
+        305.49200041807336
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              2,
+              5,
+              13
+            ],
+            "bbox_cells": 253,
+            "intersecting_cells": 167,
+            "interior_cells": 79,
+            "boundary_cells": 88,
+            "clipped_area_km2": 305.49200041807353,
+            "whole_active_cells_area_km2": 427.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -36,
+              4,
+              10,
+              26
+            ],
+            "bbox_cells": 1012,
+            "intersecting_cells": 577,
+            "interior_cells": 394,
+            "boundary_cells": 183,
+            "clipped_area_km2": 305.4920004180729,
+            "whole_active_cells_area_km2": 369.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              4,
+              5,
+              26
+            ],
+            "bbox_cells": 506,
+            "intersecting_cells": 309,
+            "interior_cells": 180,
+            "boundary_cells": 129,
+            "clipped_area_km2": 305.4920004180732,
+            "whole_active_cells_area_km2": 395.52
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -36,
+              2,
+              10,
+              13
+            ],
+            "bbox_cells": 506,
+            "intersecting_cells": 314,
+            "interior_cells": 174,
+            "boundary_cells": 140,
+            "clipped_area_km2": 305.49200041807336,
+            "whole_active_cells_area_km2": 401.92
+          },
+          "half_grid_single_pass": 309,
+          "quarter_grid_single_pass": 577
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              0,
+              2,
+              4
+            ],
+            "bbox_cells": 28,
+            "intersecting_cells": 18,
+            "interior_cells": 0,
+            "boundary_cells": 18,
+            "clipped_area_km2": 305.49200041807336,
+            "whole_active_cells_area_km2": 737.28
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              0,
+              4,
+              8
+            ],
+            "bbox_cells": 112,
+            "intersecting_cells": 52,
+            "interior_cells": 10,
+            "boundary_cells": 42,
+            "clipped_area_km2": 305.4920004180734,
+            "whole_active_cells_area_km2": 532.48
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              0,
+              2,
+              8
+            ],
+            "bbox_cells": 56,
+            "intersecting_cells": 30,
+            "interior_cells": 2,
+            "boundary_cells": 28,
+            "clipped_area_km2": 305.49200041807336,
+            "whole_active_cells_area_km2": 614.4
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              0,
+              4,
+              4
+            ],
+            "bbox_cells": 56,
+            "intersecting_cells": 30,
+            "interior_cells": 2,
+            "boundary_cells": 28,
+            "clipped_area_km2": 305.4920004180733,
+            "whole_active_cells_area_km2": 614.4
+          },
+          "half_grid_single_pass": 30,
+          "quarter_grid_single_pass": 52
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              0,
+              1,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 305.49200041807353,
+            "whole_active_cells_area_km2": 1146.88
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              0,
+              2,
+              4
+            ],
+            "bbox_cells": 32,
+            "intersecting_cells": 18,
+            "interior_cells": 0,
+            "boundary_cells": 18,
+            "clipped_area_km2": 305.49200041807336,
+            "whole_active_cells_area_km2": 737.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              0,
+              1,
+              4
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 305.4920004180735,
+            "whole_active_cells_area_km2": 901.12
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              0,
+              2,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 12,
+            "interior_cells": 0,
+            "boundary_cells": 12,
+            "clipped_area_km2": 305.49200041807336,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "half_grid_single_pass": 11,
+          "quarter_grid_single_pass": 18
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              1,
+              1
+            ],
+            "bbox_cells": 3,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 305.4920004180734,
+            "whole_active_cells_area_km2": 1966.08
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              2,
+              2
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 305.49200041807353,
+            "whole_active_cells_area_km2": 1146.88
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              0,
+              1,
+              2
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 5,
+            "interior_cells": 0,
+            "boundary_cells": 5,
+            "clipped_area_km2": 305.4920004180734,
+            "whole_active_cells_area_km2": 1638.4
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              0,
+              2,
+              1
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 305.4920004180735,
+            "whole_active_cells_area_km2": 1310.72
+          },
+          "half_grid_single_pass": 4,
+          "quarter_grid_single_pass": 7
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/5505984",
+      "name": "海淀区",
+      "source_sha256": "085ea496c4e5765a375781ee32d53fb0e94b32f41b6aa562634e9201bb5fb742",
+      "projected_area_km2": 430.5164199610189,
+      "component_areas_km2": [
+        430.5164199610189
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              -16,
+              1,
+              4
+            ],
+            "bbox_cells": 380,
+            "intersecting_cells": 216,
+            "interior_cells": 125,
+            "boundary_cells": 91,
+            "clipped_area_km2": 430.5164199610201,
+            "whole_active_cells_area_km2": 552.96
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -36,
+              -32,
+              2,
+              8
+            ],
+            "bbox_cells": 1520,
+            "intersecting_cells": 770,
+            "interior_cells": 576,
+            "boundary_cells": 194,
+            "clipped_area_km2": 430.51641996102063,
+            "whole_active_cells_area_km2": 492.8
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              -32,
+              1,
+              8
+            ],
+            "bbox_cells": 760,
+            "intersecting_cells": 404,
+            "interior_cells": 266,
+            "boundary_cells": 138,
+            "clipped_area_km2": 430.5164199610202,
+            "whole_active_cells_area_km2": 517.12
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -36,
+              -16,
+              2,
+              4
+            ],
+            "bbox_cells": 760,
+            "intersecting_cells": 408,
+            "interior_cells": 268,
+            "boundary_cells": 140,
+            "clipped_area_km2": 430.51641996102074,
+            "whole_active_cells_area_km2": 522.24
+          },
+          "half_grid_single_pass": 404,
+          "quarter_grid_single_pass": 770
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -4,
+              1,
+              1
+            ],
+            "bbox_cells": 30,
+            "intersecting_cells": 24,
+            "interior_cells": 4,
+            "boundary_cells": 20,
+            "clipped_area_km2": 430.51641996101955,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -8,
+              2,
+              2
+            ],
+            "bbox_cells": 120,
+            "intersecting_cells": 63,
+            "interior_cells": 25,
+            "boundary_cells": 38,
+            "clipped_area_km2": 430.51641996101984,
+            "whole_active_cells_area_km2": 645.12
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -8,
+              1,
+              2
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 38,
+            "interior_cells": 9,
+            "boundary_cells": 29,
+            "clipped_area_km2": 430.5164199610197,
+            "whole_active_cells_area_km2": 778.24
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -4,
+              2,
+              1
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 38,
+            "interior_cells": 10,
+            "boundary_cells": 28,
+            "clipped_area_km2": 430.5164199610197,
+            "whole_active_cells_area_km2": 778.24
+          },
+          "half_grid_single_pass": 38,
+          "quarter_grid_single_pass": 63
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              -2,
+              1,
+              1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 430.5164199610195,
+            "whole_active_cells_area_km2": 1638.4
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              -4,
+              2,
+              2
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 24,
+            "interior_cells": 4,
+            "boundary_cells": 20,
+            "clipped_area_km2": 430.51641996101955,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              -4,
+              1,
+              2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 16,
+            "interior_cells": 1,
+            "boundary_cells": 15,
+            "clipped_area_km2": 430.51641996101955,
+            "whole_active_cells_area_km2": 1310.72
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              -2,
+              2,
+              1
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 15,
+            "interior_cells": 1,
+            "boundary_cells": 14,
+            "clipped_area_km2": 430.51641996101955,
+            "whole_active_cells_area_km2": 1228.8
+          },
+          "half_grid_single_pass": 15,
+          "quarter_grid_single_pass": 24
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              1,
+              1
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 430.51641996101984,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -2,
+              2,
+              2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 430.5164199610195,
+            "whole_active_cells_area_km2": 1638.4
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              1,
+              2
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 430.51641996101984,
+            "whole_active_cells_area_km2": 2293.76
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -1,
+              2,
+              1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 430.5164199610196,
+            "whole_active_cells_area_km2": 1966.08
+          },
+          "half_grid_single_pass": 6,
+          "quarter_grid_single_pass": 10
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988897",
+      "name": "怀柔区",
+      "source_sha256": "5812d81faa84aace878b43d61ddf362e0b66ab3576247bc5b3871300f6ed1095",
+      "projected_area_km2": 2121.039489633618,
+      "component_areas_km2": [
+        2121.039489633618
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -78,
+              28,
+              -20
+            ],
+            "bbox_cells": 1914,
+            "intersecting_cells": 967,
+            "interior_cells": 688,
+            "boundary_cells": 279,
+            "clipped_area_km2": 2121.0394896336225,
+            "whole_active_cells_area_km2": 2475.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -156,
+              56,
+              -40
+            ],
+            "bbox_cells": 7656,
+            "intersecting_cells": 3599,
+            "interior_cells": 3017,
+            "boundary_cells": 582,
+            "clipped_area_km2": 2121.03948963362,
+            "whole_active_cells_area_km2": 2303.36
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -156,
+              28,
+              -40
+            ],
+            "bbox_cells": 3828,
+            "intersecting_cells": 1871,
+            "interior_cells": 1442,
+            "boundary_cells": 429,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 2394.88
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -78,
+              56,
+              -20
+            ],
+            "bbox_cells": 3828,
+            "intersecting_cells": 1863,
+            "interior_cells": 1444,
+            "boundary_cells": 419,
+            "clipped_area_km2": 2121.0394896336225,
+            "whole_active_cells_area_km2": 2384.64
+          },
+          "half_grid_single_pass": 1863,
+          "quarter_grid_single_pass": 3599
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -20,
+              7,
+              -5
+            ],
+            "bbox_cells": 135,
+            "intersecting_cells": 82,
+            "interior_cells": 25,
+            "boundary_cells": 57,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 3358.72
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -40,
+              14,
+              -10
+            ],
+            "bbox_cells": 540,
+            "intersecting_cells": 272,
+            "interior_cells": 142,
+            "boundary_cells": 130,
+            "clipped_area_km2": 2121.039489633623,
+            "whole_active_cells_area_km2": 2785.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -40,
+              7,
+              -10
+            ],
+            "bbox_cells": 270,
+            "intersecting_cells": 151,
+            "interior_cells": 60,
+            "boundary_cells": 91,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 3092.48
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -20,
+              14,
+              -5
+            ],
+            "bbox_cells": 270,
+            "intersecting_cells": 151,
+            "interior_cells": 62,
+            "boundary_cells": 89,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 3092.48
+          },
+          "half_grid_single_pass": 151,
+          "quarter_grid_single_pass": 272
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -10,
+              4,
+              -2
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 28,
+            "interior_cells": 3,
+            "boundary_cells": 25,
+            "clipped_area_km2": 2121.039489633621,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -20,
+              8,
+              -4
+            ],
+            "bbox_cells": 160,
+            "intersecting_cells": 82,
+            "interior_cells": 25,
+            "boundary_cells": 57,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 3358.72
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -20,
+              4,
+              -4
+            ],
+            "bbox_cells": 80,
+            "intersecting_cells": 52,
+            "interior_cells": 10,
+            "boundary_cells": 42,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 4259.84
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -10,
+              8,
+              -2
+            ],
+            "bbox_cells": 80,
+            "intersecting_cells": 47,
+            "interior_cells": 8,
+            "boundary_cells": 39,
+            "clipped_area_km2": 2121.039489633622,
+            "whole_active_cells_area_km2": 3850.24
+          },
+          "half_grid_single_pass": 47,
+          "quarter_grid_single_pass": 82
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -5,
+              2,
+              -1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 2121.0394896336215,
+            "whole_active_cells_area_km2": 7208.96
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -10,
+              4,
+              -2
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 28,
+            "interior_cells": 3,
+            "boundary_cells": 25,
+            "clipped_area_km2": 2121.039489633621,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -10,
+              2,
+              -2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 19,
+            "interior_cells": 0,
+            "boundary_cells": 19,
+            "clipped_area_km2": 2121.039489633621,
+            "whole_active_cells_area_km2": 6225.92
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -5,
+              4,
+              -1
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 16,
+            "interior_cells": 0,
+            "boundary_cells": 16,
+            "clipped_area_km2": 2121.0394896336215,
+            "whole_active_cells_area_km2": 5242.88
+          },
+          "half_grid_single_pass": 16,
+          "quarter_grid_single_pass": 28
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988898",
+      "name": "门头沟区",
+      "source_sha256": "ab04db36bf5d357b52c3878b4c9b2afedddbd57f45882be3770e8efd8357fde7",
+      "projected_area_km2": 1447.2114787069083,
+      "component_areas_km2": [
+        1447.2114787069083
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -52,
+              -17,
+              -10,
+              9
+            ],
+            "bbox_cells": 1092,
+            "intersecting_cells": 651,
+            "interior_cells": 478,
+            "boundary_cells": 173,
+            "clipped_area_km2": 1447.211478706903,
+            "whole_active_cells_area_km2": 1666.56
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -104,
+              -34,
+              -20,
+              18
+            ],
+            "bbox_cells": 4368,
+            "intersecting_cells": 2434,
+            "interior_cells": 2083,
+            "boundary_cells": 351,
+            "clipped_area_km2": 1447.2114787069042,
+            "whole_active_cells_area_km2": 1557.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -52,
+              -34,
+              -10,
+              18
+            ],
+            "bbox_cells": 2184,
+            "intersecting_cells": 1253,
+            "interior_cells": 1004,
+            "boundary_cells": 249,
+            "clipped_area_km2": 1447.211478706904,
+            "whole_active_cells_area_km2": 1603.84
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -104,
+              -17,
+              -20,
+              9
+            ],
+            "bbox_cells": 2184,
+            "intersecting_cells": 1263,
+            "interior_cells": 995,
+            "boundary_cells": 268,
+            "clipped_area_km2": 1447.2114787069036,
+            "whole_active_cells_area_km2": 1616.64
+          },
+          "half_grid_single_pass": 1253,
+          "quarter_grid_single_pass": 2434
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -13,
+              -5,
+              -2,
+              3
+            ],
+            "bbox_cells": 88,
+            "intersecting_cells": 55,
+            "interior_cells": 19,
+            "boundary_cells": 36,
+            "clipped_area_km2": 1447.2114787069047,
+            "whole_active_cells_area_km2": 2252.8
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -26,
+              -10,
+              -4,
+              6
+            ],
+            "bbox_cells": 352,
+            "intersecting_cells": 183,
+            "interior_cells": 99,
+            "boundary_cells": 84,
+            "clipped_area_km2": 1447.2114787069045,
+            "whole_active_cells_area_km2": 1873.92
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -13,
+              -10,
+              -2,
+              6
+            ],
+            "bbox_cells": 176,
+            "intersecting_cells": 99,
+            "interior_cells": 44,
+            "boundary_cells": 55,
+            "clipped_area_km2": 1447.2114787069038,
+            "whole_active_cells_area_km2": 2027.52
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -26,
+              -5,
+              -4,
+              3
+            ],
+            "bbox_cells": 176,
+            "intersecting_cells": 101,
+            "interior_cells": 42,
+            "boundary_cells": 59,
+            "clipped_area_km2": 1447.2114787069045,
+            "whole_active_cells_area_km2": 2068.48
+          },
+          "half_grid_single_pass": 99,
+          "quarter_grid_single_pass": 183
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -7,
+              -3,
+              -1,
+              2
+            ],
+            "bbox_cells": 30,
+            "intersecting_cells": 18,
+            "interior_cells": 2,
+            "boundary_cells": 16,
+            "clipped_area_km2": 1447.2114787069036,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -14,
+              -6,
+              -2,
+              4
+            ],
+            "bbox_cells": 120,
+            "intersecting_cells": 55,
+            "interior_cells": 19,
+            "boundary_cells": 36,
+            "clipped_area_km2": 1447.2114787069047,
+            "whole_active_cells_area_km2": 2252.8
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -7,
+              -6,
+              -1,
+              4
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 33,
+            "interior_cells": 7,
+            "boundary_cells": 26,
+            "clipped_area_km2": 1447.2114787069042,
+            "whole_active_cells_area_km2": 2703.36
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -14,
+              -3,
+              -2,
+              2
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 32,
+            "interior_cells": 6,
+            "boundary_cells": 26,
+            "clipped_area_km2": 1447.211478706904,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "half_grid_single_pass": 32,
+          "quarter_grid_single_pass": 55
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -2,
+              0,
+              1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 1447.2114787069038,
+            "whole_active_cells_area_km2": 5898.24
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -4,
+              0,
+              2
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 18,
+            "interior_cells": 2,
+            "boundary_cells": 16,
+            "clipped_area_km2": 1447.2114787069036,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -4,
+              0,
+              2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 12,
+            "interior_cells": 0,
+            "boundary_cells": 12,
+            "clipped_area_km2": 1447.2114787069038,
+            "whole_active_cells_area_km2": 3932.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -2,
+              0,
+              1
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 13,
+            "interior_cells": 0,
+            "boundary_cells": 13,
+            "clipped_area_km2": 1447.2114787069036,
+            "whole_active_cells_area_km2": 4259.84
+          },
+          "half_grid_single_pass": 12,
+          "quarter_grid_single_pass": 18
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988899",
+      "name": "密云区",
+      "source_sha256": "0488f456ec07e54d0a2c569b60f90af433dc28e088a7da5589dcfad183d3751d",
+      "projected_area_km2": 2224.206015052196,
+      "component_areas_km2": [
+        2224.206015052196
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              15,
+              -60,
+              61,
+              -19
+            ],
+            "bbox_cells": 1886,
+            "intersecting_cells": 981,
+            "interior_cells": 753,
+            "boundary_cells": 228,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 2511.36
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              30,
+              -120,
+              122,
+              -38
+            ],
+            "bbox_cells": 7544,
+            "intersecting_cells": 3720,
+            "interior_cells": 3237,
+            "boundary_cells": 483,
+            "clipped_area_km2": 2224.2060150521993,
+            "whole_active_cells_area_km2": 2380.8
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              15,
+              -120,
+              61,
+              -38
+            ],
+            "bbox_cells": 3772,
+            "intersecting_cells": 1911,
+            "interior_cells": 1570,
+            "boundary_cells": 341,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 2446.08
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              30,
+              -60,
+              122,
+              -19
+            ],
+            "bbox_cells": 3772,
+            "intersecting_cells": 1909,
+            "interior_cells": 1556,
+            "boundary_cells": 353,
+            "clipped_area_km2": 2224.2060150521993,
+            "whole_active_cells_area_km2": 2443.52
+          },
+          "half_grid_single_pass": 1909,
+          "quarter_grid_single_pass": 3720
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              3,
+              -15,
+              16,
+              -4
+            ],
+            "bbox_cells": 143,
+            "intersecting_cells": 81,
+            "interior_cells": 37,
+            "boundary_cells": 44,
+            "clipped_area_km2": 2224.2060150521997,
+            "whole_active_cells_area_km2": 3317.76
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              6,
+              -30,
+              32,
+              -8
+            ],
+            "bbox_cells": 572,
+            "intersecting_cells": 272,
+            "interior_cells": 166,
+            "boundary_cells": 106,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 2785.28
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              3,
+              -30,
+              16,
+              -8
+            ],
+            "bbox_cells": 286,
+            "intersecting_cells": 146,
+            "interior_cells": 78,
+            "boundary_cells": 68,
+            "clipped_area_km2": 2224.206015052199,
+            "whole_active_cells_area_km2": 2990.08
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              6,
+              -15,
+              32,
+              -4
+            ],
+            "bbox_cells": 286,
+            "intersecting_cells": 148,
+            "interior_cells": 74,
+            "boundary_cells": 74,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 3031.04
+          },
+          "half_grid_single_pass": 146,
+          "quarter_grid_single_pass": 272
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -8,
+              8,
+              -2
+            ],
+            "bbox_cells": 42,
+            "intersecting_cells": 26,
+            "interior_cells": 4,
+            "boundary_cells": 22,
+            "clipped_area_km2": 2224.2060150521997,
+            "whole_active_cells_area_km2": 4259.84
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -16,
+              16,
+              -4
+            ],
+            "bbox_cells": 168,
+            "intersecting_cells": 81,
+            "interior_cells": 37,
+            "boundary_cells": 44,
+            "clipped_area_km2": 2224.2060150521997,
+            "whole_active_cells_area_km2": 3317.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -16,
+              8,
+              -4
+            ],
+            "bbox_cells": 84,
+            "intersecting_cells": 43,
+            "interior_cells": 12,
+            "boundary_cells": 31,
+            "clipped_area_km2": 2224.2060150521997,
+            "whole_active_cells_area_km2": 3522.56
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -8,
+              16,
+              -2
+            ],
+            "bbox_cells": 84,
+            "intersecting_cells": 48,
+            "interior_cells": 14,
+            "boundary_cells": 34,
+            "clipped_area_km2": 2224.2060150522007,
+            "whole_active_cells_area_km2": 3932.16
+          },
+          "half_grid_single_pass": 43,
+          "quarter_grid_single_pass": 81
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              4,
+              -1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 5898.24
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -8,
+              8,
+              -2
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 26,
+            "interior_cells": 4,
+            "boundary_cells": 22,
+            "clipped_area_km2": 2224.2060150521997,
+            "whole_active_cells_area_km2": 4259.84
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -8,
+              4,
+              -2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 14,
+            "interior_cells": 0,
+            "boundary_cells": 14,
+            "clipped_area_km2": 2224.2060150522007,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              8,
+              -1
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 17,
+            "interior_cells": 2,
+            "boundary_cells": 15,
+            "clipped_area_km2": 2224.2060150522,
+            "whole_active_cells_area_km2": 5570.56
+          },
+          "half_grid_single_pass": 14,
+          "quarter_grid_single_pass": 26
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988900",
+      "name": "平谷区",
+      "source_sha256": "ecc86217c05b73b42b60c09ed52005ddcaa22fe9bf4c1aa49b4d15c8ac258363",
+      "projected_area_km2": 947.2164930417101,
+      "component_areas_km2": [
+        947.2164930417101
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              29,
+              -31,
+              55,
+              -6
+            ],
+            "bbox_cells": 650,
+            "intersecting_cells": 432,
+            "interior_cells": 312,
+            "boundary_cells": 120,
+            "clipped_area_km2": 947.2164930417115,
+            "whole_active_cells_area_km2": 1105.92
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              58,
+              -62,
+              110,
+              -12
+            ],
+            "bbox_cells": 2600,
+            "intersecting_cells": 1612,
+            "interior_cells": 1352,
+            "boundary_cells": 260,
+            "clipped_area_km2": 947.2164930417113,
+            "whole_active_cells_area_km2": 1031.68
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              29,
+              -62,
+              55,
+              -12
+            ],
+            "bbox_cells": 1300,
+            "intersecting_cells": 833,
+            "interior_cells": 650,
+            "boundary_cells": 183,
+            "clipped_area_km2": 947.2164930417109,
+            "whole_active_cells_area_km2": 1066.24
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              58,
+              -31,
+              110,
+              -6
+            ],
+            "bbox_cells": 1300,
+            "intersecting_cells": 837,
+            "interior_cells": 650,
+            "boundary_cells": 187,
+            "clipped_area_km2": 947.2164930417119,
+            "whole_active_cells_area_km2": 1071.36
+          },
+          "half_grid_single_pass": 833,
+          "quarter_grid_single_pass": 1612
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              7,
+              -8,
+              14,
+              -1
+            ],
+            "bbox_cells": 49,
+            "intersecting_cells": 36,
+            "interior_cells": 10,
+            "boundary_cells": 26,
+            "clipped_area_km2": 947.2164930417123,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              14,
+              -16,
+              28,
+              -2
+            ],
+            "bbox_cells": 196,
+            "intersecting_cells": 123,
+            "interior_cells": 64,
+            "boundary_cells": 59,
+            "clipped_area_km2": 947.2164930417118,
+            "whole_active_cells_area_km2": 1259.52
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              7,
+              -16,
+              14,
+              -2
+            ],
+            "bbox_cells": 98,
+            "intersecting_cells": 67,
+            "interior_cells": 26,
+            "boundary_cells": 41,
+            "clipped_area_km2": 947.2164930417124,
+            "whole_active_cells_area_km2": 1372.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              14,
+              -8,
+              28,
+              -1
+            ],
+            "bbox_cells": 98,
+            "intersecting_cells": 67,
+            "interior_cells": 25,
+            "boundary_cells": 42,
+            "clipped_area_km2": 947.216493041712,
+            "whole_active_cells_area_km2": 1372.16
+          },
+          "half_grid_single_pass": 67,
+          "quarter_grid_single_pass": 123
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              3,
+              -4,
+              7,
+              0
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 13,
+            "interior_cells": 1,
+            "boundary_cells": 12,
+            "clipped_area_km2": 947.2164930417125,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              6,
+              -8,
+              14,
+              0
+            ],
+            "bbox_cells": 64,
+            "intersecting_cells": 36,
+            "interior_cells": 10,
+            "boundary_cells": 26,
+            "clipped_area_km2": 947.2164930417123,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              3,
+              -8,
+              7,
+              0
+            ],
+            "bbox_cells": 32,
+            "intersecting_cells": 22,
+            "interior_cells": 3,
+            "boundary_cells": 19,
+            "clipped_area_km2": 947.2164930417124,
+            "whole_active_cells_area_km2": 1802.24
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              6,
+              -4,
+              14,
+              0
+            ],
+            "bbox_cells": 32,
+            "intersecting_cells": 21,
+            "interior_cells": 3,
+            "boundary_cells": 18,
+            "clipped_area_km2": 947.2164930417124,
+            "whole_active_cells_area_km2": 1720.32
+          },
+          "half_grid_single_pass": 21,
+          "quarter_grid_single_pass": 36
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -2,
+              4,
+              0
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 947.2164930417122,
+            "whole_active_cells_area_km2": 3932.16
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -4,
+              8,
+              0
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 13,
+            "interior_cells": 1,
+            "boundary_cells": 12,
+            "clipped_area_km2": 947.2164930417125,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -4,
+              4,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 947.2164930417123,
+            "whole_active_cells_area_km2": 3276.8
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -2,
+              8,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 8,
+            "interior_cells": 0,
+            "boundary_cells": 8,
+            "clipped_area_km2": 947.2164930417123,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "half_grid_single_pass": 8,
+          "quarter_grid_single_pass": 13
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/5505985",
+      "name": "石景山区",
+      "source_sha256": "79e9505b8ab2e863711e3839bf99d7032129c71035a5c0550bd994e99345c2e1",
+      "projected_area_km2": 84.06327659852379,
+      "component_areas_km2": [
+        84.06327659852379
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -15,
+              -4,
+              -6,
+              5
+            ],
+            "bbox_cells": 81,
+            "intersecting_cells": 51,
+            "interior_cells": 13,
+            "boundary_cells": 38,
+            "clipped_area_km2": 84.06327659852361,
+            "whole_active_cells_area_km2": 130.56
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -30,
+              -8,
+              -12,
+              10
+            ],
+            "bbox_cells": 324,
+            "intersecting_cells": 170,
+            "interior_cells": 97,
+            "boundary_cells": 73,
+            "clipped_area_km2": 84.06327659852357,
+            "whole_active_cells_area_km2": 108.8
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -15,
+              -8,
+              -6,
+              10
+            ],
+            "bbox_cells": 162,
+            "intersecting_cells": 97,
+            "interior_cells": 41,
+            "boundary_cells": 56,
+            "clipped_area_km2": 84.06327659852363,
+            "whole_active_cells_area_km2": 124.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -30,
+              -4,
+              -12,
+              5
+            ],
+            "bbox_cells": 162,
+            "intersecting_cells": 91,
+            "interior_cells": 36,
+            "boundary_cells": 55,
+            "clipped_area_km2": 84.06327659852357,
+            "whole_active_cells_area_km2": 116.48
+          },
+          "half_grid_single_pass": 91,
+          "quarter_grid_single_pass": 170
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -1,
+              -1,
+              2
+            ],
+            "bbox_cells": 9,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 84.0632765985237,
+            "whole_active_cells_area_km2": 245.76
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -2,
+              -2,
+              4
+            ],
+            "bbox_cells": 36,
+            "intersecting_cells": 17,
+            "interior_cells": 1,
+            "boundary_cells": 16,
+            "clipped_area_km2": 84.06327659852367,
+            "whole_active_cells_area_km2": 174.08
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -2,
+              -1,
+              4
+            ],
+            "bbox_cells": 18,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 84.06327659852369,
+            "whole_active_cells_area_km2": 225.28
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -1,
+              -2,
+              2
+            ],
+            "bbox_cells": 18,
+            "intersecting_cells": 10,
+            "interior_cells": 0,
+            "boundary_cells": 10,
+            "clipped_area_km2": 84.06327659852367,
+            "whole_active_cells_area_km2": 204.8
+          },
+          "half_grid_single_pass": 10,
+          "quarter_grid_single_pass": 17
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              0,
+              1
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 84.06327659852377,
+            "whole_active_cells_area_km2": 491.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -2,
+              0,
+              2
+            ],
+            "bbox_cells": 16,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 84.0632765985237,
+            "whole_active_cells_area_km2": 245.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              0,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 4,
+            "interior_cells": 0,
+            "boundary_cells": 4,
+            "clipped_area_km2": 84.06327659852379,
+            "whole_active_cells_area_km2": 327.68
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -1,
+              0,
+              1
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 5,
+            "interior_cells": 0,
+            "boundary_cells": 5,
+            "clipped_area_km2": 84.06327659852367,
+            "whole_active_cells_area_km2": 409.6
+          },
+          "half_grid_single_pass": 4,
+          "quarter_grid_single_pass": 6
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              0,
+              1
+            ],
+            "bbox_cells": 2,
+            "intersecting_cells": 2,
+            "interior_cells": 0,
+            "boundary_cells": 2,
+            "clipped_area_km2": 84.06327659852369,
+            "whole_active_cells_area_km2": 1310.72
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              0,
+              2
+            ],
+            "bbox_cells": 8,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 84.06327659852377,
+            "whole_active_cells_area_km2": 491.52
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              0,
+              2
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 2,
+            "interior_cells": 0,
+            "boundary_cells": 2,
+            "clipped_area_km2": 84.06327659852369,
+            "whole_active_cells_area_km2": 655.36
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              0,
+              1
+            ],
+            "bbox_cells": 4,
+            "intersecting_cells": 3,
+            "interior_cells": 0,
+            "boundary_cells": 3,
+            "clipped_area_km2": 84.06327659852377,
+            "whole_active_cells_area_km2": 983.04
+          },
+          "half_grid_single_pass": 2,
+          "quarter_grid_single_pass": 3
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988901",
+      "name": "顺义区",
+      "source_sha256": "bd0eda2c8ce6257c6fce2ef25877e9d452aea1f3f288581afb115ed697975f20",
+      "projected_area_km2": 1008.3972864564287,
+      "component_areas_km2": [
+        1008.3972864564287
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              4,
+              -26,
+              33,
+              -4
+            ],
+            "bbox_cells": 638,
+            "intersecting_cells": 464,
+            "interior_cells": 331,
+            "boundary_cells": 133,
+            "clipped_area_km2": 1008.3972864564289,
+            "whole_active_cells_area_km2": 1187.84
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              8,
+              -52,
+              66,
+              -8
+            ],
+            "bbox_cells": 2552,
+            "intersecting_cells": 1721,
+            "interior_cells": 1423,
+            "boundary_cells": 298,
+            "clipped_area_km2": 1008.3972864564287,
+            "whole_active_cells_area_km2": 1101.44
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              4,
+              -52,
+              33,
+              -8
+            ],
+            "bbox_cells": 1276,
+            "intersecting_cells": 894,
+            "interior_cells": 685,
+            "boundary_cells": 209,
+            "clipped_area_km2": 1008.3972864564279,
+            "whole_active_cells_area_km2": 1144.32
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              8,
+              -26,
+              66,
+              -4
+            ],
+            "bbox_cells": 1276,
+            "intersecting_cells": 892,
+            "interior_cells": 686,
+            "boundary_cells": 206,
+            "clipped_area_km2": 1008.3972864564292,
+            "whole_active_cells_area_km2": 1141.76
+          },
+          "half_grid_single_pass": 892,
+          "quarter_grid_single_pass": 1721
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -7,
+              9,
+              -1
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 38,
+            "interior_cells": 13,
+            "boundary_cells": 25,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 1556.48
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -14,
+              18,
+              -2
+            ],
+            "bbox_cells": 192,
+            "intersecting_cells": 132,
+            "interior_cells": 70,
+            "boundary_cells": 62,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 1351.68
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -14,
+              9,
+              -2
+            ],
+            "bbox_cells": 96,
+            "intersecting_cells": 70,
+            "interior_cells": 28,
+            "boundary_cells": 42,
+            "clipped_area_km2": 1008.3972864564288,
+            "whole_active_cells_area_km2": 1433.6
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -7,
+              18,
+              -1
+            ],
+            "bbox_cells": 96,
+            "intersecting_cells": 73,
+            "interior_cells": 31,
+            "boundary_cells": 42,
+            "clipped_area_km2": 1008.3972864564287,
+            "whole_active_cells_area_km2": 1495.04
+          },
+          "half_grid_single_pass": 70,
+          "quarter_grid_single_pass": 132
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              5,
+              0
+            ],
+            "bbox_cells": 20,
+            "intersecting_cells": 14,
+            "interior_cells": 1,
+            "boundary_cells": 13,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 2293.76
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -8,
+              10,
+              0
+            ],
+            "bbox_cells": 80,
+            "intersecting_cells": 38,
+            "interior_cells": 13,
+            "boundary_cells": 25,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 1556.48
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -8,
+              5,
+              0
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 23,
+            "interior_cells": 5,
+            "boundary_cells": 18,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 1884.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              10,
+              0
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 23,
+            "interior_cells": 3,
+            "boundary_cells": 20,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 1884.16
+          },
+          "half_grid_single_pass": 23,
+          "quarter_grid_single_pass": 38
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              3,
+              0
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 5,
+            "interior_cells": 0,
+            "boundary_cells": 5,
+            "clipped_area_km2": 1008.3972864564287,
+            "whole_active_cells_area_km2": 3276.8
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              6,
+              0
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 14,
+            "interior_cells": 1,
+            "boundary_cells": 13,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 2293.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -4,
+              3,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 8,
+            "interior_cells": 0,
+            "boundary_cells": 8,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 2621.44
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              6,
+              0
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 1008.3972864564286,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_grid_single_pass": 8,
+          "quarter_grid_single_pass": 14
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988902",
+      "name": "通州区",
+      "source_sha256": "2ca46075ecadad0ab13584654ed9a9745017011ec3bef0f4eb2b8afbc70ff763",
+      "projected_area_km2": 905.3188567818419,
+      "component_areas_km2": [
+        905.3188567818419
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              7,
+              -7,
+              31,
+              25
+            ],
+            "bbox_cells": 768,
+            "intersecting_cells": 425,
+            "interior_cells": 285,
+            "boundary_cells": 140,
+            "clipped_area_km2": 905.3188567818399,
+            "whole_active_cells_area_km2": 1088.0
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              14,
+              -14,
+              62,
+              50
+            ],
+            "bbox_cells": 3072,
+            "intersecting_cells": 1572,
+            "interior_cells": 1266,
+            "boundary_cells": 306,
+            "clipped_area_km2": 905.31885678184,
+            "whole_active_cells_area_km2": 1006.08
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              7,
+              -14,
+              31,
+              50
+            ],
+            "bbox_cells": 1536,
+            "intersecting_cells": 822,
+            "interior_cells": 594,
+            "boundary_cells": 228,
+            "clipped_area_km2": 905.3188567818404,
+            "whole_active_cells_area_km2": 1052.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              14,
+              -7,
+              62,
+              25
+            ],
+            "bbox_cells": 1536,
+            "intersecting_cells": 812,
+            "interior_cells": 602,
+            "boundary_cells": 210,
+            "clipped_area_km2": 905.3188567818396,
+            "whole_active_cells_area_km2": 1039.36
+          },
+          "half_grid_single_pass": 812,
+          "quarter_grid_single_pass": 1572
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -2,
+              8,
+              7
+            ],
+            "bbox_cells": 63,
+            "intersecting_cells": 39,
+            "interior_cells": 10,
+            "boundary_cells": 29,
+            "clipped_area_km2": 905.318856781841,
+            "whole_active_cells_area_km2": 1597.44
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -4,
+              16,
+              14
+            ],
+            "bbox_cells": 252,
+            "intersecting_cells": 124,
+            "interior_cells": 58,
+            "boundary_cells": 66,
+            "clipped_area_km2": 905.3188567818414,
+            "whole_active_cells_area_km2": 1269.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              1,
+              -4,
+              8,
+              14
+            ],
+            "bbox_cells": 126,
+            "intersecting_cells": 73,
+            "interior_cells": 23,
+            "boundary_cells": 50,
+            "clipped_area_km2": 905.318856781841,
+            "whole_active_cells_area_km2": 1495.04
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              2,
+              -2,
+              16,
+              7
+            ],
+            "bbox_cells": 126,
+            "intersecting_cells": 67,
+            "interior_cells": 25,
+            "boundary_cells": 42,
+            "clipped_area_km2": 905.3188567818413,
+            "whole_active_cells_area_km2": 1372.16
+          },
+          "half_grid_single_pass": 67,
+          "quarter_grid_single_pass": 124
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -1,
+              4,
+              4
+            ],
+            "bbox_cells": 20,
+            "intersecting_cells": 13,
+            "interior_cells": 1,
+            "boundary_cells": 12,
+            "clipped_area_km2": 905.3188567818412,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              8,
+              8
+            ],
+            "bbox_cells": 80,
+            "intersecting_cells": 39,
+            "interior_cells": 10,
+            "boundary_cells": 29,
+            "clipped_area_km2": 905.318856781841,
+            "whole_active_cells_area_km2": 1597.44
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              4,
+              8
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 23,
+            "interior_cells": 2,
+            "boundary_cells": 21,
+            "clipped_area_km2": 905.3188567818409,
+            "whole_active_cells_area_km2": 1884.16
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -1,
+              8,
+              4
+            ],
+            "bbox_cells": 40,
+            "intersecting_cells": 23,
+            "interior_cells": 3,
+            "boundary_cells": 20,
+            "clipped_area_km2": 905.318856781841,
+            "whole_active_cells_area_km2": 1884.16
+          },
+          "half_grid_single_pass": 23,
+          "quarter_grid_single_pass": 39
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -1,
+              2,
+              2
+            ],
+            "bbox_cells": 6,
+            "intersecting_cells": 6,
+            "interior_cells": 0,
+            "boundary_cells": 6,
+            "clipped_area_km2": 905.3188567818415,
+            "whole_active_cells_area_km2": 3932.16
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              4,
+              4
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 13,
+            "interior_cells": 1,
+            "boundary_cells": 12,
+            "clipped_area_km2": 905.3188567818412,
+            "whole_active_cells_area_km2": 2129.92
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -2,
+              2,
+              4
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 905.3188567818415,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              0,
+              -1,
+              4,
+              2
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 905.3188567818412,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_grid_single_pass": 9,
+          "quarter_grid_single_pass": 13
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/568660",
+      "name": "西城区",
+      "source_sha256": "ff9342c867e28b6837581c2ddb8fc2c06673eced4fde441fd7b877012d447138",
+      "projected_area_km2": 160.4832623871737,
+      "component_areas_km2": [
+        72.98090913806357,
+        50.538043195503604,
+        36.96431005360653
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -3,
+              74,
+              54
+            ],
+            "bbox_cells": 4446,
+            "intersecting_cells": 104,
+            "interior_cells": 29,
+            "boundary_cells": 75,
+            "clipped_area_km2": 160.48326238717405,
+            "whole_active_cells_area_km2": 266.24
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -6,
+              148,
+              108
+            ],
+            "bbox_cells": 17784,
+            "intersecting_cells": 329,
+            "interior_cells": 171,
+            "boundary_cells": 158,
+            "clipped_area_km2": 160.48326238717388,
+            "whole_active_cells_area_km2": 210.56
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -4,
+              -6,
+              74,
+              108
+            ],
+            "bbox_cells": 8892,
+            "intersecting_cells": 183,
+            "interior_cells": 69,
+            "boundary_cells": 114,
+            "clipped_area_km2": 160.48326238717402,
+            "whole_active_cells_area_km2": 234.24
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -8,
+              -3,
+              148,
+              54
+            ],
+            "bbox_cells": 8892,
+            "intersecting_cells": 188,
+            "interior_cells": 71,
+            "boundary_cells": 117,
+            "clipped_area_km2": 160.48326238717382,
+            "whole_active_cells_area_km2": 240.64
+          },
+          "half_grid_single_pass": 183,
+          "quarter_grid_single_pass": 329
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              19,
+              14
+            ],
+            "bbox_cells": 300,
+            "intersecting_cells": 16,
+            "interior_cells": 0,
+            "boundary_cells": 16,
+            "clipped_area_km2": 160.48326238717354,
+            "whole_active_cells_area_km2": 655.36
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              38,
+              28
+            ],
+            "bbox_cells": 1200,
+            "intersecting_cells": 40,
+            "interior_cells": 5,
+            "boundary_cells": 35,
+            "clipped_area_km2": 160.48326238717488,
+            "whole_active_cells_area_km2": 409.6
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              19,
+              28
+            ],
+            "bbox_cells": 600,
+            "intersecting_cells": 25,
+            "interior_cells": 1,
+            "boundary_cells": 24,
+            "clipped_area_km2": 160.4832623871735,
+            "whole_active_cells_area_km2": 512.0
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              38,
+              14
+            ],
+            "bbox_cells": 600,
+            "intersecting_cells": 26,
+            "interior_cells": 1,
+            "boundary_cells": 25,
+            "clipped_area_km2": 160.48326238717488,
+            "whole_active_cells_area_km2": 532.48
+          },
+          "half_grid_single_pass": 25,
+          "quarter_grid_single_pass": 40
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              10,
+              7
+            ],
+            "bbox_cells": 88,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 160.4832623871738,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              20,
+              14
+            ],
+            "bbox_cells": 352,
+            "intersecting_cells": 16,
+            "interior_cells": 0,
+            "boundary_cells": 16,
+            "clipped_area_km2": 160.48326238717354,
+            "whole_active_cells_area_km2": 655.36
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              10,
+              14
+            ],
+            "bbox_cells": 176,
+            "intersecting_cells": 13,
+            "interior_cells": 0,
+            "boundary_cells": 13,
+            "clipped_area_km2": 160.48326238717388,
+            "whole_active_cells_area_km2": 1064.96
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              20,
+              7
+            ],
+            "bbox_cells": 176,
+            "intersecting_cells": 11,
+            "interior_cells": 0,
+            "boundary_cells": 11,
+            "clipped_area_km2": 160.48326238717343,
+            "whole_active_cells_area_km2": 901.12
+          },
+          "half_grid_single_pass": 11,
+          "quarter_grid_single_pass": 16
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -1,
+              5,
+              4
+            ],
+            "bbox_cells": 30,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 160.48326238717382,
+            "whole_active_cells_area_km2": 4587.52
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -2,
+              10,
+              8
+            ],
+            "bbox_cells": 120,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 160.4832623871738,
+            "whole_active_cells_area_km2": 1474.56
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -1,
+              -2,
+              5,
+              8
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 7,
+            "interior_cells": 0,
+            "boundary_cells": 7,
+            "clipped_area_km2": 160.48326238717382,
+            "whole_active_cells_area_km2": 2293.76
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -2,
+              -1,
+              10,
+              4
+            ],
+            "bbox_cells": 60,
+            "intersecting_cells": 9,
+            "interior_cells": 0,
+            "boundary_cells": 9,
+            "clipped_area_km2": 160.4832623871738,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_grid_single_pass": 7,
+          "quarter_grid_single_pass": 9
+        }
+      ]
+    },
+    {
+      "id": "osm/relation/2988903",
+      "name": "延庆区",
+      "source_sha256": "fb39c66a84dc6d99d571f5c407d2e9903ff6d6bdd2524f95ea76c7c3ef9cd0cc",
+      "projected_area_km2": 1993.8379755260767,
+      "component_areas_km2": [
+        1993.8379755260767
+      ],
+      "scales": [
+        {
+          "meters_per_pixel": 1.5625,
+          "windows_1024": {
+            "cell_size_m": [
+              1600.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -34,
+              -60,
+              11,
+              -22
+            ],
+            "bbox_cells": 1710,
+            "intersecting_cells": 882,
+            "interior_cells": 673,
+            "boundary_cells": 209,
+            "clipped_area_km2": 1993.8379755260767,
+            "whole_active_cells_area_km2": 2257.92
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              800.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -68,
+              -120,
+              22,
+              -44
+            ],
+            "bbox_cells": 6840,
+            "intersecting_cells": 3334,
+            "interior_cells": 2887,
+            "boundary_cells": 447,
+            "clipped_area_km2": 1993.8379755260773,
+            "whole_active_cells_area_km2": 2133.76
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              1600.0,
+              800.0
+            ],
+            "index_bounds_exclusive": [
+              -34,
+              -120,
+              11,
+              -44
+            ],
+            "bbox_cells": 3420,
+            "intersecting_cells": 1717,
+            "interior_cells": 1394,
+            "boundary_cells": 323,
+            "clipped_area_km2": 1993.8379755260771,
+            "whole_active_cells_area_km2": 2197.76
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              800.0,
+              1600.0
+            ],
+            "index_bounds_exclusive": [
+              -68,
+              -60,
+              22,
+              -22
+            ],
+            "bbox_cells": 3420,
+            "intersecting_cells": 1717,
+            "interior_cells": 1395,
+            "boundary_cells": 322,
+            "clipped_area_km2": 1993.8379755260771,
+            "whole_active_cells_area_km2": 2197.76
+          },
+          "half_grid_single_pass": 1717,
+          "quarter_grid_single_pass": 3334
+        },
+        {
+          "meters_per_pixel": 6.25,
+          "windows_1024": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -9,
+              -15,
+              3,
+              -5
+            ],
+            "bbox_cells": 120,
+            "intersecting_cells": 72,
+            "interior_cells": 29,
+            "boundary_cells": 43,
+            "clipped_area_km2": 1993.8379755260778,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              3200.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              -30,
+              6,
+              -10
+            ],
+            "bbox_cells": 480,
+            "intersecting_cells": 244,
+            "interior_cells": 146,
+            "boundary_cells": 98,
+            "clipped_area_km2": 1993.8379755260773,
+            "whole_active_cells_area_km2": 2498.56
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              6400.0,
+              3200.0
+            ],
+            "index_bounds_exclusive": [
+              -9,
+              -30,
+              3,
+              -10
+            ],
+            "bbox_cells": 240,
+            "intersecting_cells": 131,
+            "interior_cells": 64,
+            "boundary_cells": 67,
+            "clipped_area_km2": 1993.837975526078,
+            "whole_active_cells_area_km2": 2682.88
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              3200.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -18,
+              -15,
+              6,
+              -5
+            ],
+            "bbox_cells": 240,
+            "intersecting_cells": 135,
+            "interior_cells": 66,
+            "boundary_cells": 69,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 2764.8
+          },
+          "half_grid_single_pass": 131,
+          "quarter_grid_single_pass": 244
+        },
+        {
+          "meters_per_pixel": 12.5,
+          "windows_1024": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -8,
+              2,
+              -2
+            ],
+            "bbox_cells": 42,
+            "intersecting_cells": 25,
+            "interior_cells": 4,
+            "boundary_cells": 21,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 4096.0
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              6400.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -16,
+              4,
+              -4
+            ],
+            "bbox_cells": 168,
+            "intersecting_cells": 72,
+            "interior_cells": 29,
+            "boundary_cells": 43,
+            "clipped_area_km2": 1993.8379755260778,
+            "whole_active_cells_area_km2": 2949.12
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              12800.0,
+              6400.0
+            ],
+            "index_bounds_exclusive": [
+              -5,
+              -16,
+              2,
+              -4
+            ],
+            "bbox_cells": 84,
+            "intersecting_cells": 41,
+            "interior_cells": 10,
+            "boundary_cells": 31,
+            "clipped_area_km2": 1993.837975526078,
+            "whole_active_cells_area_km2": 3358.72
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              6400.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -10,
+              -8,
+              4,
+              -2
+            ],
+            "bbox_cells": 84,
+            "intersecting_cells": 43,
+            "interior_cells": 12,
+            "boundary_cells": 31,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 3522.56
+          },
+          "half_grid_single_pass": 41,
+          "quarter_grid_single_pass": 72
+        },
+        {
+          "meters_per_pixel": 25.0,
+          "windows_1024": {
+            "cell_size_m": [
+              25600.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              -4,
+              1,
+              -1
+            ],
+            "bbox_cells": 12,
+            "intersecting_cells": 8,
+            "interior_cells": 0,
+            "boundary_cells": 8,
+            "clipped_area_km2": 1993.8379755260773,
+            "whole_active_cells_area_km2": 5242.88
+          },
+          "quadrants_512": {
+            "cell_size_m": [
+              12800.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              -8,
+              2,
+              -2
+            ],
+            "bbox_cells": 48,
+            "intersecting_cells": 25,
+            "interior_cells": 4,
+            "boundary_cells": 21,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 4096.0
+          },
+          "half_window_horizontal": {
+            "cell_size_m": [
+              25600.0,
+              12800.0
+            ],
+            "index_bounds_exclusive": [
+              -3,
+              -8,
+              1,
+              -2
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 15,
+            "interior_cells": 0,
+            "boundary_cells": 15,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 4915.2
+          },
+          "half_window_vertical": {
+            "cell_size_m": [
+              12800.0,
+              25600.0
+            ],
+            "index_bounds_exclusive": [
+              -6,
+              -4,
+              2,
+              -1
+            ],
+            "bbox_cells": 24,
+            "intersecting_cells": 15,
+            "interior_cells": 0,
+            "boundary_cells": 15,
+            "clipped_area_km2": 1993.8379755260776,
+            "whole_active_cells_area_km2": 4915.2
+          },
+          "half_grid_single_pass": 15,
+          "quarter_grid_single_pass": 25
+        }
+      ]
+    }
+  ],
+  "warning": "All polygon components retained. Shared boundary cells are counted in multiple districts; do not sum district cell counts into a city call estimate. These are OSM snapshot measurements, not official statistical areas."
+}

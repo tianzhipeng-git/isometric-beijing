@@ -1,0 +1,168 @@
+/* ==========================================================================
+   All-Achievements First-Visit Celebration Overlay
+   ========================================================================== */
+
+.passport-celebration {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: radial-gradient(circle at center, rgba(24, 20, 16, 0.82) 0%, rgba(8, 10, 18, 0.92) 72%);
+  backdrop-filter: blur(5px);
+  animation: passport-celebration-fade 0.3s var(--ease-snappy) both;
+}
+
+.passport-celebration__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.passport-celebration__card {
+  position: relative;
+  z-index: 1;
+  width: min(440px, 100%);
+  padding: 28px 26px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  border-radius: var(--radius-sm);
+  border: 2px solid var(--gold-bright);
+  background:
+    radial-gradient(circle at top center, rgba(243, 199, 94, 0.2), transparent 58%),
+    linear-gradient(180deg, rgba(28, 33, 50, 0.98) 0%, rgba(14, 17, 28, 0.99) 100%);
+  box-shadow:
+    inset 0 0 0 2px #0b0e17,
+    inset 0 1px 0 rgba(255, 240, 196, 0.45),
+    0 0 42px rgba(243, 199, 94, 0.3),
+    0 18px 46px rgba(4, 6, 12, 0.85);
+  animation: passport-celebration-pop 0.48s var(--ease-arcade) both;
+}
+
+.passport-celebration__crest-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 112px;
+  height: 112px;
+}
+
+.passport-celebration__halo {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  background: conic-gradient(
+    from 0deg,
+    rgba(243, 199, 94, 0.45),
+    rgba(230, 85, 64, 0.14),
+    rgba(93, 232, 214, 0.35),
+    rgba(243, 199, 94, 0.12),
+    rgba(243, 199, 94, 0.45)
+  );
+  filter: blur(8px);
+  animation: passport-halo-spin 12s linear infinite;
+}
+
+.passport-celebration__seal {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  width: 86px;
+  height: 86px;
+  border-radius: 8px;
+  background: linear-gradient(160deg, #d63e2d 0%, #9b2217 100%);
+  border: 2.5px solid #fae094;
+  box-shadow:
+    inset 0 0 0 2px rgba(255, 240, 196, 0.25),
+    0 5px 0 #5b140d,
+    0 10px 24px rgba(243, 199, 94, 0.35);
+  transform: rotate(-4deg);
+  animation: passport-seal-stamp 0.52s var(--ease-arcade) 0.12s both;
+}
+
+.passport-celebration__seal span {
+  font-family: 'STKaiti', 'KaiTi', 'Songti SC', 'Noto Serif SC', serif;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  color: #fff6d1;
+}
+
+.passport-celebration__title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: var(--gold-bright);
+  text-shadow: 0 2px 12px rgba(243, 199, 94, 0.35);
+}
+
+.passport-celebration__stats {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
+
+.passport-celebration__stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 9px;
+  font-size: 11.5px;
+  font-weight: 800;
+  border-radius: 3px;
+  color: var(--text-ivory);
+  background: rgba(243, 199, 94, 0.12);
+  border: 1px solid rgba(243, 199, 94, 0.38);
+}
+
+.passport-celebration__thanks {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--text-stone);
+}
+
+.passport-celebration__btn {
+  margin-top: 4px;
+  min-width: 148px;
+}
+
+@keyframes passport-celebration-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes passport-celebration-pop {
+  from { opacity: 0; transform: translateY(14px) scale(0.92); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes passport-seal-stamp {
+  0% { opacity: 0; transform: scale(1.6) rotate(-14deg); }
+  70% { opacity: 1; transform: scale(0.94) rotate(-3deg); }
+  100% { opacity: 1; transform: scale(1) rotate(-4deg); }
+}
+
+@keyframes passport-halo-spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .passport-celebration,
+  .passport-celebration__card,
+  .passport-celebration__seal,
+  .passport-celebration__halo {
+    animation: none;
+  }
+}

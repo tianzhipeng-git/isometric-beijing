@@ -1,0 +1,18 @@
+{
+  "batchId": "batch-20261027T112854-79901d",
+  "reviewer": "assistant-batch-visual-review",
+  "reviewedAt": "2026-10-27T11:37:36.797526+00:00",
+  "candidates": [
+    "candidate-116",
+    "candidate-117",
+    "candidate-118",
+    "candidate-119"
+  ],
+  "reviewedImage": "batch-contact.png",
+  "reviewedImageSha256": "ecd13122c42fbc848cba3b1254ae58c7cc8a4abc4a8a3a5eabca0519e3401e80",
+  "decision": "accepted-for-preview",
+  "notes": "末组4块生成后统一查看batch-contact.png。116/117补齐主图边缘的少量可写像素，118/119按冻结GIS与市域蒙版绘制孤立片区的农田、道路和水体；范围外灰色参考保留。主要道路水系总体对应，细小线位、色板及接缝差异按用户要求接受。仅做批末整体目视检查，未逐块复看原尺寸细节，自动保护证据另列，边界仍dirty，不构成正式发布。",
+  "atlasOverview": "atlas-overview.png",
+  "atlasOverviewSha256": "f5fc2e3dcc3b415942627d9f6798cf29f2c049e231c80bc1f738a6211325b609",
+  "atlasOverviewNotes": "末组收尾后统一查看最终整图缩略图。主市域与孤立市域片区均有绘制内容，范围外参考保留；现有色板与接缝差异按用户标准接受，原核心过渡问题及边界复验状态保留。"
+}

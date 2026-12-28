@@ -1,0 +1,7 @@
+{
+  "sceneId": "beijing-coarse-v2",
+  "name": "星图卫星 + OSM 引导",
+  "version": "geovis-2025-z14-osm",
+  "dzi_url": "/scenes/beijing-coarse-v2/guided.dzi",
+  "maxZoom": 4
+}

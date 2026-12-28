@@ -1,0 +1,33 @@
+{
+  "scenes": [
+    "overview-central-25m-v1",
+    "overview-central-12m-v1"
+  ],
+  "sharedCenterProjected": [
+    446485.609853025,
+    4420987.65754997
+  ],
+  "crs": "EPSG:32650",
+  "fineOverviewInCoarse": {
+    "rect": [
+      256,
+      256,
+      512,
+      512
+    ],
+    "scale": 2
+  },
+  "coarseCoreRect": [
+    512,
+    512,
+    128,
+    128
+  ],
+  "fineCoreRect": [
+    512,
+    512,
+    256,
+    256
+  ],
+  "scope": "Two nested scale trials; not full Beijing coverage or approved production scale"
+}

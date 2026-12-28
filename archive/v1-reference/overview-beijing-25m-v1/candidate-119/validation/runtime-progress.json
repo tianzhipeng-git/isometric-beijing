@@ -1,0 +1,55 @@
+{
+  "checkedAt": "2026-10-27T11:37:49.396339+00:00",
+  "sceneId": "beijing-overview-25m-v1",
+  "currentVersion": "version-7cfd3456b8ed",
+  "currentVersionStatus": "approved",
+  "coverage": {
+    "scopePixels": 26407703,
+    "artPixels": 26407703,
+    "missingPixels": 0,
+    "coverageFraction": 1.0
+  },
+  "dirtyDependencyCount": 337,
+  "approvedDependencyCount": 6,
+  "dependenciesByKind": {
+    "dirty": {
+      "edge": 236,
+      "junction": 101
+    },
+    "approved": {
+      "edge": 4,
+      "junction": 2
+    }
+  },
+  "openIssues": [
+    {
+      "id": "issue-73e5c56d2061",
+      "version_id": "version-070dff50bc25",
+      "text": "Inherited from overview-east-continuation-v1 / issue-83efd8d1f030: Core fine-region ground placement is exact, but the ring around [512,512,128,128] needs an art transition and visual review before publishing.",
+      "status": "open",
+      "created_at": "2026-10-25T19:55:38.233558+00:00"
+    }
+  ],
+  "releaseCount": 0,
+  "preview": {
+    "candidate": "candidate-119",
+    "version": "version-7cfd3456b8ed",
+    "reviewStatus": "approved",
+    "status": "pending",
+    "dziUrl": "/scenes/beijing-overview-25m-v1/previews/candidate-119/map.dzi",
+    "sourceSha256": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+    "checks": {
+      "versionExists": true,
+      "versionShaMatches": true,
+      "masterShaMatches": true,
+      "pointsAtCurrentVersion": true,
+      "coverageMatchesDatabase": true
+    }
+  },
+  "derivedFrom": [
+    "public/scenes/beijing-overview-25m-v1/preview.json",
+    "storage/scenes/beijing-overview-25m-v1/production.sqlite3",
+    "data/scenes/beijing-overview-25m-v1/art/candidate-119/master.png"
+  ],
+  "meaning": "独立运行库快照，不是正式发布。preview.status=pending 表示制作预览；正式全市发布数为 releaseCount。dirtyDependencyCount 只统计当前版本，待逐项复验，不等于已确认缺陷数。"
+}

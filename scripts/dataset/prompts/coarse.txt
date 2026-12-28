@@ -1,0 +1,22 @@
+Transform the north-up satellite map of Beijing (12.5 m/px, 12.8×12.8 km) into a 1024×1024 crisp pixel-art game overworld map in **Lush Warm Indie Pixel-Art Style (Stardew Valley / Eastward palette)**, strictly matching the frozen Style Anchor (`c04-west-hills-summer-palace/output.png`).
+
+Style anchor inheritance (CRITICAL):
+- Match the Style Anchor's EXACT pixel granularity, color palette, outline thickness, road width/color, turquoise-teal water color, tree cluster style, mountain shading, and warm golden afternoon lighting so adjacent tiles stitch together seamlessly with zero tonal shift.
+
+Strict spatial & GIS fidelity:
+- Follow every cyan water polygon/canal/river and every yellow/gold road and interchange in the OSM-guided satellite input with exact 1:1 fidelity.
+- Keep ALL ground footprints strictly locked to the 1:1 north-up orthographic grid (no rotation, tilt, crop, or perspective warp).
+- Do not invent missing landmarks, roads, or lakes; no text, labels, borders, grids, UI elements, or watermarks.
+
+Pixel-art craft & subtle 2.5D relief:
+- Handcrafted indie pixel art with crisp hard-edged square pixel clusters, ZERO blurry anti-aliasing, ZERO watercolor wash, and ZERO photographic grain.
+- Subtle 2.5D architectural thickness appropriate for 12.5 m/px macro scale: clean sunlit rooftops, short south-facing wall strips, and compact cool indigo-plum drop shadows cast consistently toward the bottom-right (fixed upper-left / northwest afternoon sunlight).
+
+Consistent Beijing material palette (locked to Style Anchor):
+- Urban neighborhoods: miniature 2.5D pixel rooftops in warm slate-blue, terracotta orange-red, cream-ivory, and sunlit warm grey.
+- Historic imperial compounds (strictly only where present in the input): glowing imperial golden-amber glazed roofs and rich vermilion walls.
+- Roads & interchanges: clean warm sunlit sandstone-cream ribbons with crisp warm-brown pixel edges.
+- Water (all cyan areas in the OSM-guided input): luminous turquoise-teal flat pixel water with warm pale-mint shoreline edges and delicate pixel ripples.
+- Parks & trees: abundant rounded pixel-art foliage in warm sunlit chartreuse, rich mossy emerald, and deep blue-green canopy shadows.
+- Mountains & foothills: cohesive handcrafted pixel ridges with warm sunlit sage-and-gold northwest slopes and deep cool indigo-teal shaded southeast valleys.
+- Farmland & open fields: neat geometric patchwork of warm golden wheat, soft sage, and rich olive-green pixel fields.

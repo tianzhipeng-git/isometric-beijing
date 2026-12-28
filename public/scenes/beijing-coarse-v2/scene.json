@@ -1,0 +1,32 @@
+{
+  "id": "beijing-coarse-v2",
+  "name": "北京全市（12.5 m/px 基底）",
+  "width": 17408,
+  "height": 17408,
+  "metersPerPixel": 12.5,
+  "crs": "EPSG:32650",
+  "center": {
+    "longitude": 116.397026,
+    "latitude": 39.918058
+  },
+  "version": "v2-coarse-step1000",
+  "origin_32650": {
+    "x0": 356885.61,
+    "y0": 4548987.658
+  },
+  "referenceDetailRegions": [
+    {
+      "id": "fine-6th-ring",
+      "bounds": [
+        5248,
+        8320,
+        4352,
+        4096
+      ],
+      "sourceWidth": 34816,
+      "sourceHeight": 32768,
+      "dzi_url": "/scenes/beijing-coarse-v2/details/fine-6th-ring/reference.dzi",
+      "maxZoom": 4
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sceneId": "beijing-overview-25m-v1",
+  "candidate": "candidate-119",
+  "versionId": "version-7cfd3456b8ed",
+  "inputVersion": "version-89359d755bc8",
+  "masterSha256": "0c22bfec3e9aac370eaba87a453f8e99312d690a193115ea5b0ab2a74bedb270",
+  "decision": "approved",
+  "reviewer": "assistant-user-authorized-batch-pass",
+  "notes": "依据用户每10块生成后统一审图的指示，本块在自动资产链、范围及核心保护检查通过后暂接受为后续生成上下文；本步骤未逐块进行视觉审核，目视结论待整批生成后统一记录。道路水系细小差异按用户要求接受。",
+  "reviewedAt": "2026-10-27T11:36:35.229733+00:00",
+  "invariantsSha256": "b2dbcce1d805229a14365b521cac706203ed82f5fc5620af906049da20bdcc98",
+  "evidenceSha256": "7179bffe8a2fa29d581689e458762644843922621b167e79380342bb30379109",
+  "scope": "Production context acceptance only; boundary dependencies remain dirty; no release"
+}

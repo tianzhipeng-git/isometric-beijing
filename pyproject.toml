@@ -1,0 +1,13 @@
+[project]
+name = "beijing-pixel-production"
+version = "0.1.0"
+description = "Versioned local production pipeline for the Beijing pixel atlas"
+requires-python = ">=3.11"
+dependencies = ["fastapi>=0.115,<1", "uvicorn>=0.34,<1", "pillow>=11,<13", "python-multipart>=0.0.20,<1"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10", "httpx>=0.28,<1"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/production"]
+pythonpath = ["."]

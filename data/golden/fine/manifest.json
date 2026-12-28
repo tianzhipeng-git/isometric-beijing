@@ -1,0 +1,3206 @@
+{
+  "scale": "fine",
+  "mpp": 1.5625,
+  "zoom": 17,
+  "size": 1024,
+  "resampling": "lanczos",
+  "watermark_removed": true,
+  "osm_guided": false,
+  "style_anchor": "style-anchors/f01-forbidden-city-output.png",
+  "prompt_file": "scripts/dataset/prompts/fine.txt",
+  "total": 109,
+  "train_count": 101,
+  "val_count": 8,
+  "missing_tile_count": 0,
+  "samples": [
+    {
+      "id": "f05-temple-of-heaven",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": 3,
+      "bounds_32650": [
+        448085.61,
+        4414587.658,
+        449685.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.392755,
+        39.879755,
+        116.411592,
+        39.894266
+      ],
+      "tags": [
+        "historic",
+        "park",
+        "forest"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f05-temple-of-heaven/input.png",
+      "output": "f05-temple-of-heaven/output.png"
+    },
+    {
+      "id": "f06-qianmen-dashilar",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": 2,
+      "bounds_32650": [
+        448085.61,
+        4416187.658,
+        449685.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.392627,
+        39.89417,
+        116.411469,
+        39.908681
+      ],
+      "tags": [
+        "hutong",
+        "historic",
+        "commercial"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f06-qianmen-dashilar/input.png",
+      "output": "f06-qianmen-dashilar/output.png"
+    },
+    {
+      "id": "f07-xisi-baitasi",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": 0,
+      "bounds_32650": [
+        444885.61,
+        4419387.658,
+        446485.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.354921,
+        39.922798,
+        116.373778,
+        39.937315
+      ],
+      "tags": [
+        "hutong",
+        "historic",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f07-xisi-baitasi/input.png",
+      "output": "f07-xisi-baitasi/output.png"
+    },
+    {
+      "id": "f08-dongdan-dengshikou",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 1,
+      "bounds_32650": [
+        449685.61,
+        4417787.658,
+        451285.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.411222,
+        39.908681,
+        116.430064,
+        39.92319
+      ],
+      "tags": [
+        "hutong",
+        "commercial",
+        "historic"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f08-dongdan-dengshikou/input.png",
+      "output": "f08-dongdan-dengshikou/output.png"
+    },
+    {
+      "id": "f09-niujie-guanganmen",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": 3,
+      "bounds_32650": [
+        444885.61,
+        4414587.658,
+        446485.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.355326,
+        39.879553,
+        116.374171,
+        39.89407
+      ],
+      "tags": [
+        "hutong",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f09-niujie-guanganmen/input.png",
+      "output": "f09-niujie-guanganmen/output.png"
+    },
+    {
+      "id": "f10-hepingli-east",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": -2,
+      "bounds_32650": [
+        451285.61,
+        4422587.658,
+        452885.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.429585,
+        39.95202,
+        116.448435,
+        39.966526
+      ],
+      "tags": [
+        "old-residential",
+        "compound"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f10-hepingli-east/input.png",
+      "output": "f10-hepingli-east/output.png"
+    },
+    {
+      "id": "f11-fangzhuang",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 5,
+      "bounds_32650": [
+        451285.61,
+        4411387.658,
+        452885.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.430422,
+        39.851114,
+        116.449244,
+        39.86562
+      ],
+      "tags": [
+        "old-residential",
+        "new-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f11-fangzhuang/input.png",
+      "output": "f11-fangzhuang/output.png"
+    },
+    {
+      "id": "f12-baiwanzhuang-ganjiakou",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 0,
+      "bounds_32650": [
+        443285.61,
+        4419387.658,
+        444885.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.336195,
+        39.922692,
+        116.355056,
+        39.937213
+      ],
+      "tags": [
+        "old-residential",
+        "compound"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f12-baiwanzhuang-ganjiakou/input.png",
+      "output": "f12-baiwanzhuang-ganjiakou/output.png"
+    },
+    {
+      "id": "f13-puhuangyu",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": 5,
+      "bounds_32650": [
+        448085.61,
+        4411387.658,
+        449685.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.393009,
+        39.850924,
+        116.411838,
+        39.865436
+      ],
+      "tags": [
+        "old-residential",
+        "rail"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f13-puhuangyu/input.png",
+      "output": "f13-puhuangyu/output.png"
+    },
+    {
+      "id": "f14-jinsong-panjiayuan",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": 4,
+      "bounds_32650": [
+        452885.61,
+        4412987.658,
+        454485.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.449013,
+        39.86562,
+        116.467835,
+        39.880122
+      ],
+      "tags": [
+        "old-residential",
+        "new-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f14-jinsong-panjiayuan/input.png",
+      "output": "f14-jinsong-panjiayuan/output.png"
+    },
+    {
+      "id": "f15-fuxing-road-compounds",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": 2,
+      "bounds_32650": [
+        438485.61,
+        4416187.658,
+        440085.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.28032,
+        39.893528,
+        116.299184,
+        39.908057
+      ],
+      "tags": [
+        "compound",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f15-fuxing-road-compounds/input.png",
+      "output": "f15-fuxing-road-compounds/output.png"
+    },
+    {
+      "id": "f16-wangjing",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": -4,
+      "bounds_32650": [
+        454485.61,
+        4425787.658,
+        456085.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.46683,
+        39.981029,
+        116.48568,
+        39.995529
+      ],
+      "tags": [
+        "new-residential",
+        "highrise"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f16-wangjing/input.png",
+      "output": "f16-wangjing/output.png"
+    },
+    {
+      "id": "f17-lize-financial",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": 5,
+      "bounds_32650": [
+        440085.61,
+        4411387.658,
+        441685.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.299478,
+        39.850397,
+        116.318326,
+        39.864924
+      ],
+      "tags": [
+        "highrise",
+        "rail",
+        "park"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f17-lize-financial/input.png",
+      "output": "f17-lize-financial/output.png"
+    },
+    {
+      "id": "f18-financial-street",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": 1,
+      "bounds_32650": [
+        444885.61,
+        4417787.658,
+        446485.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.355056,
+        39.908383,
+        116.373909,
+        39.9229
+      ],
+      "tags": [
+        "highrise",
+        "cbd"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f18-financial-street/input.png",
+      "output": "f18-financial-street/output.png"
+    },
+    {
+      "id": "f19-zhongguancun",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": -3,
+      "bounds_32650": [
+        440085.61,
+        4424187.658,
+        441685.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.298302,
+        39.965716,
+        116.317182,
+        39.980243
+      ],
+      "tags": [
+        "highrise",
+        "campus"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f19-zhongguancun/input.png",
+      "output": "f19-zhongguancun/output.png"
+    },
+    {
+      "id": "f20-sanlitun-dongzhimen",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 0,
+      "bounds_32650": [
+        451285.61,
+        4419387.658,
+        452885.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.429825,
+        39.92319,
+        116.448667,
+        39.937696
+      ],
+      "tags": [
+        "highrise",
+        "commercial",
+        "embassy"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f20-sanlitun-dongzhimen/input.png",
+      "output": "f20-sanlitun-dongzhimen/output.png"
+    },
+    {
+      "id": "f21-liangmaqiao-yansha",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": -1,
+      "bounds_32650": [
+        452885.61,
+        4420987.658,
+        454485.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.448435,
+        39.937696,
+        116.467278,
+        39.952199
+      ],
+      "tags": [
+        "highrise",
+        "river",
+        "embassy"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f21-liangmaqiao-yansha/input.png",
+      "output": "f21-liangmaqiao-yansha/output.png"
+    },
+    {
+      "id": "f22-jiuxianqiao-798",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 6,
+      "row": -4,
+      "bounds_32650": [
+        456085.61,
+        4425787.658,
+        457685.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.485572,
+        39.981114,
+        116.504418,
+        39.99561
+      ],
+      "tags": [
+        "industrial",
+        "warehouse",
+        "art-district"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f22-jiuxianqiao-798/input.png",
+      "output": "f22-jiuxianqiao-798/output.png"
+    },
+    {
+      "id": "f23-dahongmen-muxiyuan",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": 7,
+      "bounds_32650": [
+        448085.61,
+        4408187.658,
+        449685.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.393263,
+        39.822094,
+        116.412084,
+        39.836605
+      ],
+      "tags": [
+        "warehouse",
+        "market",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f23-dahongmen-muxiyuan/input.png",
+      "output": "f23-dahongmen-muxiyuan/output.png"
+    },
+    {
+      "id": "f24-xiaohongmen-industrial",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": 7,
+      "bounds_32650": [
+        454485.61,
+        4408187.658,
+        456085.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.468058,
+        39.822461,
+        116.486864,
+        39.83696
+      ],
+      "tags": [
+        "industrial",
+        "warehouse"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f24-xiaohongmen-industrial/input.png",
+      "output": "f24-xiaohongmen-industrial/output.png"
+    },
+    {
+      "id": "f25-fengtai-science-park",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": 7,
+      "bounds_32650": [
+        438485.61,
+        4408187.658,
+        440085.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.281073,
+        39.821453,
+        116.299917,
+        39.835982
+      ],
+      "tags": [
+        "industrial",
+        "office-park"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f25-fengtai-science-park/input.png",
+      "output": "f25-fengtai-science-park/output.png"
+    },
+    {
+      "id": "f26-gaobeidian-tonghui",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 8,
+      "row": 2,
+      "bounds_32650": [
+        459285.61,
+        4416187.658,
+        460885.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.523657,
+        39.894782,
+        116.542472,
+        39.909273
+      ],
+      "tags": [
+        "river",
+        "industrial",
+        "new-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f26-gaobeidian-tonghui/input.png",
+      "output": "f26-gaobeidian-tonghui/output.png"
+    },
+    {
+      "id": "f27-beijing-south-station",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 4,
+      "bounds_32650": [
+        446485.61,
+        4412987.658,
+        448085.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.374171,
+        39.86524,
+        116.393009,
+        39.879755
+      ],
+      "tags": [
+        "rail",
+        "station"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f27-beijing-south-station/input.png",
+      "output": "f27-beijing-south-station/output.png"
+    },
+    {
+      "id": "f28-beijing-railway-station",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 2,
+      "bounds_32650": [
+        449685.61,
+        4416187.658,
+        451285.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.411346,
+        39.894266,
+        116.430183,
+        39.908775
+      ],
+      "tags": [
+        "rail",
+        "station",
+        "historic"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f28-beijing-railway-station/input.png",
+      "output": "f28-beijing-railway-station/output.png"
+    },
+    {
+      "id": "f29-xizhimen-north-station",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": -1,
+      "bounds_32650": [
+        443285.61,
+        4420987.658,
+        444885.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.336055,
+        39.937107,
+        116.354921,
+        39.951628
+      ],
+      "tags": [
+        "rail",
+        "station",
+        "interchange"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f29-xizhimen-north-station/input.png",
+      "output": "f29-xizhimen-north-station/output.png"
+    },
+    {
+      "id": "f30-fengtai-rail-yard",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": 6,
+      "bounds_32650": [
+        438485.61,
+        4409787.658,
+        440085.61,
+        4411387.658
+      ],
+      "bbox_wgs84": [
+        116.280922,
+        39.835868,
+        116.299771,
+        39.850397
+      ],
+      "tags": [
+        "rail",
+        "station",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f30-fengtai-rail-yard/input.png",
+      "output": "f30-fengtai-rail-yard/output.png"
+    },
+    {
+      "id": "f31-siyuan-bridge",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": -4,
+      "bounds_32650": [
+        452885.61,
+        4425787.658,
+        454485.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.448088,
+        39.980941,
+        116.466942,
+        39.995444
+      ],
+      "tags": [
+        "interchange",
+        "highway"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f31-siyuan-bridge/input.png",
+      "output": "f31-siyuan-bridge/output.png"
+    },
+    {
+      "id": "f32-sanyuan-bridge",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": -2,
+      "bounds_32650": [
+        452885.61,
+        4422587.658,
+        454485.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.44832,
+        39.952111,
+        116.467166,
+        39.966614
+      ],
+      "tags": [
+        "interchange",
+        "highway",
+        "river"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f32-sanyuan-bridge/input.png",
+      "output": "f32-sanyuan-bridge/output.png"
+    },
+    {
+      "id": "f33-wukesong-arena",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -6,
+      "row": 1,
+      "bounds_32650": [
+        436885.61,
+        4417787.658,
+        438485.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.261447,
+        39.907825,
+        116.28032,
+        39.922357
+      ],
+      "tags": [
+        "compound",
+        "arena",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f33-wukesong-arena/input.png",
+      "output": "f33-wukesong-arena/output.png"
+    },
+    {
+      "id": "f34-yuyuantan",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": 1,
+      "bounds_32650": [
+        441685.61,
+        4417787.658,
+        443285.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.317612,
+        39.908169,
+        116.336473,
+        39.922692
+      ],
+      "tags": [
+        "lake",
+        "park"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f34-yuyuantan/input.png",
+      "output": "f34-yuyuantan/output.png"
+    },
+    {
+      "id": "f35-zizhuyuan",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": -1,
+      "bounds_32650": [
+        441685.61,
+        4420987.658,
+        443285.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.317326,
+        39.936998,
+        116.336195,
+        39.951522
+      ],
+      "tags": [
+        "lake",
+        "park",
+        "campus"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f35-zizhuyuan/input.png",
+      "output": "f35-zizhuyuan/output.png"
+    },
+    {
+      "id": "f36-yuanmingyuan",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": -5,
+      "bounds_32650": [
+        440085.61,
+        4427387.658,
+        441685.61,
+        4428987.658
+      ],
+      "bbox_wgs84": [
+        116.298006,
+        39.994545,
+        116.316895,
+        40.009072
+      ],
+      "tags": [
+        "lake",
+        "historic",
+        "park"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f36-yuanmingyuan/input.png",
+      "output": "f36-yuanmingyuan/output.png"
+    },
+    {
+      "id": "f37-longtan-lake",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 3,
+      "bounds_32650": [
+        451285.61,
+        4414587.658,
+        452885.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.430183,
+        39.879944,
+        116.449013,
+        39.89445
+      ],
+      "tags": [
+        "lake",
+        "park",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f37-longtan-lake/input.png",
+      "output": "f37-longtan-lake/output.png"
+    },
+    {
+      "id": "f38-taoranting",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 3,
+      "bounds_32650": [
+        446485.61,
+        4414587.658,
+        448085.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.37404,
+        39.879655,
+        116.392882,
+        39.89417
+      ],
+      "tags": [
+        "park",
+        "lake",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f38-taoranting/input.png",
+      "output": "f38-taoranting/output.png"
+    },
+    {
+      "id": "f39-chaoyang-park",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": -1,
+      "bounds_32650": [
+        454485.61,
+        4420987.658,
+        456085.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.467166,
+        39.937783,
+        116.486004,
+        39.952283
+      ],
+      "tags": [
+        "park",
+        "lake"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f39-chaoyang-park/input.png",
+      "output": "f39-chaoyang-park/output.png"
+    },
+    {
+      "id": "f40-haidian-park",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": -4,
+      "bounds_32650": [
+        438485.61,
+        4425787.658,
+        440085.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.279413,
+        39.980016,
+        116.298302,
+        39.994545
+      ],
+      "tags": [
+        "park",
+        "lake",
+        "interchange"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f40-haidian-park/input.png",
+      "output": "f40-haidian-park/output.png"
+    },
+    {
+      "id": "f41-dongba-greenbelt",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 8,
+      "row": -1,
+      "bounds_32650": [
+        459285.61,
+        4420987.658,
+        460885.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.523357,
+        39.938028,
+        116.542184,
+        39.952519
+      ],
+      "tags": [
+        "park",
+        "forest",
+        "greenbelt"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f41-dongba-greenbelt/input.png",
+      "output": "f41-dongba-greenbelt/output.png"
+    },
+    {
+      "id": "f42-shijingshan-amusement",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -9,
+      "row": 2,
+      "bounds_32650": [
+        432085.61,
+        4416187.658,
+        433685.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.20545,
+        39.893039,
+        116.22433,
+        39.90758
+      ],
+      "tags": [
+        "park",
+        "old-residential"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f42-shijingshan-amusement/input.png",
+      "output": "f42-shijingshan-amusement/output.png"
+    },
+    {
+      "id": "f43-tsinghua",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": -5,
+      "bounds_32650": [
+        441685.61,
+        4427387.658,
+        443285.61,
+        4428987.658
+      ],
+      "bbox_wgs84": [
+        116.316752,
+        39.994657,
+        116.335637,
+        40.009181
+      ],
+      "tags": [
+        "campus"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f43-tsinghua/input.png",
+      "output": "f43-tsinghua/output.png"
+    },
+    {
+      "id": "f44-peking-university",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": -4,
+      "bounds_32650": [
+        440085.61,
+        4425787.658,
+        441685.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.298154,
+        39.980131,
+        116.317039,
+        39.994657
+      ],
+      "tags": [
+        "campus",
+        "historic",
+        "lake"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f44-peking-university/input.png",
+      "output": "f44-peking-university/output.png"
+    },
+    {
+      "id": "f45-bnu-xueyuan-road",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": -2,
+      "bounds_32650": [
+        444885.61,
+        4422587.658,
+        446485.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.35465,
+        39.951628,
+        116.373515,
+        39.966145
+      ],
+      "tags": [
+        "campus",
+        "compound"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f45-bnu-xueyuan-road/input.png",
+      "output": "f45-bnu-xueyuan-road/output.png"
+    },
+    {
+      "id": "f046-grid-m5-m6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": -6,
+      "bounds_32650": [
+        438485.61,
+        4428987.658,
+        440085.61,
+        4430587.658
+      ],
+      "bbox_wgs84": [
+        116.27911,
+        40.008845,
+        116.298006,
+        40.023374
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f046-grid-m5-m6/input.png",
+      "output": "f046-grid-m5-m6/output.png"
+    },
+    {
+      "id": "f047-grid-m1-m6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": -6,
+      "bounds_32650": [
+        444885.61,
+        4428987.658,
+        446485.61,
+        4430587.658
+      ],
+      "bbox_wgs84": [
+        116.354107,
+        40.009287,
+        116.372988,
+        40.023805
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f047-grid-m1-m6/input.png",
+      "output": "f047-grid-m1-m6/output.png"
+    },
+    {
+      "id": "f048-grid-p3-m5",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": -5,
+      "bounds_32650": [
+        451285.61,
+        4427387.658,
+        452885.61,
+        4428987.658
+      ],
+      "bbox_wgs84": [
+        116.429226,
+        39.995265,
+        116.448088,
+        40.009771
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f048-grid-p3-m5/input.png",
+      "output": "f048-grid-p3-m5/output.png"
+    },
+    {
+      "id": "f049-grid-m7-m4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -7,
+      "row": -4,
+      "bounds_32650": [
+        435285.61,
+        4425787.658,
+        436885.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.241931,
+        39.979777,
+        116.260827,
+        39.994312
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f049-grid-m7-m4/input.png",
+      "output": "f049-grid-m7-m4/output.png"
+    },
+    {
+      "id": "f050-grid-m1-m4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": -4,
+      "bounds_32650": [
+        444885.61,
+        4425787.658,
+        446485.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.354378,
+        39.980457,
+        116.373252,
+        39.994975
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f050-grid-m1-m4/input.png",
+      "output": "f050-grid-m1-m4/output.png"
+    },
+    {
+      "id": "f051-grid-m8-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -8,
+      "row": -3,
+      "bounds_32650": [
+        433685.61,
+        4424187.658,
+        435285.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.223353,
+        39.965238,
+        116.242249,
+        39.979777
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f051-grid-m8-m3/input.png",
+      "output": "f051-grid-m8-m3/output.png"
+    },
+    {
+      "id": "f052-grid-m3-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": -3,
+      "bounds_32650": [
+        441685.61,
+        4424187.658,
+        443285.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.317039,
+        39.965828,
+        116.335916,
+        39.980351
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f052-grid-m3-m3/input.png",
+      "output": "f052-grid-m3-m3/output.png"
+    },
+    {
+      "id": "f053-grid-m2-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": -3,
+      "bounds_32650": [
+        443285.61,
+        4424187.658,
+        444885.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.335776,
+        39.965937,
+        116.35465,
+        39.980457
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f053-grid-m2-m3/input.png",
+      "output": "f053-grid-m2-m3/output.png"
+    },
+    {
+      "id": "f054-grid-m1-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": -3,
+      "bounds_32650": [
+        444885.61,
+        4424187.658,
+        446485.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.354514,
+        39.966042,
+        116.373384,
+        39.98056
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f054-grid-m1-m3/input.png",
+      "output": "f054-grid-m1-m3/output.png"
+    },
+    {
+      "id": "f055-grid-p3-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": -3,
+      "bounds_32650": [
+        451285.61,
+        4424187.658,
+        452885.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.429466,
+        39.966435,
+        116.44832,
+        39.980941
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f055-grid-p3-m3/input.png",
+      "output": "f055-grid-p3-m3/output.png"
+    },
+    {
+      "id": "f056-grid-p7-m3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 7,
+      "row": -3,
+      "bounds_32650": [
+        457685.61,
+        4424187.658,
+        459285.61,
+        4425787.658
+      ],
+      "bbox_wgs84": [
+        116.504418,
+        39.96678,
+        116.523257,
+        39.981274
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f056-grid-p7-m3/input.png",
+      "output": "f056-grid-p7-m3/output.png"
+    },
+    {
+      "id": "f057-grid-m4-m2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": -2,
+      "bounds_32650": [
+        440085.61,
+        4422587.658,
+        441685.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.298449,
+        39.951301,
+        116.317326,
+        39.965828
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f057-grid-m4-m2/input.png",
+      "output": "f057-grid-m4-m2/output.png"
+    },
+    {
+      "id": "f058-grid-m3-m2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": -2,
+      "bounds_32650": [
+        441685.61,
+        4422587.658,
+        443285.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.317182,
+        39.951413,
+        116.336055,
+        39.965937
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f058-grid-m3-m2/input.png",
+      "output": "f058-grid-m3-m2/output.png"
+    },
+    {
+      "id": "f059-grid-m2-m2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": -2,
+      "bounds_32650": [
+        443285.61,
+        4422587.658,
+        444885.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.335916,
+        39.951522,
+        116.354785,
+        39.966042
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f059-grid-m2-m2/input.png",
+      "output": "f059-grid-m2-m2/output.png"
+    },
+    {
+      "id": "f060-grid-p6-m2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 6,
+      "row": -2,
+      "bounds_32650": [
+        456085.61,
+        4422587.658,
+        457685.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.485788,
+        39.952283,
+        116.504627,
+        39.96678
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f060-grid-p6-m2/input.png",
+      "output": "f060-grid-p6-m2/output.png"
+    },
+    {
+      "id": "f061-grid-m4-m1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": -1,
+      "bounds_32650": [
+        440085.61,
+        4420987.658,
+        441685.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.298596,
+        39.936887,
+        116.317469,
+        39.951413
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f061-grid-m4-m1/input.png",
+      "output": "f061-grid-m4-m1/output.png"
+    },
+    {
+      "id": "f062-grid-m1-m1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": -1,
+      "bounds_32650": [
+        444885.61,
+        4420987.658,
+        446485.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.354785,
+        39.937213,
+        116.373647,
+        39.95173
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f062-grid-m1-m1/input.png",
+      "output": "f062-grid-m1-m1/output.png"
+    },
+    {
+      "id": "f063-grid-p3-m1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": -1,
+      "bounds_32650": [
+        451285.61,
+        4420987.658,
+        452885.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.429705,
+        39.937605,
+        116.448551,
+        39.952111
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f063-grid-p3-m1/input.png",
+      "output": "f063-grid-p3-m1/output.png"
+    },
+    {
+      "id": "f064-grid-m8-p0",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -8,
+      "row": 0,
+      "bounds_32650": [
+        433685.61,
+        4419387.658,
+        435285.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.223842,
+        39.921995,
+        116.242726,
+        39.936533
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f064-grid-m8-p0/input.png",
+      "output": "f064-grid-m8-p0/output.png"
+    },
+    {
+      "id": "f065-grid-m4-p0",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": 0,
+      "bounds_32650": [
+        440085.61,
+        4419387.658,
+        441685.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.298743,
+        39.922472,
+        116.317612,
+        39.936998
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f065-grid-m4-p0/input.png",
+      "output": "f065-grid-m4-p0/output.png"
+    },
+    {
+      "id": "f066-grid-m3-p0",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": 0,
+      "bounds_32650": [
+        441685.61,
+        4419387.658,
+        443285.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.317469,
+        39.922583,
+        116.336334,
+        39.937107
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f066-grid-m3-p0/input.png",
+      "output": "f066-grid-m3-p0/output.png"
+    },
+    {
+      "id": "f067-grid-p4-p0",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": 0,
+      "bounds_32650": [
+        452885.61,
+        4419387.658,
+        454485.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.448551,
+        39.923281,
+        116.467389,
+        39.937783
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f067-grid-p4-p0/input.png",
+      "output": "f067-grid-p4-p0/output.png"
+    },
+    {
+      "id": "f068-grid-p7-p0",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 7,
+      "row": 0,
+      "bounds_32650": [
+        457685.61,
+        4419387.658,
+        459285.61,
+        4420987.658
+      ],
+      "bbox_wgs84": [
+        116.504731,
+        39.923534,
+        116.523557,
+        39.938028
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f068-grid-p7-p0/input.png",
+      "output": "f068-grid-p7-p0/output.png"
+    },
+    {
+      "id": "f069-grid-m4-p1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": 1,
+      "bounds_32650": [
+        440085.61,
+        4417787.658,
+        441685.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.298891,
+        39.908057,
+        116.317755,
+        39.922583
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "rejected",
+      "input": "f069-grid-m4-p1/input.png",
+      "output": "f069-grid-m4-p1/output.png"
+    },
+    {
+      "id": "f070-grid-m2-p1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 1,
+      "bounds_32650": [
+        443285.61,
+        4417787.658,
+        444885.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.336334,
+        39.908277,
+        116.355191,
+        39.922798
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f070-grid-m2-p1/input.png",
+      "output": "f070-grid-m2-p1/output.png"
+    },
+    {
+      "id": "f071-grid-p0-p1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 1,
+      "bounds_32650": [
+        446485.61,
+        4417787.658,
+        448085.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.373778,
+        39.908485,
+        116.392627,
+        39.923
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f071-grid-p0-p1/input.png",
+      "output": "f071-grid-p0-p1/output.png"
+    },
+    {
+      "id": "f072-grid-p3-p1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 1,
+      "bounds_32650": [
+        451285.61,
+        4417787.658,
+        452885.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.429944,
+        39.908775,
+        116.448782,
+        39.923281
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f072-grid-p3-p1/input.png",
+      "output": "f072-grid-p3-p1/output.png"
+    },
+    {
+      "id": "f073-grid-p6-p1",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 6,
+      "row": 1,
+      "bounds_32650": [
+        456085.61,
+        4417787.658,
+        457685.61,
+        4419387.658
+      ],
+      "bbox_wgs84": [
+        116.486112,
+        39.909037,
+        116.504938,
+        39.923534
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f073-grid-p6-p1/input.png",
+      "output": "f073-grid-p6-p1/output.png"
+    },
+    {
+      "id": "f074-grid-m3-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": 2,
+      "bounds_32650": [
+        441685.61,
+        4416187.658,
+        443285.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.317755,
+        39.893754,
+        116.336612,
+        39.908277
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f074-grid-m3-p2/input.png",
+      "output": "f074-grid-m3-p2/output.png"
+    },
+    {
+      "id": "f075-grid-m2-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 2,
+      "bounds_32650": [
+        443285.61,
+        4416187.658,
+        444885.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.336473,
+        39.893862,
+        116.355326,
+        39.908383
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f075-grid-m2-p2/input.png",
+      "output": "f075-grid-m2-p2/output.png"
+    },
+    {
+      "id": "f076-grid-m1-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": 2,
+      "bounds_32650": [
+        444885.61,
+        4416187.658,
+        446485.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.355191,
+        39.893968,
+        116.37404,
+        39.908485
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f076-grid-m1-p2/input.png",
+      "output": "f076-grid-m1-p2/output.png"
+    },
+    {
+      "id": "f077-grid-p0-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 2,
+      "bounds_32650": [
+        446485.61,
+        4416187.658,
+        448085.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.373909,
+        39.89407,
+        116.392755,
+        39.908585
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f077-grid-p0-p2/input.png",
+      "output": "f077-grid-p0-p2/output.png"
+    },
+    {
+      "id": "f078-grid-p3-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 2,
+      "bounds_32650": [
+        451285.61,
+        4416187.658,
+        452885.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.430064,
+        39.89436,
+        116.448898,
+        39.908865
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f078-grid-p3-p2/input.png",
+      "output": "f078-grid-p3-p2/output.png"
+    },
+    {
+      "id": "f079-grid-p5-p2",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": 2,
+      "bounds_32650": [
+        454485.61,
+        4416187.658,
+        456085.61,
+        4417787.658
+      ],
+      "bbox_wgs84": [
+        116.467501,
+        39.894538,
+        116.486327,
+        39.909037
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f079-grid-p5-p2/input.png",
+      "output": "f079-grid-p5-p2/output.png"
+    },
+    {
+      "id": "f080-grid-m7-p3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -7,
+      "row": 3,
+      "bounds_32650": [
+        435285.61,
+        4414587.658,
+        436885.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.243043,
+        39.878875,
+        116.261912,
+        39.89341
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f080-grid-m7-p3/input.png",
+      "output": "f080-grid-m7-p3/output.png"
+    },
+    {
+      "id": "f081-grid-m3-p3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": 3,
+      "bounds_32650": [
+        441685.61,
+        4414587.658,
+        443285.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.317898,
+        39.879339,
+        116.336751,
+        39.893862
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f081-grid-m3-p3/input.png",
+      "output": "f081-grid-m3-p3/output.png"
+    },
+    {
+      "id": "f082-grid-m2-p3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 3,
+      "bounds_32650": [
+        443285.61,
+        4414587.658,
+        444885.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.336612,
+        39.879447,
+        116.355461,
+        39.893968
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f082-grid-m2-p3/input.png",
+      "output": "f082-grid-m2-p3/output.png"
+    },
+    {
+      "id": "f083-grid-p2-p3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 3,
+      "bounds_32650": [
+        449685.61,
+        4414587.658,
+        451285.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.411469,
+        39.879851,
+        116.430303,
+        39.89436
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f083-grid-p2-p3/input.png",
+      "output": "f083-grid-p2-p3/output.png"
+    },
+    {
+      "id": "f084-grid-p6-p3",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 6,
+      "row": 3,
+      "bounds_32650": [
+        456085.61,
+        4414587.658,
+        457685.61,
+        4416187.658
+      ],
+      "bbox_wgs84": [
+        116.486327,
+        39.880207,
+        116.505146,
+        39.894703
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f084-grid-p6-p3/input.png",
+      "output": "f084-grid-p6-p3/output.png"
+    },
+    {
+      "id": "f085-grid-m5-p4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -5,
+      "row": 4,
+      "bounds_32650": [
+        438485.61,
+        4412987.658,
+        440085.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.280621,
+        39.864698,
+        116.299478,
+        39.879227
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f085-grid-m5-p4/input.png",
+      "output": "f085-grid-m5-p4/output.png"
+    },
+    {
+      "id": "f086-grid-m1-p4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -1,
+      "row": 4,
+      "bounds_32650": [
+        444885.61,
+        4412987.658,
+        446485.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.355461,
+        39.865138,
+        116.374302,
+        39.879655
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "rejected",
+      "input": "f086-grid-m1-p4/input.png",
+      "output": "f086-grid-m1-p4/output.png"
+    },
+    {
+      "id": "f087-grid-p1-p4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": 4,
+      "bounds_32650": [
+        448085.61,
+        4412987.658,
+        449685.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.392882,
+        39.865339,
+        116.411715,
+        39.879851
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f087-grid-p1-p4/input.png",
+      "output": "f087-grid-p1-p4/output.png"
+    },
+    {
+      "id": "f088-grid-p2-p4",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 4,
+      "bounds_32650": [
+        449685.61,
+        4412987.658,
+        451285.61,
+        4414587.658
+      ],
+      "bbox_wgs84": [
+        116.411592,
+        39.865436,
+        116.430422,
+        39.879944
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f088-grid-p2-p4/input.png",
+      "output": "f088-grid-p2-p4/output.png"
+    },
+    {
+      "id": "f089-grid-m2-p5",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 5,
+      "bounds_32650": [
+        443285.61,
+        4411387.658,
+        444885.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.33689,
+        39.850617,
+        116.355731,
+        39.865138
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f089-grid-m2-p5/input.png",
+      "output": "f089-grid-m2-p5/output.png"
+    },
+    {
+      "id": "f090-grid-p5-p5",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": 5,
+      "bounds_32650": [
+        454485.61,
+        4411387.658,
+        456085.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.467835,
+        39.851291,
+        116.48665,
+        39.865791
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f090-grid-p5-p5/input.png",
+      "output": "f090-grid-p5-p5/output.png"
+    },
+    {
+      "id": "f091-grid-m3-p6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -3,
+      "row": 6,
+      "bounds_32650": [
+        441685.61,
+        4409787.658,
+        443285.61,
+        4411387.658
+      ],
+      "bbox_wgs84": [
+        116.318326,
+        39.836094,
+        116.337167,
+        39.850617
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f091-grid-m3-p6/input.png",
+      "output": "f091-grid-m3-p6/output.png"
+    },
+    {
+      "id": "f092-grid-p0-p6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 6,
+      "bounds_32650": [
+        446485.61,
+        4409787.658,
+        448085.61,
+        4411387.658
+      ],
+      "bbox_wgs84": [
+        116.374433,
+        39.83641,
+        116.393263,
+        39.850924
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f092-grid-p0-p6/input.png",
+      "output": "f092-grid-p0-p6/output.png"
+    },
+    {
+      "id": "f093-grid-p2-p6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 6,
+      "bounds_32650": [
+        449685.61,
+        4409787.658,
+        451285.61,
+        4411387.658
+      ],
+      "bbox_wgs84": [
+        116.411838,
+        39.836605,
+        116.43066,
+        39.851114
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f093-grid-p2-p6/input.png",
+      "output": "f093-grid-p2-p6/output.png"
+    },
+    {
+      "id": "f094-grid-p4-p6",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": 6,
+      "bounds_32650": [
+        452885.61,
+        4409787.658,
+        454485.61,
+        4411387.658
+      ],
+      "bbox_wgs84": [
+        116.449244,
+        39.836789,
+        116.468058,
+        39.851291
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f094-grid-p4-p6/input.png",
+      "output": "f094-grid-p4-p6/output.png"
+    },
+    {
+      "id": "f095-grid-m2-p7",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 7,
+      "bounds_32650": [
+        443285.61,
+        4408187.658,
+        444885.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.337167,
+        39.821787,
+        116.356,
+        39.836307
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f095-grid-m2-p7/input.png",
+      "output": "f095-grid-m2-p7/output.png"
+    },
+    {
+      "id": "f096-grid-p3-p7",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 7,
+      "bounds_32650": [
+        451285.61,
+        4408187.658,
+        452885.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.43066,
+        39.822283,
+        116.449474,
+        39.836789
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f096-grid-p3-p7/input.png",
+      "output": "f096-grid-p3-p7/output.png"
+    },
+    {
+      "id": "f097-grid-p7-p7",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 7,
+      "row": 7,
+      "bounds_32650": [
+        457685.61,
+        4408187.658,
+        459285.61,
+        4409787.658
+      ],
+      "bbox_wgs84": [
+        116.505456,
+        39.822626,
+        116.524255,
+        39.83712
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f097-grid-p7-p7/input.png",
+      "output": "f097-grid-p7-p7/output.png"
+    },
+    {
+      "id": "f098-grid-m7-p8",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -7,
+      "row": 8,
+      "bounds_32650": [
+        435285.61,
+        4406587.658,
+        436885.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.243835,
+        39.8068,
+        116.262683,
+        39.821336
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f098-grid-m7-p8/input.png",
+      "output": "f098-grid-m7-p8/output.png"
+    },
+    {
+      "id": "f099-grid-p0-p8",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 8,
+      "bounds_32650": [
+        446485.61,
+        4406587.658,
+        448085.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.374695,
+        39.807579,
+        116.393516,
+        39.822094
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "rejected",
+      "input": "f099-grid-p0-p8/input.png",
+      "output": "f099-grid-p0-p8/output.png"
+    },
+    {
+      "id": "f100-grid-p2-p8",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 2,
+      "row": 8,
+      "bounds_32650": [
+        449685.61,
+        4406587.658,
+        451285.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.412084,
+        39.807775,
+        116.430898,
+        39.822283
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f100-grid-p2-p8/input.png",
+      "output": "f100-grid-p2-p8/output.png"
+    },
+    {
+      "id": "f101-grid-p4-p8",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 4,
+      "row": 8,
+      "bounds_32650": [
+        452885.61,
+        4406587.658,
+        454485.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.449474,
+        39.807958,
+        116.46828,
+        39.822461
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f101-grid-p4-p8/input.png",
+      "output": "f101-grid-p4-p8/output.png"
+    },
+    {
+      "id": "f102-grid-p6-p8",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 6,
+      "row": 8,
+      "bounds_32650": [
+        456085.61,
+        4406587.658,
+        457685.61,
+        4408187.658
+      ],
+      "bbox_wgs84": [
+        116.486864,
+        39.808129,
+        116.505663,
+        39.822626
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f102-grid-p6-p8/input.png",
+      "output": "f102-grid-p6-p8/output.png"
+    },
+    {
+      "id": "f103-grid-m2-p9",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -2,
+      "row": 9,
+      "bounds_32650": [
+        443285.61,
+        4404987.658,
+        444885.61,
+        4406587.658
+      ],
+      "bbox_wgs84": [
+        116.337444,
+        39.792956,
+        116.356269,
+        39.807477
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f103-grid-m2-p9/input.png",
+      "output": "f103-grid-m2-p9/output.png"
+    },
+    {
+      "id": "f104-grid-p5-p9",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 5,
+      "row": 9,
+      "bounds_32650": [
+        454485.61,
+        4404987.658,
+        456085.61,
+        4406587.658
+      ],
+      "bbox_wgs84": [
+        116.46828,
+        39.793629,
+        116.487079,
+        39.808129
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f104-grid-p5-p9/input.png",
+      "output": "f104-grid-p5-p9/output.png"
+    },
+    {
+      "id": "f105-grid-p3-p10",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 3,
+      "row": 10,
+      "bounds_32650": [
+        451285.61,
+        4403387.658,
+        452885.61,
+        4404987.658
+      ],
+      "bbox_wgs84": [
+        116.431017,
+        39.779037,
+        116.449819,
+        39.793542
+      ],
+      "tags": [
+        "urban",
+        "expanded"
+      ],
+      "split": "train",
+      "status": "approved",
+      "input": "f105-grid-p3-p10/input.png",
+      "output": "f105-grid-p3-p10/output.png"
+    },
+    {
+      "id": "fv01-nanluoguxiang-gulou",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": -1,
+      "bounds_32650": [
+        448085.61,
+        4420987.658,
+        449685.61,
+        4422587.658
+      ],
+      "bbox_wgs84": [
+        116.392245,
+        39.937415,
+        116.411099,
+        39.951927
+      ],
+      "tags": [
+        "hutong",
+        "historic",
+        "lake"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv01-nanluoguxiang-gulou/input.png",
+      "output": "fv01-nanluoguxiang-gulou/output.png"
+    },
+    {
+      "id": "fv02-olympic-forest-park",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": -6,
+      "bounds_32650": [
+        448085.61,
+        4428987.658,
+        449685.61,
+        4430587.658
+      ],
+      "bbox_wgs84": [
+        116.391606,
+        40.00949,
+        116.41048,
+        40.024001
+      ],
+      "tags": [
+        "park",
+        "forest",
+        "lake"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv02-olympic-forest-park/input.png",
+      "output": "fv02-olympic-forest-park/output.png"
+    },
+    {
+      "id": "fv03-anzhen-datun",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 1,
+      "row": -4,
+      "bounds_32650": [
+        448085.61,
+        4425787.658,
+        449685.61,
+        4427387.658
+      ],
+      "bbox_wgs84": [
+        116.391862,
+        39.98066,
+        116.410728,
+        39.995172
+      ],
+      "tags": [
+        "highrise",
+        "new-residential",
+        "park"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv03-anzhen-datun/input.png",
+      "output": "fv03-anzhen-datun/output.png"
+    },
+    {
+      "id": "fv04-sijiqing-wanliu",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -6,
+      "row": -2,
+      "bounds_32650": [
+        436885.61,
+        4422587.658,
+        438485.61,
+        4424187.658
+      ],
+      "bbox_wgs84": [
+        116.260982,
+        39.951069,
+        116.279867,
+        39.965601
+      ],
+      "tags": [
+        "new-residential",
+        "compound"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv04-sijiqing-wanliu/input.png",
+      "output": "fv04-sijiqing-wanliu/output.png"
+    },
+    {
+      "id": "fv05-xiju-lugouqiao",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -7,
+      "row": 5,
+      "bounds_32650": [
+        435285.61,
+        4411387.658,
+        436885.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.24336,
+        39.850045,
+        116.26222,
+        39.86458
+      ],
+      "tags": [
+        "industrial",
+        "warehouse",
+        "old-residential"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv05-xiju-lugouqiao/input.png",
+      "output": "fv05-xiju-lugouqiao/output.png"
+    },
+    {
+      "id": "fv06-huaxiang-south",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": -4,
+      "row": 9,
+      "bounds_32650": [
+        440085.61,
+        4404987.658,
+        441685.61,
+        4406587.658
+      ],
+      "bbox_wgs84": [
+        116.300063,
+        39.792737,
+        116.318896,
+        39.807263
+      ],
+      "tags": [
+        "rail",
+        "greenbelt",
+        "new-residential"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv06-huaxiang-south/input.png",
+      "output": "fv06-huaxiang-south/output.png"
+    },
+    {
+      "id": "fv07-nanyuan-airport",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 0,
+      "row": 10,
+      "bounds_32650": [
+        446485.61,
+        4403387.658,
+        448085.61,
+        4404987.658
+      ],
+      "bbox_wgs84": [
+        116.374956,
+        39.778748,
+        116.393769,
+        39.793263
+      ],
+      "tags": [
+        "airfield",
+        "industrial",
+        "new-residential"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv07-nanyuan-airport/input.png",
+      "output": "fv07-nanyuan-airport/output.png"
+    },
+    {
+      "id": "fv08-shibalidian-sifang",
+      "scale": "fine",
+      "mpp": 1.5625,
+      "zoom": 17,
+      "size": 1024,
+      "col": 7,
+      "row": 5,
+      "bounds_32650": [
+        457685.61,
+        4411387.658,
+        459285.61,
+        4412987.658
+      ],
+      "bbox_wgs84": [
+        116.505249,
+        39.851457,
+        116.524056,
+        39.865951
+      ],
+      "tags": [
+        "warehouse",
+        "interchange",
+        "new-residential"
+      ],
+      "split": "val",
+      "status": "approved",
+      "input": "fv08-shibalidian-sifang/input.png",
+      "output": "fv08-shibalidian-sifang/output.png"
+    }
+  ]
+}

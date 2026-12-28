@@ -1,0 +1,1100 @@
+{
+  "inspectedAt": "2026-10-25T18:19:40.160479+00:00",
+  "osmiumVersion": "4.2.0",
+  "readOnlySources": true,
+  "qingheGeometrySource": {
+    "path": "data/city/districts.geojson",
+    "sha256": "02446b75a789956b31cc01159209db56b560c47ed5b9d7ffa1203bdfbcbac395"
+  },
+  "definitions": {
+    "objects": "OSM node/way/relation records in each file; source extracts overlap and totals must not be added as unique objects.",
+    "highwayWays": "Ways with any nonempty highway tag, including footways, paths and construction features.",
+    "motorRoadWays": "Subset by listed OSM class; not a claim of legal vehicle access.",
+    "motorRoadClasses": [
+      "living_street",
+      "motorway",
+      "motorway_link",
+      "primary",
+      "primary_link",
+      "residential",
+      "road",
+      "secondary",
+      "secondary_link",
+      "service",
+      "tertiary",
+      "tertiary_link",
+      "track",
+      "trunk",
+      "trunk_link",
+      "unclassified"
+    ],
+    "buildings": "building != no tags counted by element type; relation members are not deduplicated, therefore not a real-world building total.",
+    "qingheNodes": "Actual node coordinates inside or on the exact existing polygon, including hole handling.",
+    "qingheRoads": "Resolved way LineStrings with positive-length intersection with exact polygon; bbox used only as a prefilter. Point-only touches are separately counted.",
+    "qingheBuildings": "Building-way boundary LineString intersects polygon; not area-based count or multipolygon assembly.",
+    "districtRelations": "Presence and metadata only; does not establish completeness of every member geometry."
+  },
+  "extracts": [
+    {
+      "region": "beijing",
+      "path": "data/city/raw/beijing-261024.osm.pbf",
+      "bytes": 36936883,
+      "sha256": "d18e6ccc3ae599776d9a58a711b8aa89e7e81c21b2c500537b5a513f7aa8061c",
+      "matchesDownloadManifest": true,
+      "sourceRecord": "data/city/raw/beijing-261024.osm.source.json",
+      "sourceUrl": "https://download.geofabrik.de/asia/china/beijing-261024.osm.pbf",
+      "providerMd5VerifiedAtDownload": true,
+      "header": {
+        "bboxWgs84": [
+          115.415497,
+          39.440833,
+          117.509508,
+          41.063822
+        ],
+        "hasMultipleObjectVersions": false,
+        "fields": {
+          "generator": "osmium/1.16.0",
+          "timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_sequence_number": "824",
+          "osmosis_replication_base_url": "https://download.geofabrik.de/asia/china/beijing-updates",
+          "sorting": "Type_then_ID",
+          "pbf_dense_nodes": "true"
+        }
+      },
+      "objects": {
+        "node": 4841988,
+        "way": 520179,
+        "relation": 12598,
+        "total": 5374765
+      },
+      "objectTimestampRange": {
+        "node": {
+          "min": "2007-06-28T04:32:37+00:00",
+          "max": "2026-10-24T15:39:30+00:00"
+        },
+        "way": {
+          "min": "2008-06-30T15:22:58+00:00",
+          "max": "2026-10-24T15:39:30+00:00"
+        },
+        "relation": {
+          "min": "2009-10-31T17:10:06+00:00",
+          "max": "2026-10-24T19:43:59+00:00"
+        }
+      },
+      "actualNodeBboxWgs84": [
+        113.169069,
+        35.1774017,
+        117.7519154,
+        41.3883311
+      ],
+      "nodesWithInvalidLocation": 0,
+      "highwayWays": 267587,
+      "highwayWaysByClass": {
+        "abandoned": 15,
+        "abseiling": 1,
+        "bridleway": 38,
+        "bus_stop": 5,
+        "busway": 6,
+        "construction": 1172,
+        "corridor": 211,
+        "cycleway": 4359,
+        "disused": 3,
+        "elevator": 33,
+        "escape": 11,
+        "footway": 41454,
+        "ford": 2,
+        "ladder": 1,
+        "living_street": 1566,
+        "motorway": 4560,
+        "motorway_link": 3494,
+        "no": 1,
+        "path": 33734,
+        "pedestrian": 2063,
+        "platform": 75,
+        "primary": 7374,
+        "primary_link": 1077,
+        "proposed": 595,
+        "raceway": 81,
+        "residential": 58850,
+        "rest_area": 18,
+        "road": 42,
+        "scramble": 242,
+        "secondary": 10320,
+        "secondary_link": 946,
+        "service": 37805,
+        "services": 31,
+        "steps": 5348,
+        "tertiary": 17849,
+        "tertiary_link": 1718,
+        "track": 12889,
+        "trunk": 3868,
+        "trunk_link": 1992,
+        "unclassified": 13732,
+        "via_ferrata": 3,
+        "yes": 3
+      },
+      "motorRoadWays": 178082,
+      "buildingTaggedObjectsByType": {
+        "node": 201,
+        "way": 134814,
+        "relation": 711
+      },
+      "buildingPartTaggedObjectsByType": {
+        "node": 0,
+        "way": 2162,
+        "relation": 50
+      },
+      "wayGeometryMissingNodeLocations": {},
+      "districtRelations": [
+        {
+          "expectedId": 2988894,
+          "expectedName": "昌平区",
+          "present": true,
+          "record": {
+            "id": 2988894,
+            "name": "昌平区",
+            "version": 25,
+            "timestamp": "2026-04-29T14:49:08+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 62
+          }
+        },
+        {
+          "expectedId": 2988933,
+          "expectedName": "朝阳区",
+          "present": true,
+          "record": {
+            "id": 2988933,
+            "name": "朝阳区",
+            "version": 43,
+            "timestamp": "2026-02-18T13:39:45+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 111
+          }
+        },
+        {
+          "expectedId": 2988895,
+          "expectedName": "大兴区",
+          "present": true,
+          "record": {
+            "id": 2988895,
+            "name": "大兴区",
+            "version": 23,
+            "timestamp": "2026-02-07T15:19:25+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 67
+          }
+        },
+        {
+          "expectedId": 288600,
+          "expectedName": "东城区",
+          "present": true,
+          "record": {
+            "id": 288600,
+            "name": "东城区",
+            "version": 131,
+            "timestamp": "2025-11-06T07:34:30+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 60
+          }
+        },
+        {
+          "expectedId": 2988896,
+          "expectedName": "房山区",
+          "present": true,
+          "record": {
+            "id": 2988896,
+            "name": "房山区",
+            "version": 20,
+            "timestamp": "2026-02-07T15:19:25+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 63
+          }
+        },
+        {
+          "expectedId": 2988946,
+          "expectedName": "丰台区",
+          "present": true,
+          "record": {
+            "id": 2988946,
+            "name": "丰台区",
+            "version": 37,
+            "timestamp": "2026-02-07T15:19:25+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 73
+          }
+        },
+        {
+          "expectedId": 5505984,
+          "expectedName": "海淀区",
+          "present": true,
+          "record": {
+            "id": 5505984,
+            "name": "海淀区",
+            "version": 32,
+            "timestamp": "2026-02-18T15:03:42+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 82
+          }
+        },
+        {
+          "expectedId": 2988897,
+          "expectedName": "怀柔区",
+          "present": true,
+          "record": {
+            "id": 2988897,
+            "name": "怀柔区",
+            "version": 21,
+            "timestamp": "2026-04-29T14:49:08+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 52
+          }
+        },
+        {
+          "expectedId": 2988898,
+          "expectedName": "门头沟区",
+          "present": true,
+          "record": {
+            "id": 2988898,
+            "name": "门头沟区",
+            "version": 20,
+            "timestamp": "2026-02-08T06:10:22+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 47
+          }
+        },
+        {
+          "expectedId": 2988899,
+          "expectedName": "密云区",
+          "present": true,
+          "record": {
+            "id": 2988899,
+            "name": "密云区",
+            "version": 26,
+            "timestamp": "2026-04-29T14:49:08+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 50
+          }
+        },
+        {
+          "expectedId": 2988900,
+          "expectedName": "平谷区",
+          "present": true,
+          "record": {
+            "id": 2988900,
+            "name": "平谷区",
+            "version": 20,
+            "timestamp": "2026-05-18T13:10:39+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 42
+          }
+        },
+        {
+          "expectedId": 5505985,
+          "expectedName": "石景山区",
+          "present": true,
+          "record": {
+            "id": 5505985,
+            "name": "石景山区",
+            "version": 17,
+            "timestamp": "2026-02-07T15:19:25+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 30
+          }
+        },
+        {
+          "expectedId": 2988901,
+          "expectedName": "顺义区",
+          "present": true,
+          "record": {
+            "id": 2988901,
+            "name": "顺义区",
+            "version": 19,
+            "timestamp": "2026-04-29T14:49:08+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 65
+          }
+        },
+        {
+          "expectedId": 2988902,
+          "expectedName": "通州区",
+          "present": true,
+          "record": {
+            "id": 2988902,
+            "name": "通州区",
+            "version": 34,
+            "timestamp": "2026-05-17T23:58:47+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 67
+          }
+        },
+        {
+          "expectedId": 568660,
+          "expectedName": "西城区",
+          "present": true,
+          "record": {
+            "id": 568660,
+            "name": "西城区",
+            "version": 99,
+            "timestamp": "2025-11-06T07:34:30+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 55
+          }
+        },
+        {
+          "expectedId": 2988903,
+          "expectedName": "延庆区",
+          "present": true,
+          "record": {
+            "id": 2988903,
+            "name": "延庆区",
+            "version": 20,
+            "timestamp": "2026-04-29T14:49:08+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 42
+          }
+        }
+      ],
+      "qinghePolygonCoverage": {
+        "qinghe-osm-xicheng-component-1": {
+          "boundsWgs84": [
+            117.499269,
+            39.1771597,
+            117.6292024,
+            39.2247562
+          ],
+          "nodesInsideOrBoundary": 0,
+          "nodeExamples": [],
+          "highwayWaysIntersecting": 0,
+          "highwayWaysWithPositiveLengthInside": 0,
+          "motorRoadWaysWithPositiveLengthInside": 0,
+          "highwayClassesWithPositiveLengthInside": {},
+          "highwayWayExamples": [],
+          "buildingWaysIntersecting": 0
+        },
+        "qinghe-osm-xicheng-component-2": {
+          "boundsWgs84": [
+            117.5983616,
+            39.1707096,
+            117.7371243,
+            39.2767956
+          ],
+          "nodesInsideOrBoundary": 0,
+          "nodeExamples": [],
+          "highwayWaysIntersecting": 0,
+          "highwayWaysWithPositiveLengthInside": 0,
+          "motorRoadWaysWithPositiveLengthInside": 0,
+          "highwayClassesWithPositiveLengthInside": {},
+          "highwayWayExamples": [],
+          "buildingWaysIntersecting": 0
+        }
+      },
+      "elapsedSeconds": 37.946
+    },
+    {
+      "region": "tianjin",
+      "path": "data/city/raw/tianjin-261024.osm.pbf",
+      "bytes": 14995799,
+      "sha256": "bcfcc954f8d95ec9b6f4d849fe09909a4b4dfd5cccf601ffb991992deffd7751",
+      "matchesDownloadManifest": true,
+      "sourceRecord": "data/city/raw/tianjin-261024.osm.source.json",
+      "sourceUrl": "https://download.geofabrik.de/asia/china/tianjin-261024.osm.pbf",
+      "providerMd5VerifiedAtDownload": true,
+      "header": {
+        "bboxWgs84": [
+          116.694374,
+          38.553267,
+          118.06303,
+          40.253067
+        ],
+        "hasMultipleObjectVersions": false,
+        "fields": {
+          "generator": "osmium/1.16.0",
+          "timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_sequence_number": "824",
+          "osmosis_replication_base_url": "https://download.geofabrik.de/asia/china/tianjin-updates",
+          "sorting": "Type_then_ID",
+          "pbf_dense_nodes": "true"
+        }
+      },
+      "objects": {
+        "node": 1768433,
+        "way": 240820,
+        "relation": 8605,
+        "total": 2017858
+      },
+      "objectTimestampRange": {
+        "node": {
+          "min": "2007-12-05T15:41:06+00:00",
+          "max": "2026-10-24T11:09:22+00:00"
+        },
+        "way": {
+          "min": "2009-06-15T02:12:51+00:00",
+          "max": "2026-10-24T11:09:22+00:00"
+        },
+        "relation": {
+          "min": "2008-06-14T04:48:59+00:00",
+          "max": "2026-10-24T13:49:55+00:00"
+        }
+      },
+      "actualNodeBboxWgs84": [
+        116.2472629,
+        36.8939769,
+        126.6004561,
+        44.241479
+      ],
+      "nodesWithInvalidLocation": 0,
+      "highwayWays": 118979,
+      "highwayWaysByClass": {
+        "bridleway": 2,
+        "bus_stop": 1,
+        "construction": 771,
+        "corridor": 3,
+        "cycleway": 152,
+        "footway": 5825,
+        "ladder": 2,
+        "living_street": 1397,
+        "motorway": 3177,
+        "motorway_link": 2324,
+        "path": 717,
+        "pedestrian": 335,
+        "primary": 6147,
+        "primary_link": 1547,
+        "proposed": 12,
+        "raceway": 6,
+        "residential": 20424,
+        "rest_area": 3,
+        "road": 3,
+        "secondary": 7742,
+        "secondary_link": 1163,
+        "service": 27175,
+        "services": 75,
+        "steps": 595,
+        "tertiary": 13670,
+        "tertiary_link": 1306,
+        "track": 2820,
+        "trunk": 3489,
+        "trunk_link": 1561,
+        "unclassified": 16535
+      },
+      "motorRoadWays": 110480,
+      "buildingTaggedObjectsByType": {
+        "node": 12,
+        "way": 70363,
+        "relation": 199
+      },
+      "buildingPartTaggedObjectsByType": {
+        "node": 0,
+        "way": 326,
+        "relation": 1
+      },
+      "wayGeometryMissingNodeLocations": {},
+      "districtRelations": [
+        {
+          "expectedId": 2988894,
+          "expectedName": "昌平区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988933,
+          "expectedName": "朝阳区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988895,
+          "expectedName": "大兴区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 288600,
+          "expectedName": "东城区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988896,
+          "expectedName": "房山区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988946,
+          "expectedName": "丰台区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 5505984,
+          "expectedName": "海淀区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988897,
+          "expectedName": "怀柔区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988898,
+          "expectedName": "门头沟区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988899,
+          "expectedName": "密云区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988900,
+          "expectedName": "平谷区",
+          "present": true,
+          "record": {
+            "id": 2988900,
+            "name": "平谷区",
+            "version": 20,
+            "timestamp": "2026-05-18T13:10:39+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 42
+          }
+        },
+        {
+          "expectedId": 5505985,
+          "expectedName": "石景山区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988901,
+          "expectedName": "顺义区",
+          "present": false,
+          "record": null
+        },
+        {
+          "expectedId": 2988902,
+          "expectedName": "通州区",
+          "present": true,
+          "record": {
+            "id": 2988902,
+            "name": "通州区",
+            "version": 34,
+            "timestamp": "2026-05-17T23:58:47+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 67
+          }
+        },
+        {
+          "expectedId": 568660,
+          "expectedName": "西城区",
+          "present": true,
+          "record": {
+            "id": 568660,
+            "name": "西城区",
+            "version": 99,
+            "timestamp": "2025-11-06T07:34:30+00:00",
+            "boundary": "administrative",
+            "adminLevel": "6",
+            "memberCount": 55
+          }
+        },
+        {
+          "expectedId": 2988903,
+          "expectedName": "延庆区",
+          "present": false,
+          "record": null
+        }
+      ],
+      "qinghePolygonCoverage": {
+        "qinghe-osm-xicheng-component-1": {
+          "boundsWgs84": [
+            117.499269,
+            39.1771597,
+            117.6292024,
+            39.2247562
+          ],
+          "nodesInsideOrBoundary": 2126,
+          "nodeExamples": [
+            {
+              "id": 534115868,
+              "coordinate": [
+                117.6116848,
+                39.2056764
+              ]
+            },
+            {
+              "id": 534115869,
+              "coordinate": [
+                117.6141256,
+                39.2063515
+              ]
+            },
+            {
+              "id": 534115871,
+              "coordinate": [
+                117.6166221,
+                39.2069833
+              ]
+            },
+            {
+              "id": 534115872,
+              "coordinate": [
+                117.6194514,
+                39.2076076
+              ]
+            },
+            {
+              "id": 534115873,
+              "coordinate": [
+                117.6221582,
+                39.2081488
+              ]
+            }
+          ],
+          "highwayWaysIntersecting": 143,
+          "highwayWaysWithPositiveLengthInside": 143,
+          "motorRoadWaysWithPositiveLengthInside": 134,
+          "highwayClassesWithPositiveLengthInside": {
+            "motorway": 4,
+            "primary": 11,
+            "unclassified": 14,
+            "motorway_link": 11,
+            "residential": 8,
+            "tertiary": 42,
+            "secondary": 22,
+            "service": 1,
+            "trunk": 7,
+            "primary_link": 10,
+            "construction": 1,
+            "tertiary_link": 3,
+            "track": 1,
+            "footway": 8
+          },
+          "highwayWayExamples": [
+            {
+              "id": 42712334,
+              "highway": "motorway",
+              "name": "长深高速公路",
+              "wayBoundsWgs84": [
+                117.5740477,
+                39.1801614,
+                117.6306701,
+                39.209915
+              ],
+              "intersectionBoundsWgs84": [
+                117.5740477,
+                39.1801614,
+                117.62740330819238,
+                39.20917487490178
+              ],
+              "nodeCount": 28,
+              "timestamp": "2026-02-19T19:10:54+00:00"
+            },
+            {
+              "id": 42712543,
+              "highway": "motorway",
+              "name": "长深高速",
+              "wayBoundsWgs84": [
+                117.5704307,
+                39.166653,
+                117.5740477,
+                39.1801614
+              ],
+              "intersectionBoundsWgs84": [
+                117.57358279917504,
+                39.17846121169348,
+                117.5740477,
+                39.1801614
+              ],
+              "nodeCount": 4,
+              "timestamp": "2023-06-12T13:11:26+00:00"
+            },
+            {
+              "id": 42712548,
+              "highway": "motorway",
+              "name": "长深高速",
+              "wayBoundsWgs84": [
+                117.57026,
+                39.1666721,
+                117.5738898,
+                39.1801833
+              ],
+              "intersectionBoundsWgs84": [
+                117.57342823759822,
+                39.178504998259854,
+                117.5738898,
+                39.1801833
+              ],
+              "nodeCount": 4,
+              "timestamp": "2023-06-12T13:11:26+00:00"
+            },
+            {
+              "id": 184057509,
+              "highway": "primary",
+              "name": "海清公路",
+              "wayBoundsWgs84": [
+                117.5602478,
+                39.2048528,
+                117.5675222,
+                39.2470518
+              ],
+              "intersectionBoundsWgs84": [
+                117.56695601398718,
+                39.2048528,
+                117.5675222,
+                39.2177117824901
+              ],
+              "nodeCount": 46,
+              "timestamp": "2026-03-08T15:57:46+00:00"
+            },
+            {
+              "id": 184057608,
+              "highway": "primary",
+              "name": "津汉线",
+              "wayBoundsWgs84": [
+                117.5411416,
+                39.1924897,
+                117.6077109,
+                39.2056832
+              ],
+              "intersectionBoundsWgs84": [
+                117.5411416,
+                39.1924897,
+                117.6077109,
+                39.2056832
+              ],
+              "nodeCount": 50,
+              "timestamp": "2026-02-19T20:11:45+00:00"
+            },
+            {
+              "id": 184057768,
+              "highway": "primary",
+              "name": "海清公路",
+              "wayBoundsWgs84": [
+                117.5604386,
+                39.2048537,
+                117.5676718,
+                39.2470523
+              ],
+              "intersectionBoundsWgs84": [
+                117.56707258322427,
+                39.2048537,
+                117.5676718,
+                39.21772878593522
+              ],
+              "nodeCount": 46,
+              "timestamp": "2026-03-08T15:57:46+00:00"
+            },
+            {
+              "id": 184057781,
+              "highway": "motorway",
+              "name": "长深高速公路",
+              "wayBoundsWgs84": [
+                117.5738898,
+                39.1801833,
+                117.6306162,
+                39.2100438
+              ],
+              "intersectionBoundsWgs84": [
+                117.5738898,
+                39.1801833,
+                117.6291148901745,
+                39.20971180847822
+              ],
+              "nodeCount": 29,
+              "timestamp": "2026-02-19T19:10:54+00:00"
+            },
+            {
+              "id": 539817319,
+              "highway": "unclassified",
+              "name": null,
+              "wayBoundsWgs84": [
+                117.5478825,
+                39.2215859,
+                117.5483714,
+                39.2215875
+              ],
+              "intersectionBoundsWgs84": [
+                117.5478825,
+                39.2215859,
+                117.5483714,
+                39.2215875
+              ],
+              "nodeCount": 2,
+              "timestamp": "2017-11-11T11:39:37+00:00"
+            }
+          ],
+          "buildingWaysIntersecting": 55
+        },
+        "qinghe-osm-xicheng-component-2": {
+          "boundsWgs84": [
+            117.5983616,
+            39.1707096,
+            117.7371243,
+            39.2767956
+          ],
+          "nodesInsideOrBoundary": 3134,
+          "nodeExamples": [
+            {
+              "id": 534115877,
+              "coordinate": [
+                117.64188,
+                39.212332
+              ]
+            },
+            {
+              "id": 534115878,
+              "coordinate": [
+                117.6430473,
+                39.2125714
+              ]
+            },
+            {
+              "id": 534115880,
+              "coordinate": [
+                117.6440429,
+                39.212731
+              ]
+            },
+            {
+              "id": 534115881,
+              "coordinate": [
+                117.6444892,
+                39.2127908
+              ]
+            },
+            {
+              "id": 534115882,
+              "coordinate": [
+                117.6450876,
+                39.212858
+              ]
+            }
+          ],
+          "highwayWaysIntersecting": 198,
+          "highwayWaysWithPositiveLengthInside": 198,
+          "motorRoadWaysWithPositiveLengthInside": 196,
+          "highwayClassesWithPositiveLengthInside": {
+            "secondary": 12,
+            "motorway": 49,
+            "motorway_link": 33,
+            "unclassified": 28,
+            "trunk": 15,
+            "residential": 18,
+            "trunk_link": 3,
+            "track": 1,
+            "construction": 2,
+            "tertiary": 4,
+            "service": 32,
+            "secondary_link": 1
+          },
+          "highwayWayExamples": [
+            {
+              "id": 42712354,
+              "highway": "secondary",
+              "name": "津汉复线",
+              "wayBoundsWgs84": [
+                117.7163252,
+                39.2169401,
+                117.7288463,
+                39.2226375
+              ],
+              "intersectionBoundsWgs84": [
+                117.7163252,
+                39.219150645497876,
+                117.7238070183182,
+                39.2226375
+              ],
+              "nodeCount": 7,
+              "timestamp": "2026-02-19T19:10:54+00:00"
+            },
+            {
+              "id": 42712355,
+              "highway": "secondary",
+              "name": "津汉复线",
+              "wayBoundsWgs84": [
+                117.7119725,
+                39.2226375,
+                117.7163252,
+                39.2246599
+              ],
+              "intersectionBoundsWgs84": [
+                117.7119725,
+                39.2226375,
+                117.7163252,
+                39.2246599
+              ],
+              "nodeCount": 2,
+              "timestamp": "2026-02-19T19:10:54+00:00"
+            },
+            {
+              "id": 91562982,
+              "highway": "motorway",
+              "name": "长深高速",
+              "wayBoundsWgs84": [
+                117.7220628,
+                39.23298,
+                117.7350888,
+                39.2547392
+              ],
+              "intersectionBoundsWgs84": [
+                117.7220628,
+                39.23298,
+                117.72877712380601,
+                39.24076706307995
+              ],
+              "nodeCount": 27,
+              "timestamp": "2026-02-19T19:10:54+00:00"
+            },
+            {
+              "id": 182602485,
+              "highway": "motorway",
+              "name": "塘承高速公路",
+              "wayBoundsWgs84": [
+                117.6505233,
+                39.2049679,
+                117.6506402,
+                39.2053059
+              ],
+              "intersectionBoundsWgs84": [
+                117.6505233,
+                39.2049679,
+                117.6506402,
+                39.2053059
+              ],
+              "nodeCount": 2,
+              "timestamp": "2024-09-21T11:15:36+00:00"
+            },
+            {
+              "id": 184057503,
+              "highway": "motorway_link",
+              "name": null,
+              "wayBoundsWgs84": [
+                117.64386,
+                39.2131218,
+                117.6451493,
+                39.2141295
+              ],
+              "intersectionBoundsWgs84": [
+                117.64386,
+                39.2131218,
+                117.6451493,
+                39.2141295
+              ],
+              "nodeCount": 11,
+              "timestamp": "2020-01-12T06:46:22+00:00"
+            },
+            {
+              "id": 184057516,
+              "highway": "motorway_link",
+              "name": null,
+              "wayBoundsWgs84": [
+                117.6455148,
+                39.2153521,
+                117.6489038,
+                39.2208516
+              ],
+              "intersectionBoundsWgs84": [
+                117.6455148,
+                39.2153521,
+                117.6489038,
+                39.2208516
+              ],
+              "nodeCount": 30,
+              "timestamp": "2020-01-12T06:46:22+00:00"
+            },
+            {
+              "id": 184057520,
+              "highway": "unclassified",
+              "name": "潮白河左堤路",
+              "wayBoundsWgs84": [
+                117.5717523,
+                39.2120695,
+                117.6386257,
+                39.2785042
+              ],
+              "intersectionBoundsWgs84": [
+                117.59838750536835,
+                39.21379890869553,
+                117.63758496386102,
+                39.256583602693624
+              ],
+              "nodeCount": 77,
+              "timestamp": "2026-03-07T15:49:16+00:00"
+            },
+            {
+              "id": 184057522,
+              "highway": "motorway",
+              "name": "塘承高速公路",
+              "wayBoundsWgs84": [
+                117.6491006,
+                39.2053059,
+                117.6505233,
+                39.2092067
+              ],
+              "intersectionBoundsWgs84": [
+                117.6491006,
+                39.2053059,
+                117.6505233,
+                39.2092067
+              ],
+              "nodeCount": 2,
+              "timestamp": "2024-09-21T11:15:36+00:00"
+            }
+          ],
+          "buildingWaysIntersecting": 175
+        }
+      },
+      "elapsedSeconds": 13.478
+    }
+  ],
+  "coverageAssessment": {
+    "qingheComponentsWithNodeAndRoadEvidence": [
+      {
+        "component": "qinghe-osm-xicheng-component-1",
+        "sources": [
+          "tianjin"
+        ]
+      },
+      {
+        "component": "qinghe-osm-xicheng-component-2",
+        "sources": [
+          "tianjin"
+        ]
+      }
+    ],
+    "allDistrictRelationIdsPresentInUnion": true
+  },
+  "limitations": [
+    "Header bbox and file-name date do not certify exact feature coverage; timestamps and actual coordinates are recorded separately.",
+    "Nonzero nodes/roads establish real data in each Qinghe polygon, not complete mapping, uniform density, or surveyed accuracy.",
+    "Regional extracts may include outside-bbox nodes needed by complete ways and may omit relation member geometry.",
+    "These PBFs do not resolve Qinghe official district assignment; retain the separate boundary-scope review.",
+    "Building-tag counts are not building footprints after relation assembly; no height completeness is implied.",
+    "A combined extraction must deduplicate by OSM type/id and check versions; this report does not merge or alter sources."
+  ]
+}

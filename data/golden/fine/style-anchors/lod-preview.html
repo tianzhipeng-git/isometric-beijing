@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>方案 A：多层级 LOD 平滑淡入预览（12.5m → 1.5625m）</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #14171c; color: #eceff4;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      user-select: none;
+    }
+    #viewport {
+      position: fixed; inset: 0; overflow: hidden; cursor: grab;
+    }
+    #viewport.dragging { cursor: grabbing; }
+    #stage {
+      position: absolute; left: 0; top: 0;
+      width: 1024px; height: 1024px;
+      transform-origin: 0 0;
+      will-change: transform;
+    }
+    .layer-coarse {
+      position: absolute; left: 0; top: 0;
+      width: 1024px; height: 1024px;
+      image-rendering: auto;
+      pointer-events: none;
+    }
+    .layer-fine {
+      position: absolute;
+      width: 128px; height: 128px;
+      pointer-events: none;
+      opacity: 0;
+      will-change: opacity;
+    }
+    .layer-fine.feathered {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%),
+                          linear-gradient(to bottom, transparent 0%, black 4%, black 96%, transparent 100%);
+      -webkit-mask-composite: source-in;
+      mask-image: linear-gradient(to right, transparent 0%, black 4%, black 96%, transparent 100%),
+                  linear-gradient(to bottom, transparent 0%, black 4%, black 96%, transparent 100%);
+      mask-composite: intersect;
+    }
+    .outline-box {
+      position: absolute;
+      width: 128px; height: 128px;
+      border: 1px dashed rgba(255, 224, 102, 0.85);
+      pointer-events: none;
+      display: none;
+    }
+    .outline-box.visible { display: block; }
+    .outline-tag {
+      position: absolute; left: 2px; top: 2px;
+      background: rgba(20, 23, 28, 0.78); color: #ffe066;
+      font-size: 6px; padding: 1px 3px; border-radius: 2px;
+      white-space: nowrap;
+    }
+    #hud {
+      position: fixed; top: 14px; left: 14px; z-index: 10;
+      width: 310px;
+      background: rgba(20, 23, 28, 0.88);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 10px;
+      padding: 12px 14px;
+      font-size: 12px; line-height: 1.5;
+      box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+    #hud h1 { font-size: 13px; font-weight: 600; margin-bottom: 8px; color: #fff; }
+    .row { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 8px; align-items: center; }
+    button {
+      background: #2b313c; color: #eceff4; border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 6px; padding: 4px 9px; font-size: 12px; cursor: pointer;
+    }
+    button:hover { background: #3a4252; }
+    button.active { background: #3b82f6; border-color: #60a5fa; color: #fff; }
+    .stats {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4px 10px;
+      background: rgba(255,255,255,0.05); border-radius: 6px;
+      padding: 7px 9px; margin-bottom: 10px;
+      font-variant-numeric: tabular-nums;
+    }
+    .stats span { color: #9aa5b1; }
+    .stats b { color: #fff; font-weight: 600; }
+    .slider-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 6px;
+    }
+    .slider-row label { color: #cbd2d9; white-space: nowrap; }
+    .slider-row input[type="range"] { flex: 1; accent-color: #3b82f6; }
+    .slider-row output { width: 38px; text-align: right; font-variant-numeric: tabular-nums; color: #fff; }
+    .check-row { display: flex; gap: 12px; margin-top: 6px; color: #cbd2d9; }
+    .check-row label { display: flex; align-items: center; gap: 4px; cursor: pointer; }
+    .hint { margin-top: 8px; font-size: 11px; color: #8c96a4; }
+  </style>
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage">
+      <img class="layer-coarse" src="../../coarse/c01-center-core/output.png" alt="Coarse c01" draggable="false" />
+      <img id="fine-f01" class="layer-fine feathered" style="left:128px; top:128px;" src="./f01-forbidden-city-output.png" alt="Fine f01" draggable="false" />
+      <img id="fine-f02" class="layer-fine feathered" style="left:512px; top:128px;" src="./f02-cbd-guomao-output.png" alt="Fine f02" draggable="false" />
+
+      <div id="box-f01" class="outline-box visible" style="left:128px; top:128px;"><div class="outline-tag">f01 故宫东侧</div></div>
+      <div id="box-f02" class="outline-box visible" style="left:512px; top:128px;"><div class="outline-tag">f02 CBD 国贸</div></div>
+    </div>
+  </div>
+
+  <div id="hud">
+    <h1>方案 A：多层级 LOD 缩放淡入预览</h1>
+
+    <div class="stats">
+      <div><span>缩放倍率：</span><b id="stat-zoom">1.00×</b></div>
+      <div><span>当前比例：</span><b id="stat-mpp">12.50 m/px</b></div>
+      <div><span>细图透明度：</span><b id="stat-alpha">0%</b></div>
+      <div><span>当前显示：</span><b id="stat-lod">粗图 (12.5m)</b></div>
+    </div>
+
+    <div class="row">
+      <button id="fly-overview">全览 c01</button>
+      <button id="fly-f01">飞到 故宫 f01</button>
+      <button id="fly-f02">飞到 CBD f02</button>
+    </div>
+
+    <div class="row">
+      <button class="mode-btn active" data-mode="auto">自动 LOD</button>
+      <button class="mode-btn" data-mode="coarse">仅粗图</button>
+      <button class="mode-btn" data-mode="fine">强制细图</button>
+    </div>
+
+    <div class="slider-row">
+      <label for="fade-start">开始淡入</label>
+      <input id="fade-start" type="range" min="1.2" max="5.0" step="0.1" value="1.8" />
+      <output id="fade-start-val">1.8×</output>
+    </div>
+    <div class="slider-row">
+      <label for="fade-end">完全切入</label>
+      <input id="fade-end" type="range" min="1.6" max="8.0" step="0.1" value="3.8" />
+      <output id="fade-end-val">3.8×</output>
+    </div>
+
+    <div class="check-row">
+      <label><input id="chk-feather" type="checkbox" checked /> 边缘柔化</label>
+      <label><input id="chk-box" type="checkbox" checked /> 显示细图边界框</label>
+    </div>
+
+    <div class="hint">滚轮以鼠标为中心缩放，左键拖拽平移。建议先点「飞到 故宫 / CBD」，再用滚轮来回拉远/拉近感受过渡。</div>
+  </div>
+
+  <script>
+    const viewport = document.getElementById("viewport");
+    const stage = document.getElementById("stage");
+    const fineLayers = [document.getElementById("fine-f01"), document.getElementById("fine-f02")];
+    const boxes = [document.getElementById("box-f01"), document.getElementById("box-f02")];
+
+    const statZoom = document.getElementById("stat-zoom");
+    const statMpp = document.getElementById("stat-mpp");
+    const statAlpha = document.getElementById("stat-alpha");
+    const statLod = document.getElementById("stat-lod");
+
+    const fadeStartInput = document.getElementById("fade-start");
+    const fadeEndInput = document.getElementById("fade-end");
+    const fadeStartVal = document.getElementById("fade-start-val");
+    const fadeEndVal = document.getElementById("fade-end-val");
+    const chkFeather = document.getElementById("chk-feather");
+    const chkBox = document.getElementById("chk-box");
+    const modeBtns = [...document.querySelectorAll(".mode-btn")];
+
+    let scale = 1, tx = 0, ty = 0;
+    let mode = "auto";
+    let animId = null;
+
+    function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+
+    function computeAlpha() {
+      if (mode === "coarse") return 0;
+      if (mode === "fine") return 1;
+      const s0 = parseFloat(fadeStartInput.value);
+      const s1 = Math.max(s0 + 0.2, parseFloat(fadeEndInput.value));
+      const t = clamp((scale - s0) / (s1 - s0), 0, 1);
+      return t * t * (3 - 2 * t); // smoothstep
+    }
+
+    function render() {
+      stage.style.transform = `translate3d(${tx}px, ${ty}px, 0) scale(${scale})`;
+      const alpha = computeAlpha();
+      for (const el of fineLayers) el.style.opacity = alpha.toFixed(3);
+
+      statZoom.textContent = `${scale.toFixed(2)}×`;
+      statMpp.textContent = `${(12.5 / scale).toFixed(2)} m/px`;
+      statAlpha.textContent = `${Math.round(alpha * 100)}%`;
+      statLod.textContent = alpha <= 0.01 ? "粗图 (12.5m)" : alpha >= 0.99 ? "细图 (1.56m)" : "平滑过渡中";
+    }
+
+    function centerOn(mapX, mapY, targetScale, animate = true) {
+      if (animId) cancelAnimationFrame(animId);
+      const vw = viewport.clientWidth;
+      const vh = viewport.clientHeight;
+      const endScale = clamp(targetScale, 0.5, 16);
+      const endTx = vw / 2 - mapX * endScale;
+      const endTy = vh / 2 - mapY * endScale;
+
+      if (!animate) {
+        scale = endScale; tx = endTx; ty = endTy;
+        render();
+        return;
+      }
+      const startScale = scale, startTx = tx, startTy = ty;
+      const t0 = performance.now(), dur = 480;
+      function step(now) {
+        const p = clamp((now - t0) / dur, 0, 1);
+        const e = 1 - Math.pow(1 - p, 3);
+        scale = startScale + (endScale - startScale) * e;
+        tx = startTx + (endTx - startTx) * e;
+        ty = startTy + (endTy - startTy) * e;
+        render();
+        if (p < 1) animId = requestAnimationFrame(step);
+      }
+      animId = requestAnimationFrame(step);
+    }
+
+    // Initial fit
+    const initScale = Math.min(window.innerWidth, window.innerHeight) / 1060;
+    centerOn(512, 512, Math.max(0.65, initScale), false);
+
+    // Wheel zoom toward pointer
+    viewport.addEventListener("wheel", (e) => {
+      e.preventDefault();
+      if (animId) cancelAnimationFrame(animId);
+      const factor = Math.exp(-e.deltaY * 0.0018);
+      const nextScale = clamp(scale * factor, 0.5, 16);
+      const mx = (e.clientX - tx) / scale;
+      const my = (e.clientY - ty) / scale;
+      scale = nextScale;
+      tx = e.clientX - mx * scale;
+      ty = e.clientY - my * scale;
+      render();
+    }, { passive: false });
+
+    // Drag pan
+    let dragging = false, lastX = 0, lastY = 0;
+    viewport.addEventListener("pointerdown", (e) => {
+      if (e.target.closest("#hud")) return;
+      if (animId) cancelAnimationFrame(animId);
+      dragging = true;
+      lastX = e.clientX; lastY = e.clientY;
+      viewport.classList.add("dragging");
+      viewport.setPointerCapture(e.pointerId);
+    });
+    viewport.addEventListener("pointermove", (e) => {
+      if (!dragging) return;
+      tx += e.clientX - lastX;
+      ty += e.clientY - lastY;
+      lastX = e.clientX; lastY = e.clientY;
+      render();
+    });
+    viewport.addEventListener("pointerup", () => {
+      dragging = false;
+      viewport.classList.remove("dragging");
+    });
+
+    // Buttons & controls
+    document.getElementById("fly-overview").onclick = () => centerOn(512, 512, Math.max(0.75, Math.min(window.innerWidth, window.innerHeight) / 1060));
+    document.getElementById("fly-f01").onclick = () => centerOn(192, 192, 5.5);
+    document.getElementById("fly-f02").onclick = () => centerOn(576, 192, 5.5);
+
+    modeBtns.forEach((btn) => {
+      btn.onclick = () => {
+        mode = btn.dataset.mode;
+        modeBtns.forEach((b) => b.classList.toggle("active", b === btn));
+        render();
+      };
+    });
+
+    fadeStartInput.oninput = () => {
+      fadeStartVal.textContent = `${parseFloat(fadeStartInput.value).toFixed(1)}×`;
+      render();
+    };
+    fadeEndInput.oninput = () => {
+      fadeEndVal.textContent = `${parseFloat(fadeEndInput.value).toFixed(1)}×`;
+      render();
+    };
+    chkFeather.onchange = () => {
+      fineLayers.forEach((el) => el.classList.toggle("feathered", chkFeather.checked));
+    };
+    chkBox.onchange = () => {
+      boxes.forEach((el) => el.classList.toggle("visible", chkBox.checked));
+    };
+  </script>
+</body>
+</html>

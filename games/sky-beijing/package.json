@@ -1,0 +1,44 @@
+{
+  "name": "cloud-wings",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "build:toy": "VITE_PLATFORM=bilibili-toy tsc -b && VITE_PLATFORM=bilibili-toy vite build",
+    "build:cf": "VITE_TARGET=cloudflare cf build",
+    "deploy:cf": "VITE_TARGET=cloudflare cf deploy",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "ui:audit": "node scripts/ui-layout-audit.mjs",
+    "assets:images": "node scripts/build-images.mjs",
+    "assets:audio": "node scripts/build-audio.mjs",
+    "assets:audio:mobile": "node scripts/build-audio.mjs --profile mobile",
+    "assets:build": "pnpm assets:images && pnpm assets:audio",
+    "assets:map": "node scripts/build-map-tiles.mjs",
+    "assets:map:mobile": "node scripts/build-map-tiles.mjs --profile mobile",
+    "pack:zip": "node scripts/pack-release-zip.mjs",
+    "pack:mobile": "node scripts/pack-release-zip.mjs --profile mobile",
+    "pack:toy": "node scripts/pack-release-zip.mjs --profile toy",
+    "balance:report": "node --input-type=module -e \"import { createServer } from 'vite'; const s = await createServer({ server: { middlewareMode: true }, appType: 'custom', logLevel: 'silent' }); try { await s.ssrLoadModule('/scripts/balance-report.ts'); } finally { await s.close(); }\""
+  },
+  "dependencies": {
+    "lucide-react": "0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@cloudflare/workers-types": "^5.20261223.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "cf": "^1.4.0",
+    "typescript": "7.0.2",
+    "vite": "8.3.5",
+    "vitest": "5.0.5"
+  }
+}

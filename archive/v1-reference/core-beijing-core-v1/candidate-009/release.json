@@ -1,0 +1,62 @@
+{
+  "id": "release-2cfd752779ac",
+  "version": "version-267cabd7dd2d",
+  "status": "approved",
+  "created_at": "2026-10-25T16:50:12.144303+00:00",
+  "dzi_url": "/releases/release-2cfd752779ac/map.dzi",
+  "width": 2048,
+  "height": 2048,
+  "scene": {
+    "id": "beijing-core-v1",
+    "version": 1,
+    "name": "故宫—景山—北海",
+    "crs": "EPSG:32650",
+    "geographicCrs": "EPSG:4326",
+    "verticalDatum": null,
+    "projection": "orthographic-north-up",
+    "orientation": {
+      "northUp": true,
+      "rotationDegrees": 0
+    },
+    "width": 2048,
+    "height": 2048,
+    "metersPerPixel": 1.5625,
+    "bounds": {
+      "minX": 446485.609853025,
+      "minY": 4417787.65754997,
+      "maxX": 449685.609853025,
+      "maxY": 4420987.65754997
+    },
+    "origin": {
+      "x": 446485.609853025,
+      "y": 4420987.65754997
+    },
+    "center": {
+      "longitude": 116.3925,
+      "latitude": 39.923
+    },
+    "reference": "/data/reference.png",
+    "status": "structural-reference-unreviewed",
+    "notes": "OSM二维结构底稿；高程未校准，不是三维场景或已验收像素美术。"
+  },
+  "source_sha256": "315ee21ddbdaf8e832261f761dcad7881dbdbc865d12028726c99a4e757dbffb",
+  "export": {
+    "engine": "libvips",
+    "written": 93,
+    "reused": 0
+  },
+  "regions": [
+    {
+      "id": "beijing-core",
+      "bounds": [
+        0,
+        0,
+        2048,
+        2048
+      ],
+      "precision": "sample",
+      "maxZoom": 2
+    }
+  ],
+  "notes": "故宫—景山—北海及连接街区首个本地连续样区：10.24平方公里，4×4象限，统一北向1.5625m/px。用户认可像素风格与建筑细节简化；24段边界和9个交点独立复核通过，资产链及导出验证通过。保留来源精度限制，不代表测绘级复原或全北京覆盖。"
+}

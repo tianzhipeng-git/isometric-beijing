@@ -1,0 +1,39 @@
+{
+  "sceneId": "beijing-overview-25m-v1",
+  "mode": "asset-reuse",
+  "section": "west",
+  "sourceSceneId": "overview-east-continuation-v1",
+  "sourceCandidate": "candidate-006",
+  "sourceVersionId": "version-145118072b38",
+  "sourceMasterSha256": "d6600c9988459214cd41438522dbc97d9f898b6010ee3b192c76b0fe20893be3",
+  "sourceSceneSha256": "5ce3c62f83a224ebb665bfd3a71b01be41d488f53698a7cd109d42858d6ed34c",
+  "sourceRect": [
+    0,
+    0,
+    1024,
+    1024
+  ],
+  "rect": [
+    3584,
+    4608,
+    1024,
+    1024
+  ],
+  "window": [
+    3584,
+    4608,
+    1024,
+    1024
+  ],
+  "sceneSha256": "de031a326ac73277a3b2b27e0a36496f2ab51ba08f7a3f3f544293cb86791246",
+  "sourceCropSha256": "6f4d27e174c6b466429f14ee53322b101ed34f40d820984d4f48b1b110e53edd",
+  "taskMaskSha256": "92d103ae3b35360d5c817ca0287ddaf222ce4889a230003c99128f0c56eef900",
+  "sourceOpenIssues": [
+    {
+      "id": "issue-83efd8d1f030",
+      "text": "Core fine-region ground placement is exact, but the ring around [512,512,128,128] needs an art transition and visual review before publishing."
+    }
+  ],
+  "publishingApproved": false,
+  "processing": "Exact registered crop/paste; no resampling or new artwork"
+}

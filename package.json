@@ -1,0 +1,31 @@
+{
+  "name": "beijing-pixel-atlas",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "vitest run",
+    "check:assets": "uv run --frozen python -m scripts.assets.audit_git_separation --index",
+    "verify": "npm test && npm run build && uv run --frozen pytest -q",
+    "storage:rebind": "uv run --frozen python -m scripts.assets.rebind_storage",
+    "storage:compact": "uv run --frozen python -m scripts.assets.compact_storage"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "6.1.2",
+    "vite": "8.3.5",
+    "typescript": "7.0.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "openseadragon": "5.0.1",
+    "lucide-react": "0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@types/openseadragon": "4.1.0",
+    "vitest": "5.0.5"
+  }
+}

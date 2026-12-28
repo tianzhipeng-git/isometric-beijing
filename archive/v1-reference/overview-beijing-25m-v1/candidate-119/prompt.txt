@@ -1,0 +1,20 @@
+Continue the accepted Beijing 25 metres-per-pixel pixel atlas. 
+
+Image 1 is the exact registered 1024x1024 window, north up. The masked area (window x=0..1023, y=0..1023) is still unpainted real geographic reference; everything outside the mask is accepted artwork and must stay identical.
+Image 2 is the registered road/river guide: RED lines are mapped roads, BLUE lines are mapped rivers and water, YELLOW dots are real source intersections and not new features. Image 3 is the binary edit mask: white may change, black stays identical.
+
+Draw only the white mask area as finished artwork in the exact style of the accepted context: muted olive and yellow-green fields, dark green tree lines, restrained beige/gray/brick roofs, soft cream roads of matching width, and fine crisp pixel grain. Do not brighten the ground, do not add glare, reflections, sparkles, waves or foam, and do not lay down a flat wash or blur.
+
+No accepted art touches this rectangle, so there is no seam to match; keep every mapped feature inside the masked area.
+
+Source control vertices are not all intersections; keep mapped positions and footprint scale fixed.
+Source control vertices: R1 津汉线 (road, window 524,505); R2 长深高速 (road, window 560,531); R3 长深高速 (road, window 514,602); R4 长深高速 (road, window 559,532); R5 津汉复线 (road, window 518,610); R6 津汉复线 (road, window 543,625).
+Rivers and water stay muted blue-green and slightly above the surrounding land in blue; do not paint vivid electric blue and do not add a pale outline along the banks.
+The source DSM is about -1.9 to 4.2 metres: keep the terrain consistent with that range and do not invent a mountain ridge.
+
+Additional requirements (within the frozen geography and mask constraints):
+加强建筑、山体和植被的体积、层次与阴影，保持现有像素风格。合并同一1024像素窗口内所有尚未绘制的市域像素，保留已画区域和范围外内容。道路水系差异不大及细微未对齐均接受现状；保留主要河流的水体属性、主干道路及地标的大体位置与数量。使用内置图像生成工具。连续生成整组后统一目视检查，生产中不逐块打开参考图或成图。 对与主图分离的市域片区，按冻结GIS参考与二值市域蒙版同样绘制，沿用统一像素风格，不扩展到市域以外。
+
+Prohibit: text, labels, numbers, coordinate grid, border, legend, arrow, watermark or any UI; an invented airport, railway, stadium, extra lake, mountain ridge or landmark; ordinary built-up texture that replaces mapped farms, wetlands or open ground with dense city blocks. This is flat top-down 2D pixel artwork, not a perspective or 3D view.
+
+Return the complete same 1024x1024 window, north up, with changes confined to the white mask.

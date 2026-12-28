@@ -1,0 +1,44 @@
+{
+  "id": "beijing-overview-25m-v1",
+  "version": 1,
+  "name": "北京16区 · 25米概览底稿",
+  "category": "overview",
+  "crs": "EPSG:32650",
+  "geographicCrs": "EPSG:4326",
+  "verticalDatum": null,
+  "projection": "orthographic-north-up",
+  "orientation": {
+    "northUp": true,
+    "rotationDegrees": 0
+  },
+  "width": 9216,
+  "height": 9216,
+  "metersPerPixel": 25,
+  "bounds": {
+    "minX": 344085.609853025,
+    "minY": 4318587.65754997,
+    "maxX": 574485.6098530251,
+    "maxY": 4548987.65754997
+  },
+  "origin": {
+    "x": 344085.609853025,
+    "y": 4548987.65754997
+  },
+  "center": {
+    "longitude": 116.52265488434905,
+    "latitude": 40.05334949301469
+  },
+  "reference": "reference/combined.png",
+  "status": "reference-only",
+  "scaleRelation": {
+    "coreSceneId": "beijing-core-v1",
+    "corePixelsPerPixel": 16,
+    "coreOriginInImage": [
+      4096.0,
+      5120.0
+    ]
+  },
+  "coverageMask": "reference/city-mask.png",
+  "notes": "Full rectangular GIS context; actual Beijing production scope uses the retained OSM polygon, including disconnected components. No artwork coverage.",
+  "coverageMaskSha256": "9ed2eee8b97012255c6cdb28ab833790170da0f56c9f823c631114e239687ba2"
+}

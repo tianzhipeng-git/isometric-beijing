@@ -1,0 +1,494 @@
+/* ==========================================================================
+   Modals: Upgrade Draft, Hangar, Pause & Controls
+   ========================================================================== */
+
+/* --- Upgrade Draft Modal (3-Card Roguelite Evolution) --- */
+.draft-rank-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 9px 12px;
+  margin-bottom: 14px;
+  background: rgba(11, 14, 23, 0.68);
+  border: 1px solid rgba(243, 199, 94, 0.34);
+  border-radius: var(--radius-px);
+}
+
+.draft-rank-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 9px;
+  font-size: 12px;
+  font-weight: 900;
+  border: 1.5px solid;
+  border-radius: 3px;
+  background: rgba(18, 22, 34, 0.85);
+}
+
+.draft-rank-steps {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.draft-rank-dot {
+  padding: 2px 7px;
+  font-size: 10.5px;
+  font-weight: 700;
+  border-radius: 3px;
+  color: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.draft-rank-dot--active {
+  background: rgba(243, 199, 94, 0.12);
+  font-weight: 800;
+}
+
+.draft-rank-hint {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.draft-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.draft-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  padding: 14px;
+  text-align: left;
+  color: var(--text-ivory);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--archetype-color) 18%, transparent) 0%, rgba(18, 22, 34, 0.96) 52%);
+  border: 2px solid color-mix(in srgb, var(--archetype-color) 62%, #242b40);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 5px 0 rgba(8, 10, 16, 0.9);
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.draft-card--imperial {
+  box-shadow:
+    0 5px 0 rgba(8, 10, 16, 0.92),
+    0 0 22px rgba(243, 199, 94, 0.22);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .draft-card {
+    transition: transform 0.16s var(--ease-arcade), border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .draft-card:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.draft-card:hover {
+  border-color: var(--archetype-color);
+  box-shadow:
+    0 6px 0 rgba(8, 10, 16, 0.95),
+    0 12px 28px color-mix(in srgb, var(--archetype-color) 32%, transparent);
+}
+
+.draft-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.draft-card__glyph {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  font-family: 'STKaiti', 'KaiTi', 'Songti SC', serif;
+  font-size: 24px;
+  font-weight: 900;
+  color: #fff7e6;
+  background: color-mix(in srgb, var(--archetype-color) 34%, #141926);
+  border: 2px solid var(--archetype-color);
+  border-radius: 4px;
+  box-shadow: 0 3px 0 rgba(8, 10, 16, 0.85);
+}
+
+.draft-card__badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.rarity-pill {
+  padding: 2px 7px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 3px;
+}
+
+.rarity-pill--common {
+  color: var(--text-stone);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.rarity-pill--rare {
+  color: var(--jade-bright);
+  background: rgba(24, 196, 176, 0.16);
+  border: 1px solid rgba(24, 196, 176, 0.55);
+}
+
+.rarity-pill--imperial {
+  color: #1c1203;
+  background: linear-gradient(180deg, #fae094 0%, var(--gold-bright) 100%);
+  border: 1px solid #fff7d6;
+}
+
+.draft-card__archetype {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--archetype-color);
+}
+
+.draft-card__name {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 900;
+  color: var(--text-ivory);
+}
+
+.draft-card__en {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  color: var(--text-muted);
+  margin-top: -6px;
+}
+
+.draft-card__visual-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  align-self: flex-start;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  color: #fffaf0;
+  background: color-mix(in srgb, var(--archetype-color) 28%, rgba(11, 14, 23, 0.85));
+  border: 1px solid var(--archetype-color);
+  border-radius: 3px;
+}
+
+.draft-card__desc {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.48;
+  color: var(--text-stone);
+  flex: 1;
+}
+
+.draft-card__synergy {
+  padding: 6px 8px;
+  font-size: 11px;
+  color: var(--gold-bright);
+  background: rgba(212, 150, 56, 0.12);
+  border-left: 3px solid var(--gold-bright);
+  border-radius: 2px;
+}
+
+.draft-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+/* Hangar styles live in `src/styles/hangar.css`.
+   `.hangar-passive` is kept here for SkillCodexModal reuse. */
+.hangar-passive {
+  padding: 8px 11px;
+  background: rgba(11, 14, 23, 0.62);
+  border: 1px solid rgba(243, 199, 94, 0.22);
+  border-radius: 4px;
+  font-size: 12px;
+  line-height: 1.42;
+  color: var(--text-stone);
+}
+
+.hangar-passive strong {
+  color: var(--gold-bright);
+}
+
+/* --- Pause & Controls Modal --- */
+.pause-sections {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.pause-card {
+  padding: 14px;
+  background: rgba(11, 14, 23, 0.58);
+  border: 1px solid rgba(243, 199, 94, 0.24);
+  border-radius: var(--radius-px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.pause-card__heading {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--gold-bright);
+  text-transform: uppercase;
+}
+
+.slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.slider-row__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+  color: var(--text-stone);
+}
+
+.controls-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.controls-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  color: var(--text-stone);
+}
+
+.controls-keys {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-size: 12.5px;
+  color: var(--text-ivory);
+}
+
+/* --- Dev-Only Settings Backdoor Panel --- */
+.dev-backdoor-card {
+  grid-column: 1 / -1;
+  border-color: rgba(93, 232, 214, 0.42);
+  background: rgba(11, 18, 28, 0.78);
+  gap: 10px;
+}
+
+.dev-backdoor-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.dev-backdoor-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--jade-bright);
+}
+
+.dev-backdoor-tag {
+  padding: 1px 5px;
+  font-size: 10px;
+  font-weight: 800;
+  color: #06211d;
+  background: var(--jade-bright);
+  border-radius: 3px;
+}
+
+.dev-backdoor-feedback {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--gold-bright);
+}
+
+.dev-backdoor-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dev-backdoor-group--danger {
+  padding-top: 6px;
+  border-top: 1px dashed rgba(255, 118, 96, 0.35);
+}
+
+.dev-backdoor-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.dev-backdoor-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+@media (max-width: 760px) {
+  .draft-grid,
+  .pause-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- Map Loading Corner Pill (Title Screen) --- */
+.map-loading-pill {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 25;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--text-stone);
+  background: rgba(14, 18, 28, 0.82);
+  border: 1px solid rgba(243, 199, 94, 0.34);
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(6, 8, 14, 0.45);
+  pointer-events: none;
+  backdrop-filter: blur(4px);
+}
+
+.map-loading-pill__dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--gold-bright);
+  animation: map-loading-pulse 1.2s ease-in-out infinite;
+}
+
+@keyframes map-loading-pulse {
+  0%, 100% { opacity: 0.35; }
+  50% { opacity: 1; }
+}
+
+/* --- Runtime Error Boundary Fallback --- */
+.error-boundary-screen {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: radial-gradient(circle at 50% 40%, #192033 0%, #0b0e17 100%);
+  color: var(--text-ivory);
+}
+
+.error-boundary-card {
+  width: min(420px, 100%);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.error-boundary-title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 900;
+  color: var(--gold-bright);
+}
+
+.error-boundary-desc {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-stone);
+}
+
+.error-boundary-detail {
+  margin: 0;
+  padding: 8px 10px;
+  max-height: 96px;
+  overflow: auto;
+  font-size: 11px;
+  line-height: 1.4;
+  color: #ffb8a8;
+  background: rgba(8, 10, 16, 0.72);
+  border: 1px solid rgba(201, 59, 43, 0.38);
+  border-radius: var(--radius-px);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.error-boundary-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.error-boundary-btn {
+  flex: 1 1 140px;
+  height: 38px;
+  padding: 0 14px;
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+  border-radius: var(--radius-px);
+  cursor: pointer;
+  box-shadow: var(--shadow-btn);
+}
+
+.error-boundary-btn--primary {
+  color: #1c1203;
+  background: linear-gradient(180deg, #fae094 0%, var(--gold-bright) 100%);
+  border: 1.5px solid #fff3c4;
+}
+
+.error-boundary-btn--danger {
+  color: var(--text-ivory);
+  background: linear-gradient(180deg, #b83728 0%, #85251a 100%);
+  border: 1.5px solid rgba(255, 146, 128, 0.55);
+}

@@ -1,0 +1,368 @@
+{
+  "status": "offline-vector-reference-unreviewed",
+  "sources": {
+    "beijing": {
+      "url": "https://download.geofabrik.de/asia/china/beijing-261024.osm.pbf",
+      "providerPage": "https://download.geofabrik.de/asia/china/beijing.html",
+      "provider": "Geofabrik GmbH",
+      "source": "OpenStreetMap",
+      "datedExtract": "2026-10-24",
+      "accessedAt": "2026-10-25T18:15:02.370382+00:00",
+      "httpHeaders": {
+        "Last-Modified": "Sat, 24 Oct 2026 23:04:30 GMT",
+        "ETag": "\"2339cb3-65e9e1e87aa9c\"",
+        "Content-Length": "36936883"
+      },
+      "path": "data/city/raw/beijing-261024.osm.pbf",
+      "bytes": 36936883,
+      "sha256": "d18e6ccc3ae599776d9a58a711b8aa89e7e81c21b2c500537b5a513f7aa8061c",
+      "providerChecksumUrl": "https://download.geofabrik.de/asia/china/beijing-261024.osm.pbf.md5",
+      "providerMd5": "60d282667e208b91cfc94a568dd85be1",
+      "checksumVerified": true,
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright",
+      "attribution": "© OpenStreetMap contributors; regional extract by Geofabrik",
+      "notes": [
+        "Dated regional PBF retained for repeatable local extraction",
+        "Region extract boundary and exact data timestamp must be read from source metadata; not inferred from file name",
+        "Geofabrik public files omit user names, user IDs and changeset IDs"
+      ],
+      "sourceMetadataPath": "data/city/raw/beijing-261024.osm.source.json",
+      "sourceMetadataSha256": "c5a5a3e22427b9c8683c95c4994b08a5231192eab5a354c7f636f53196543e45",
+      "header": {
+        "bboxWgs84": [
+          115.415497,
+          39.440833,
+          117.509508,
+          41.063822
+        ],
+        "hasMultipleObjectVersions": false,
+        "fields": {
+          "generator": "osmium/1.16.0",
+          "timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_sequence_number": "824",
+          "osmosis_replication_base_url": "https://download.geofabrik.de/asia/china/beijing-updates",
+          "sorting": "Type_then_ID",
+          "pbf_dense_nodes": "true"
+        }
+      }
+    },
+    "tianjin": {
+      "url": "https://download.geofabrik.de/asia/china/tianjin-261024.osm.pbf",
+      "providerPage": "https://download.geofabrik.de/asia/china/tianjin.html",
+      "provider": "Geofabrik GmbH",
+      "source": "OpenStreetMap",
+      "datedExtract": "2026-10-24",
+      "accessedAt": "2026-10-25T18:16:22.071928+00:00",
+      "httpHeaders": {
+        "Last-Modified": "Sat, 24 Oct 2026 23:04:55 GMT",
+        "ETag": "\"e4d157-65e9e200cc4e9\"",
+        "Content-Length": "14995799"
+      },
+      "path": "data/city/raw/tianjin-261024.osm.pbf",
+      "bytes": 14995799,
+      "sha256": "bcfcc954f8d95ec9b6f4d849fe09909a4b4dfd5cccf601ffb991992deffd7751",
+      "providerChecksumUrl": "https://download.geofabrik.de/asia/china/tianjin-261024.osm.pbf.md5",
+      "providerMd5": "77494ccef182d4074a1f5c0611134225",
+      "checksumVerified": true,
+      "license": "ODbL 1.0",
+      "licenseUrl": "https://www.openstreetmap.org/copyright",
+      "attribution": "© OpenStreetMap contributors; regional extract by Geofabrik",
+      "notes": [
+        "Dated regional PBF retained for repeatable local extraction",
+        "Region extract boundary and exact data timestamp must be read from source metadata; not inferred from file name",
+        "Geofabrik public files omit user names, user IDs and changeset IDs"
+      ],
+      "sourceMetadataPath": "data/city/raw/tianjin-261024.osm.source.json",
+      "sourceMetadataSha256": "ba957564a6d6f131feefb74b423261ac3d98bee122b6b6088524c41873a501a5",
+      "header": {
+        "bboxWgs84": [
+          116.694374,
+          38.553267,
+          118.06303,
+          40.253067
+        ],
+        "hasMultipleObjectVersions": false,
+        "fields": {
+          "generator": "osmium/1.16.0",
+          "timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_timestamp": "2026-10-24T20:20:51Z",
+          "osmosis_replication_sequence_number": "824",
+          "osmosis_replication_base_url": "https://download.geofabrik.de/asia/china/tianjin-updates",
+          "sorting": "Type_then_ID",
+          "pbf_dense_nodes": "true"
+        }
+      }
+    }
+  },
+  "scope": {
+    "boundaryPath": "data/city/beijing.geojson",
+    "boundarySha256": "345ef066917d775329b68ee887ecda2c10557620e81ec92f0e87bcc7943d2b5c",
+    "bufferMeters": 2000,
+    "bufferCrs": "EPSG:32650",
+    "bufferedAreaKm2": 18437.509296090662,
+    "geometryPath": "data/city/overview-scope.geojson",
+    "geometrySha256": "1dbb053f776f1e49b4fa107f4901c726410c4133d7c0dc8132df16321d910023",
+    "bboxUse": "Prefilter only; every output feature must intersect the exact buffered polygon"
+  },
+  "verifiedLandmarkSource": {
+    "path": "data/scenes/overview-central-25m-v1/reference/overview-landmarks-v2.geojson",
+    "sha256": "c9d84c89093e2bbc5a05788127cc107886f8405fcdf6ebabdc8c3848828b3217"
+  },
+  "deduplication": {
+    "key": "OSM type/id; compare version, timestamp, tags, ordered node/member IDs and resolved way coordinates",
+    "equalContentDuplicateRecords": {
+      "relation": 94,
+      "way": 54
+    },
+    "conflictCount": 0,
+    "conflicts": {},
+    "conflictPolicy": "Conflicting object and dependent assembled geometries excluded; no source-order winner",
+    "collectedObjectCount": 92799,
+    "selectedObjectCount": 70267,
+    "selectedRelationDependencyCount": 544
+  },
+  "featureCount": 53578,
+  "classes": {
+    "water": 4594,
+    "park": 4405,
+    "landmark": 10,
+    "road": 34058,
+    "river": 1486,
+    "rail": 9025
+  },
+  "filtering": {
+    "noIntersectionWithExactBufferedScope": 16655,
+    "sameClassRelationMemberWaysSuppressed": 19
+  },
+  "geometryExclusionCount": 15,
+  "geometryExclusions": [
+    {
+      "id": "osm/relation/3948019",
+      "class": "water",
+      "name": "秋水湖",
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "Self-intersection[117.1246754 39.0667361]"
+    },
+    {
+      "id": "osm/relation/7088111",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "Self-intersection[117.4593638 38.8594443]"
+    },
+    {
+      "id": "osm/relation/12718475",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "No complete outer rings"
+    },
+    {
+      "id": "osm/relation/13372029",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "Inner ring has no containing source outer ring"
+    },
+    {
+      "id": "osm/relation/13404540",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "Self-intersection[115.9471823 39.5955265]"
+    },
+    {
+      "id": "osm/relation/13460897",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "Self-intersection[117.4937808 39.1760325]"
+    },
+    {
+      "id": "osm/relation/13470807",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "Inner ring has no containing source outer ring"
+    },
+    {
+      "id": "osm/relation/14171763",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "Self-intersection[116.2327871 39.963122]"
+    },
+    {
+      "id": "osm/relation/17258081",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "outer incomplete rings: 0 cuts, 0 dangles, 1 invalid"
+    },
+    {
+      "id": "osm/relation/17260186",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "No complete outer rings"
+    },
+    {
+      "id": "osm/relation/19202649",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "outer member is not a way"
+    },
+    {
+      "id": "osm/relation/19229870",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "No complete outer rings"
+    },
+    {
+      "id": "osm/relation/20072063",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "No complete outer rings"
+    },
+    {
+      "id": "osm/relation/20347932",
+      "class": "water",
+      "name": null,
+      "sourceRegions": [
+        "tianjin"
+      ],
+      "reason": "Self-intersection[117.3117884 39.3395513]"
+    },
+    {
+      "id": "osm/relation/20688133",
+      "class": "water",
+      "name": "叠水花台",
+      "sourceRegions": [
+        "beijing"
+      ],
+      "reason": "Self-intersection[116.3762932 40.0163073]"
+    }
+  ],
+  "geometryMethod": "Complete source node rings, polygonize without noding/simplification/repair; site remains an independent geometry collection; projected clipping only",
+  "qingheGeometrySource": {
+    "path": "data/city/districts.geojson",
+    "sha256": "02446b75a789956b31cc01159209db56b560c47ed5b9d7ffa1203bdfbcbac395"
+  },
+  "actualGeometryIntersections": {
+    "beijingExactBoundary": {
+      "areaKm2": 16504.80143756211,
+      "positiveMeasureIntersectingFeatures": {
+        "water": 4442,
+        "park": 4388,
+        "landmark": 10,
+        "road": 33664,
+        "river": 1457,
+        "rail": 8974
+      },
+      "lineLengthKm": {
+        "road": 17027.726190670495,
+        "river": 3794.58976300453,
+        "rail": 3986.0124761107604
+      },
+      "featureAreaKm2": {
+        "water": 364.3838101714116,
+        "park": 910.687973436833,
+        "landmark": 0.7770328867912348
+      },
+      "featureSourceRegionOccurrences": {
+        "beijing": 52685,
+        "tianjin": 280
+      },
+      "coverageMeaning": "Actual positive-area/length geometry intersections; not completeness or surveyed mapping accuracy"
+    },
+    "qinghe-osm-xicheng-component-1": {
+      "areaKm2": 36.96431005360653,
+      "positiveMeasureIntersectingFeatures": {
+        "water": 18,
+        "road": 65,
+        "park": 4,
+        "river": 1
+      },
+      "lineLengthKm": {
+        "road": 98.64505318684198,
+        "river": 0.8731817878896417
+      },
+      "featureAreaKm2": {
+        "water": 1.4068920980892554,
+        "park": 1.2069816401841493
+      },
+      "featureSourceRegionOccurrences": {
+        "tianjin": 88
+      },
+      "coverageMeaning": "Actual positive-area/length geometry intersections; not completeness or surveyed mapping accuracy"
+    },
+    "qinghe-osm-xicheng-component-2": {
+      "areaKm2": 72.98090913806357,
+      "positiveMeasureIntersectingFeatures": {
+        "road": 113,
+        "rail": 2,
+        "water": 35,
+        "river": 8,
+        "park": 4
+      },
+      "lineLengthKm": {
+        "road": 80.72463022247172,
+        "rail": 6.524274608276856,
+        "river": 11.115081126803013
+      },
+      "featureAreaKm2": {
+        "water": 1.7132926127248684,
+        "park": 0.07777429746423205
+      },
+      "featureSourceRegionOccurrences": {
+        "tianjin": 162
+      },
+      "coverageMeaning": "Actual positive-area/length geometry intersections; not completeness or surveyed mapping accuracy"
+    }
+  },
+  "output": {
+    "path": "data/city/overview-features.geojson",
+    "sha256": "90936011448ffa2c42c2965b357b43ea73f3d8bf0ccb3b5dfb489c42e0144f4c",
+    "bytes": 56310167
+  },
+  "limitations": [
+    "Selected primary/secondary transport, water and park categories; no bulk ordinary building extraction",
+    "Rail tunnel tags and underground location excluded; bridges and visible surface tracks retained",
+    "OSM type/id deduplication is not dissolution of all overlapping real-world areas; site and subarea relation totals can overlap",
+    "Positive geometry intersections demonstrate real Qinghe data; they do not establish mapping completeness or official district assignment",
+    "The 2000m context buffer is a requested scope; regional extracts do not certify complete data throughout it",
+    "Geometry exclusions and conflicting source records are not repaired or replaced by guessed shapes",
+    "Reference vector only: no generated artwork, visual acceptance or new publication"
+  ]
+}

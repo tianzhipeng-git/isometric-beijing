@@ -1,0 +1,12 @@
+{
+  "provider": "built-in image_gen",
+  "taskId": "task-d2f60bb05c0f",
+  "promptSha256": "4f57f04f1e2e1456d43d244567dc48e20a0604ef1aeeee2951d63ffaee0b9b56",
+  "outputFile": "imagegen-output.png",
+  "outputSha256": "3cf834b7b642b3197fde79dbd407e051fb8ffb83a0c03c4429615e3085836046",
+  "sourcePath": null,
+  "toolWallSeconds": 43.284,
+  "generatedAt": "2026-10-27T11:36:16.159049+00:00",
+  "cashCost": null,
+  "humanMinutes": null
+}

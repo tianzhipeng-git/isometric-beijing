@@ -1,0 +1,4 @@
+.asset-cache/
+.cloudflare/
+dist-tiles/
+release/

@@ -1,0 +1,270 @@
+{
+  "reviewedAt": "2026-10-25T18:16:16.518204+00:00",
+  "status": "scope-recommendation-with-explicit-unverified-boundaries",
+  "reviewer": "assistant-source-review",
+  "purpose": "核实OSM北京/西城/朝阳远隔分块的行政管理、企业资产及规划覆盖语义，提出地图覆盖口径；不修改既有几何",
+  "snapshots": [
+    {
+      "path": "data/city/boundaries-report.json",
+      "sha256": "f9b69bba777657cde439aa22f578083de47f1bc415225c17a16e3346dd21b571",
+      "modifiedByThisReview": false
+    },
+    {
+      "path": "data/city/districts.geojson",
+      "sha256": "02446b75a789956b31cc01159209db56b560c47ed5b9d7ffa1203bdfbcbac395",
+      "modifiedByThisReview": false
+    },
+    {
+      "path": "data/scenes/site-survey/beijing-boundary-search.json",
+      "sha256": "9b64e7a3dddb487248fd5c4d662ca23ae360b807fe3e5ef28744a431024ead70",
+      "modifiedByThisReview": false
+    },
+    {
+      "path": "data/city/raw/relation-568660.xml",
+      "sha256": "ff9342c867e28b6837581c2ddb8fc2c06673eced4fde441fd7b877012d447138",
+      "modifiedByThisReview": false
+    },
+    {
+      "path": "data/city/raw/relation-2988933.xml",
+      "sha256": "8778ea061830d4bc5d4fe0588dfd8b01f69cdf9c4f75f8caa56fca7936f71a27",
+      "modifiedByThisReview": false
+    }
+  ],
+  "sources": [
+    {
+      "id": "spc-2025-qinghe",
+      "publisher": "中华人民共和国最高人民法院新闻局",
+      "title": "最高人民法院发布人民法院服务保障京津冀协同发展典型案例",
+      "publishedAt": "2025-06-25",
+      "url": "https://www.court.gov.cn/zixun/xiangqing/468921.html",
+      "section": "案例1：北京市监狱管理局某分局某监狱诉天津市凯某水产养殖有限公司土地租赁合同纠纷案；基本案情、典型意义",
+      "accessMethod": "web-search and full-page-open",
+      "finding": "最高法在具体土地租赁案例中将清河农场描述为北京在天津的飞地，并明确其行政隶属北京；这不只是京属企业资产的表述。",
+      "shortExcerpt": "行政上隶属于北京市",
+      "limits": [
+        "该案例说明地区的行政关联，不提供省市/区/街道勘界坐标。",
+        "该案例未把清河农场明确列为西城区或白纸坊街道辖区。"
+      ]
+    },
+    {
+      "id": "beijing-1991-office",
+      "publisher": "北京市人民政府办公厅",
+      "title": "关于撤销北京市人民政府清河农场办事处成立北京市人民政府清河办事处的通知",
+      "documentNumber": "京政办发〔1991〕39号",
+      "publishedAt": "1991-07-18",
+      "url": "https://www.beijing.gov.cn/zhengce/zfwj/zfwj/bgtwj/201905/t20190523_74117.html",
+      "accessMethod": "web full-page-open",
+      "pageMarkedEffective": true,
+      "finding": "清河办事处是行使政府职能的副局级事业单位，隶属市劳改工作管理局，承担市政、治安和居民等管理；通知要求宣武区政府协助，并未将其设为宣武区下属街道。",
+      "limits": [
+        "机构隶属和政府职能不能直接替代现行行政区域界线几何。",
+        "不能把“宣武区政府协助”推断为现西城区完整行政区划归属。"
+      ]
+    },
+    {
+      "id": "beijing-qinghe-current",
+      "publisher": "北京市监狱管理局",
+      "title": "清河分局及所属单位：简介",
+      "url": "https://jyj.beijing.gov.cn/lj/qhfj/",
+      "publishedAt": null,
+      "accessMethod": "official-page search index excerpt; direct web open timed out",
+      "finding": "现行官网简介列清河分局、北京市人民政府清河办事处、北京市清河农场为一套机构三块牌子；位置为天津市宁河区境内，介绍面积115平方公里。",
+      "limits": [
+        "115平方公里是机构简介面积，不能据此认证OSM两块多边形的109.945平方公里或逐段边线。"
+      ]
+    },
+    {
+      "id": "tianjin-2024-plan",
+      "publisher": "天津市人民政府",
+      "title": "天津市国土空间总体规划（2021—2035年）",
+      "documentNumber": "津政发〔2024〕18号",
+      "publishedAt": "2024-09-25",
+      "url": "https://www.tj.gov.cn/zwgk/szfgb/xqk/2024/21-22/szfwj/202409/t20240927_6741314.html",
+      "attachmentUrl": "https://www.tj.gov.cn/zwgk/szfgb/xqk/2024/21-22/szfwj/202409/W020241024652637887297.pdf",
+      "attachmentSha256": "aa5301fd9bfe21ea476d069850a204bd2b2b4c5de03e62f5209756228229c8e3",
+      "attachmentBytes": 64004761,
+      "pdfPageOneBased": 8,
+      "accessMethod": "official notice opened; attachment fetched in memory by urllib and extracted via pdftotext (web PDF reader failed); no extra file saved",
+      "finding": "正式规划范围将清河农场纳入天津的国土空间规划覆盖，同时明确排除河北芦台和汉沽农场。",
+      "shortExcerpt": "含北京市清河农场",
+      "limits": [
+        "规划覆盖并不自动否定北京市办事处/司法管理关系。",
+        "该条不提供现有OSM两块边界的逐段核准，也不能单凭规划范围判定西城区层级归属。"
+      ]
+    },
+    {
+      "id": "beijing-2026-admin-codes",
+      "publisher": "北京市民政局区划管理处",
+      "title": "2026年北京市行政区划名称和行政区划代码",
+      "publishedAt": "2026-07-16",
+      "asOf": "2026-06-30",
+      "url": "https://mzj.beijing.gov.cn/art/2026/7/16/art_9984_692516.html",
+      "accessMethod": "web full-page-open; table rows read",
+      "finding": "朝阳区代码110105，首都机场街道代码110105400，西城区列15街道。机场街道是正式区划名录中的朝阳街道，不是农场企业资产。",
+      "limits": [
+        "区划名称/代码不能逐点验证OSM机场分块边线。",
+        "不能从名录未单列清河农场推导清河不存在行政管理关系。"
+      ]
+    },
+    {
+      "id": "xicheng-official-profile",
+      "publisher": "北京市西城区人民政府",
+      "title": "西城区：区情介绍",
+      "publishedAt": null,
+      "url": "https://www.bjxch.gov.cn/zt/xcqst/xcwzqyzq.html",
+      "accessMethod": "official-page search index excerpt; direct web open timed out",
+      "finding": "区政府区情页面给出辖区面积50.7平方公里，与OSM本城主块50.538量级接近，不能把含清河两块的160.483直接称西城区官方面积。",
+      "limits": [
+        "页面概况不是勘界成果；面积差异不能独自证明清河行政关联的有无。"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "osmRelationId": 2988933,
+      "osmRelationVersion": 43,
+      "osmDistrictName": "朝阳区",
+      "componentIndexInSnapshot": 0,
+      "boundsWgs84": [
+        116.3447169,
+        39.8089821,
+        116.6392727,
+        40.088838
+      ],
+      "areaKm2Epsg32650": 454.38579518563336,
+      "identity": "朝阳区本城主块",
+      "identityBasis": "Existing OSM snapshot",
+      "retainGeometry": true,
+      "officialAdministrativeGeometryVerified": false,
+      "officialDistrictAssignment": "朝阳区",
+      "displayRecommendation": "保留现有OSM参考范围",
+      "evidenceIds": []
+    },
+    {
+      "osmRelationId": 2988933,
+      "osmRelationVersion": 43,
+      "osmDistrictName": "朝阳区",
+      "componentIndexInSnapshot": 1,
+      "boundsWgs84": [
+        116.5676343,
+        40.0401315,
+        116.6026647,
+        40.1101399
+      ],
+      "areaKm2Epsg32650": 10.20477262933473,
+      "identity": "首都机场地区分块",
+      "identityBasis": "Spatial extent and regional source context; no official cadastral polygon match",
+      "retainGeometry": true,
+      "officialAdministrativeGeometryVerified": false,
+      "officialDistrictAssignment": "朝阳区",
+      "displayRecommendation": "朝阳区首都机场地区；保留全部分块",
+      "evidenceIds": [
+        "beijing-2026-admin-codes"
+      ]
+    },
+    {
+      "osmRelationId": 568660,
+      "osmRelationVersion": 99,
+      "osmDistrictName": "西城区",
+      "componentIndexInSnapshot": 0,
+      "boundsWgs84": [
+        116.3149201,
+        39.8675361,
+        116.3930058,
+        39.9716171
+      ],
+      "areaKm2Epsg32650": 50.538043195503604,
+      "identity": "西城区本城主块",
+      "identityBasis": "Existing OSM snapshot",
+      "retainGeometry": true,
+      "officialAdministrativeGeometryVerified": false,
+      "officialDistrictAssignment": "西城区",
+      "displayRecommendation": "保留现有OSM参考范围",
+      "evidenceIds": []
+    },
+    {
+      "osmRelationId": 568660,
+      "osmRelationVersion": 99,
+      "osmDistrictName": "西城区",
+      "componentIndexInSnapshot": 1,
+      "boundsWgs84": [
+        117.499269,
+        39.1771597,
+        117.6292024,
+        39.2247562
+      ],
+      "areaKm2Epsg32650": 36.96431005360653,
+      "identity": "清河地区西部候选分块",
+      "identityBasis": "Spatial extent and regional source context; no official cadastral polygon match",
+      "retainGeometry": true,
+      "officialAdministrativeGeometryVerified": false,
+      "officialDistrictAssignment": null,
+      "displayRecommendation": "清河地区：北京管理关联；天津规划覆盖；区级及精确界线待核实",
+      "evidenceIds": [
+        "spc-2025-qinghe",
+        "beijing-1991-office",
+        "beijing-qinghe-current",
+        "tianjin-2024-plan",
+        "xicheng-official-profile"
+      ]
+    },
+    {
+      "osmRelationId": 568660,
+      "osmRelationVersion": 99,
+      "osmDistrictName": "西城区",
+      "componentIndexInSnapshot": 2,
+      "boundsWgs84": [
+        117.5983616,
+        39.1707096,
+        117.7371243,
+        39.2767956
+      ],
+      "areaKm2Epsg32650": 72.98090913806357,
+      "identity": "清河地区东部候选分块",
+      "identityBasis": "Spatial extent and regional source context; no official cadastral polygon match",
+      "retainGeometry": true,
+      "officialAdministrativeGeometryVerified": false,
+      "officialDistrictAssignment": null,
+      "displayRecommendation": "清河地区：北京管理关联；天津规划覆盖；区级及精确界线待核实",
+      "evidenceIds": [
+        "spc-2025-qinghe",
+        "beijing-1991-office",
+        "beijing-qinghe-current",
+        "tianjin-2024-plan",
+        "xicheng-official-profile"
+      ]
+    }
+  ],
+  "conclusions": {
+    "qinghe": "有权威原始来源明确北京行政隶属和政府管理职能，不能降为仅京属农场资产；尚未核实OSM赋予西城区/白纸坊的层级和两块精确边界。",
+    "airport": "正式朝阳区首都机场街道，所查离散块在首都机场区域而非天津；必须保留，不能因分离而裁去。",
+    "tianjin": "清河同时纳入天津已批准国土空间规划覆盖；规划口径与办事处/司法/资产及区划几何应分别记录。"
+  },
+  "recommendedCoverage": {
+    "rawCoverage": "Preserve all OSM components and raw snapshots; do not use largest-polygon filtering.",
+    "defaultMainView": "Camera fitted to Beijing main region; retain Chaoyang airport component. This is only viewport framing, not a new administrative boundary.",
+    "qinghePresentation": "Separate named inset/scene or explicit jump link for both remote OSM components, at original world coordinates; no silent deletion. Label Beijing management association/Tianjin planning coverage and unverified district boundary.",
+    "districtAggregation": "Retain osmDistrictName as provenance. Do not label OSM Xicheng total as official district area; officialDistrictAssignment remains null for the two Qinghe components.",
+    "precisionGate": "Obtain official boundary map/approved demarcation geometry and validate before claiming administrative-boundary accuracy; no inferred shape edits.",
+    "implementationHint": "If implemented later, version the coverage policy with source snapshot SHA, relation id, component bounds/index and retain flag; do not overwrite source geometry.",
+    "approvedByUser": false,
+    "implemented": false
+  },
+  "diagnosticAreas": {
+    "crs": "EPSG:32650",
+    "units": "km²",
+    "osmAllDistrictsArea": 16504.801437562164,
+    "osmQingheCandidateComponentsArea": 109.9452191916701,
+    "osmMainRegionExcludingOnlyThoseTwoComponents": 16394.856218370493,
+    "note": "Diagnostic arithmetic from OSM snapshot; not official administrative area, not an implemented exclusion or confirmed budget."
+  },
+  "remainingUnknowns": [
+    "No authoritative demarcation coordinates matched to either Qinghe polygon.",
+    "No direct primary source confirmed Qinghe as part of Xicheng/Baizhifang at present.",
+    "Airport name/code affiliation confirmed; precise OSM boundary still unverified."
+  ],
+  "worktreeChanges": [
+    "docs/validation/city-boundary-scope.md",
+    "data/city/boundary-scope-evidence.json"
+  ]
+}

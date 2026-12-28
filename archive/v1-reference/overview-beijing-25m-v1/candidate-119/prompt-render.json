@@ -1,0 +1,15 @@
+{
+  "templateVersion": "city-prompt-1",
+  "mode": "continuation",
+  "candidate": "candidate-119",
+  "paintedSides": [
+    "west"
+  ],
+  "seamEdges": {
+    "west": []
+  },
+  "waterToneTarget": null,
+  "requirements": "加强建筑、山体和植被的体积、层次与阴影，保持现有像素风格。合并同一1024像素窗口内所有尚未绘制的市域像素，保留已画区域和范围外内容。道路水系差异不大及细微未对齐均接受现状；保留主要河流的水体属性、主干道路及地标的大体位置与数量。使用内置图像生成工具。连续生成整组后统一目视检查，生产中不逐块打开参考图或成图。 对与主图分离的市域片区，按冻结GIS参考与二值市域蒙版同样绘制，沿用统一像素风格，不扩展到市域以外。",
+  "promptSha256": "4f57f04f1e2e1456d43d244567dc48e20a0604ef1aeeee2951d63ffaee0b9b56",
+  "note": "Rendered from frozen inputs; prompt.txt is still frozen per candidate and hashed into record.json"
+}

@@ -1,0 +1,44 @@
+{
+  "sceneId": "beijing-overview-25m-v1",
+  "mode": "unpainted-city-continuation",
+  "sourceVersionId": "version-89359d755bc8",
+  "sourceMasterSha256": "40520f5294c174bcb9d0528706089cf6e108bb227bbe093be61c4e6d5ca1934f",
+  "sourceCoveragePath": "storage/scenes/beijing-overview-25m-v1/versions/version-89359d755bc8-coverage.png",
+  "sourceCoverageSha256": "c76117b056b9d782218a4666aabd4bbbd669b34f57b7437910a45ba0b5fadd4d",
+  "sceneSha256": "de031a326ac73277a3b2b27e0a36496f2ab51ba08f7a3f3f544293cb86791246",
+  "rect": [
+    8192,
+    7680,
+    1024,
+    1024
+  ],
+  "window": [
+    8192,
+    7680,
+    1024,
+    1024
+  ],
+  "newPixels": 7373,
+  "newAreaKm2": 4.608125,
+  "referenceSha256": "d986cc35c65eb106894d6d5de84a884c4517ca86f523465b434dafb42d0642f2",
+  "modelInputSha256": "0db6e2eec2cafe97f5af89356c58feedcb29ca903f60b1753bf956244c0daf2c",
+  "taskMaskSha256": "5ca0add6a78a31159f2ddac96982d54cc6e74eb682ebb959cf65dd1c80683802",
+  "rasterStatistics": {
+    "dsmRangeMeters": [
+      -1.8531657457351685,
+      4.226926326751709
+    ],
+    "negativeDsmPixels": 3609,
+    "landcoverClassPixels": {
+      "10": 112,
+      "20": 106,
+      "30": 765,
+      "40": 5013,
+      "50": 532,
+      "60": 136,
+      "80": 667,
+      "90": 42
+    }
+  },
+  "processing": "Exact registered crop and paste of current art plus real reference; only unpainted pixels inside the frozen city mask are editable"
+}

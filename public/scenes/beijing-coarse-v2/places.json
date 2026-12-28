@@ -1,0 +1,149 @@
+{
+  "sceneId": "beijing-coarse-v2",
+  "places": [
+    {
+      "id": "forbidden-city",
+      "name": "故宫博物院",
+      "category": "historic",
+      "longitude": 116.397026,
+      "latitude": 39.918058,
+      "anchor": {
+        "x": 7326.65,
+        "y": 10412.09
+      },
+      "description": "北京中轴线核心，紫禁城古建群。"
+    },
+    {
+      "id": "temple-of-heaven",
+      "name": "天坛公园",
+      "category": "historic",
+      "longitude": 116.410886,
+      "latitude": 39.882242,
+      "anchor": {
+        "x": 7419.31,
+        "y": 10730.74
+      },
+      "description": "明清皇家祭天建筑群与古柏林。"
+    },
+    {
+      "id": "summer-palace",
+      "name": "颐和园",
+      "category": "park",
+      "longitude": 116.275544,
+      "latitude": 39.999982,
+      "anchor": {
+        "x": 6501.98,
+        "y": 9678.49
+      },
+      "description": "昆明湖与万寿山皇家园林。"
+    },
+    {
+      "id": "olympic-park",
+      "name": "奥林匹克公园",
+      "category": "landmark",
+      "longitude": 116.391349,
+      "latitude": 40.002892,
+      "anchor": {
+        "x": 7292.97,
+        "y": 9658.57
+      },
+      "description": "鸟巢、水立方与奥林匹克森林公园。"
+    },
+    {
+      "id": "cbd-guomao",
+      "name": "国贸 CBD",
+      "category": "business",
+      "longitude": 116.461665,
+      "latitude": 39.908722,
+      "anchor": {
+        "x": 7768.08,
+        "y": 10497.81
+      },
+      "description": "北京东部中央商务区超高层群。"
+    },
+    {
+      "id": "capital-airport",
+      "name": "首都国际机场",
+      "category": "transit",
+      "longitude": 116.597504,
+      "latitude": 40.079944,
+      "anchor": {
+        "x": 8703.8,
+        "y": 8982.38
+      },
+      "description": "北京东北方向大型国际航空枢纽。"
+    },
+    {
+      "id": "daxing-airport",
+      "name": "大兴国际机场",
+      "category": "transit",
+      "longitude": 116.410556,
+      "latitude": 39.509722,
+      "anchor": {
+        "x": 7395.32,
+        "y": 14038.27
+      },
+      "description": "北京南部海星形国际航空枢纽。"
+    },
+    {
+      "id": "miyun-reservoir",
+      "name": "密云水库",
+      "category": "water",
+      "longitude": 116.92,
+      "latitude": 40.495,
+      "anchor": {
+        "x": 10906.81,
+        "y": 5302.79
+      },
+      "description": "华北地区最大水库与燕山山水屏障。"
+    },
+    {
+      "id": "guanting-reservoir",
+      "name": "官厅水库",
+      "category": "water",
+      "longitude": 115.72,
+      "latitude": 40.25,
+      "anchor": {
+        "x": 2740.16,
+        "y": 7415.72
+      },
+      "description": "永定河上游大型水库与延庆盆地。"
+    },
+    {
+      "id": "tongzhou-canal",
+      "name": "通州大运河",
+      "category": "water",
+      "longitude": 116.682,
+      "latitude": 39.908,
+      "anchor": {
+        "x": 9274.69,
+        "y": 10511.45
+      },
+      "description": "北京城市副中心与京杭大运河北起点。"
+    },
+    {
+      "id": "fragrant-hills",
+      "name": "西山香山",
+      "category": "nature",
+      "longitude": 116.1889,
+      "latitude": 39.9912,
+      "anchor": {
+        "x": 5909.59,
+        "y": 9751.37
+      },
+      "description": "京西太行余脉与西山森林带。"
+    },
+    {
+      "id": "qinghe-exclave",
+      "name": "清河农场飞地",
+      "category": "district",
+      "longitude": 117.71,
+      "latitude": 39.32,
+      "anchor": {
+        "x": 16345.36,
+        "y": 15716.72
+      },
+      "description": "北京市位于天津宁河境内的行政飞地。"
+    }
+  ]
+}

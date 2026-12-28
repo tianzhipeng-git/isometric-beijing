@@ -1,0 +1,312 @@
+/* ==========================================================================
+   Mode 2 Meta Progression UI: Prep Tabs, Weapons, Consumables, Keychain,
+   Contacts/Contracts, Hideout Facilities, Black Market & Relic Sets
+   ========================================================================== */
+
+.exp-prep-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px;
+  background: rgba(9, 12, 20, 0.85);
+  border: 1px solid rgba(243, 199, 94, 0.28);
+  border-radius: var(--radius-px);
+}
+.exp-prep-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 800;
+  color: var(--text-stone);
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 3px;
+  cursor: pointer;
+}
+.exp-prep-tab:hover { color: var(--text-ivory); }
+.exp-prep-tab--active {
+  color: var(--text-ivory);
+  background: rgba(243, 199, 94, 0.18);
+  border-color: rgba(243, 199, 94, 0.56);
+}
+.exp-prep-tab__dot {
+  padding: 0 5px;
+  font-size: 10px;
+  font-weight: 900;
+  color: #081c19;
+  background: var(--jade-bright);
+  border-radius: 9px;
+}
+
+.exp-prep-diffs--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.exp-prep-weapons { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.exp-prep-weapon {
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 9px 10px;
+  text-align: left;
+  color: var(--text-ivory);
+  background: rgba(15, 19, 31, 0.88);
+  border: 1.5px solid rgba(243, 199, 94, 0.22);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.exp-prep-weapon:hover:not(:disabled) { border-color: var(--exp-accent, var(--gold-bright)); }
+.exp-prep-weapon--selected {
+  border-color: var(--exp-accent, var(--gold-bright));
+  background: color-mix(in srgb, var(--exp-accent) 16%, rgba(16, 21, 35, 0.96));
+  box-shadow: 0 0 14px color-mix(in srgb, var(--exp-accent) 24%, transparent);
+}
+.exp-prep-weapon__head { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 5px; min-width: 0; }
+.exp-prep-weapon__head > svg { flex-shrink: 0; }
+.exp-prep-weapon__cost { margin-left: auto; font-size: 11px; font-weight: 800; color: var(--gold-bright); white-space: nowrap; flex-shrink: 0; }
+
+.exp-prep-split { display: grid; grid-template-columns: 1.35fr 1fr; gap: 12px; align-items: start; }
+
+.exp-prep-topbar__actions { display: inline-flex; align-items: center; gap: 6px; }
+.exp-cons-hint { margin: 0 0 2px; font-size: 11px; line-height: 1.4; color: var(--text-stone); }
+.exp-cons-grid { display: flex; flex-direction: column; gap: 6px; }
+.exp-cons-pill {
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 3px;
+  padding: 7px 10px;
+  text-align: left;
+  color: var(--text-ivory);
+  background: rgba(15, 19, 31, 0.86);
+  border: 1.5px solid rgba(243, 199, 94, 0.2);
+  border-radius: var(--radius-px);
+  cursor: pointer;
+}
+.exp-cons-pill:hover:not(:disabled) { border-color: var(--exp-accent); }
+.exp-cons-pill--active {
+  border-color: var(--exp-accent);
+  background: color-mix(in srgb, var(--exp-accent) 18%, rgba(15, 19, 31, 0.94));
+}
+.exp-cons-pill__head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
+.exp-cons-pill__name { font-size: 12.5px; font-weight: 800; min-width: 0; }
+.exp-cons-pill__meta { font-size: 11px; font-weight: 800; color: var(--exp-accent, var(--gold-bright)); white-space: nowrap; flex-shrink: 0; }
+.exp-cons-pill__effect { font-size: 11px; line-height: 1.35; color: var(--text-stone); overflow-wrap: anywhere; }
+
+.exp-keychain-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding-top: 4px; }
+.exp-keychain-row__label { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 800; color: var(--text-stone); }
+.exp-key-pill {
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--text-stone);
+  background: rgba(16, 20, 32, 0.9);
+  border: 1px solid rgba(243, 199, 94, 0.3);
+  border-radius: 3px;
+  cursor: pointer;
+}
+.exp-key-pill--active { color: #1a1102; background: var(--gold-bright); border-color: var(--gold-bright); }
+
+/* --- Contacts & Contracts Tab --- */
+.exp-meta-tab { display: flex; flex-direction: column; gap: 12px; }
+.exp-contact-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+.exp-contact-card {
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  padding: 10px 12px;
+  text-align: left;
+  color: var(--text-ivory);
+  background: rgba(14, 18, 30, 0.88);
+  border: 1.5px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+.exp-contact-card--active {
+  border-color: var(--exp-accent);
+  background: color-mix(in srgb, var(--exp-accent) 16%, rgba(16, 20, 34, 0.96));
+}
+.exp-contact-card__head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
+.exp-contact-card__name { font-size: 13.5px; font-weight: 800; min-width: 0; }
+.exp-contact-card__lv { font-size: 12px; font-weight: 900; color: var(--exp-accent); white-space: nowrap; flex-shrink: 0; }
+.exp-contact-card__bar { width: 100%; height: 5px; background: rgba(8, 10, 18, 0.9); border-radius: 3px; overflow: hidden; }
+.exp-contact-card__fill { height: 100%; background: var(--exp-accent); }
+
+.exp-contract-list { display: flex; flex-direction: column; gap: 8px; }
+.exp-contract-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 12px;
+  background: rgba(14, 18, 30, 0.88);
+  border: 1.5px solid rgba(243, 199, 94, 0.2);
+  border-radius: var(--radius-sm);
+}
+.exp-contract-row--tracked { border-color: rgba(24, 196, 176, 0.6); }
+.exp-contract-row--done { opacity: 0.68; border-color: rgba(76, 217, 138, 0.35); }
+.exp-contract-row--locked { opacity: 0.48; }
+.exp-contract-row__main { display: flex; flex-direction: column; gap: 4px; flex: 1; min-width: 0; }
+.exp-contract-row__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.exp-contract-row__title { font-size: 13.5px; font-weight: 800; color: var(--text-ivory); }
+.exp-contract-row__prog { font-size: 12px; font-weight: 800; color: var(--gold-bright); }
+.exp-contract-row__meta { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px; font-size: 11.5px; color: var(--text-stone); }
+.exp-contract-row__reward { color: var(--jade-bright); font-weight: 700; }
+.exp-contract-badge { display: inline-flex; align-items: center; gap: 4px; font-size: 11.5px; font-weight: 800; padding: 4px 8px; border-radius: 4px; }
+.exp-contract-badge--done { color: #4cd98a; background: rgba(76, 217, 138, 0.14); }
+.exp-contract-badge--locked { color: var(--text-muted); background: rgba(255, 255, 255, 0.06); }
+
+/* --- Hideout & Black Market --- */
+.exp-inv-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 14px;
+  padding: 8px 12px;
+  background: rgba(11, 15, 25, 0.78);
+  border: 1px solid rgba(243, 199, 94, 0.25);
+  border-radius: var(--radius-px);
+}
+.exp-inv-group { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.exp-inv-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  font-size: 11.5px;
+  color: var(--text-ivory);
+  background: rgba(22, 28, 44, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 4px;
+}
+.exp-inv-pill--key { border-color: rgba(245, 184, 46, 0.45); color: var(--gold-bright); }
+.exp-inv-empty { font-size: 11.5px; color: var(--text-muted); }
+
+.exp-hideout-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.exp-facility-card {
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 12px;
+  background: rgba(14, 18, 30, 0.9);
+  border: 1.5px solid color-mix(in srgb, var(--exp-accent) 42%, transparent);
+  border-radius: var(--radius-sm);
+}
+.exp-facility-card__head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 8px; min-width: 0; }
+.exp-facility-card__name { font-size: 13.5px; font-weight: 800; color: var(--text-ivory); min-width: 0; }
+.exp-facility-card__pips { display: inline-flex; gap: 4px; flex-shrink: 0; }
+.exp-pip { width: 12px; height: 6px; border-radius: 2px; background: rgba(255, 255, 255, 0.14); }
+.exp-pip--on { background: var(--exp-accent); box-shadow: 0 0 8px var(--exp-accent); }
+.exp-facility-card__effect { font-size: 11.5px; color: var(--text-stone); }
+.exp-facility-card__foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 8px; margin-top: 2px; min-width: 0; }
+.exp-facility-card__cost { font-size: 11px; font-weight: 700; color: var(--gold-bright); min-width: 0; }
+
+.exp-hot-strip { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.exp-hot-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 8px;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #ffcf99;
+  background: rgba(255, 122, 69, 0.16);
+  border: 1px solid rgba(255, 122, 69, 0.45);
+  border-radius: 4px;
+}
+
+.exp-market-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+.exp-market-card {
+  min-width: 0;
+  overflow: hidden;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 9px 12px;
+  background: rgba(14, 18, 30, 0.88);
+  border: 1.5px solid color-mix(in srgb, var(--exp-accent) 44%, transparent);
+  border-radius: var(--radius-sm);
+}
+.exp-market-card--sold { opacity: 0.48; }
+.exp-market-card__head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 2px 8px; min-width: 0; }
+.exp-market-card__title { font-size: 13px; font-weight: 800; color: var(--text-ivory); min-width: 0; }
+.exp-market-card__price { font-size: 11.5px; font-weight: 800; color: var(--gold-bright); white-space: nowrap; flex-shrink: 0; }
+.exp-market-card__foot { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 4px 8px; min-width: 0; }
+.exp-market-card__detail { font-size: 11.5px; color: var(--text-stone); }
+
+/* --- Museum Relic Sets View --- */
+.exp-museum-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+.exp-sets-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.exp-set-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px 12px;
+  background: rgba(14, 18, 30, 0.9);
+  border: 1.5px solid color-mix(in srgb, var(--exp-accent) 36%, transparent);
+  border-radius: var(--radius-sm);
+}
+.exp-set-card--active {
+  border-color: var(--exp-accent);
+  background: color-mix(in srgb, var(--exp-accent) 14%, rgba(14, 18, 30, 0.95));
+}
+.exp-set-card__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.exp-set-card__name { font-size: 14px; font-weight: 900; color: var(--text-ivory); }
+.exp-set-card__status { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 800; color: var(--text-stone); }
+.exp-set-card__status--on { color: #4cd98a; }
+.exp-set-card__bonus { font-size: 12px; font-weight: 800; color: var(--exp-accent); }
+.exp-set-card__items { display: flex; flex-wrap: wrap; gap: 6px; }
+.exp-set-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 7px;
+  border-radius: 4px;
+  background: rgba(10, 13, 22, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  opacity: 0.42;
+}
+.exp-set-chip--owned { opacity: 1; border-color: color-mix(in srgb, var(--exp-accent) 55%, transparent); }
+.exp-set-chip__name { font-size: 11px; font-weight: 700; color: var(--text-ivory); }
+
+@media (max-width: 780px) {
+  .exp-prep-diffs--4,
+  .exp-prep-weapons,
+  .exp-prep-split,
+  .exp-contact-strip,
+  .exp-hideout-grid,
+  .exp-market-grid,
+  .exp-sets-grid { grid-template-columns: 1fr; }
+}
+
+/* --- Mobile Landscape RaidPrepModal Split & Weapons (overrides mobile-landscape.css) --- */
+:root[data-mobile-landscape="true"] .exp-prep-root .exp-prep-split {
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 8px;
+}
+:root[data-mobile-landscape="true"] .exp-prep-root .exp-prep-weapon {
+  padding: 7px 8px;
+  gap: 4px;
+}
+:root[data-mobile-landscape="true"] .exp-prep-root .exp-prep-weapon__cost {
+  font-size: 10.5px;
+}
+:root[data-mobile-landscape="true"] .exp-prep-root .exp-prep-tab {
+  padding: 4px 8px;
+  font-size: 11.5px;
+}
