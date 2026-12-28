@@ -1,7 +1,7 @@
 /**
  * Expedition (摸金模式) shareable 1200x675 postcard layout:
  * Left column: settlement ledger, large high-clarity loot showcase grid, and 4 non-duplicate KPIs.
- * Right column: Greater Beijing trail map above a visual-first aircraft & seal showcase footer.
+ * Right column: Full-map trail map above a visual-first aircraft & seal showcase footer.
  * Top-right focal centerpiece: handcrafted embossed Wax Seal (火漆蜡封) for the run rating.
  */
 
@@ -383,7 +383,7 @@ export function drawExpeditionPostcardBody(
     ctx.fillText(fitText(ctx, m.value, metricW - 14), mx + 8, metricY + 40);
   });
 
-  // === RIGHT COLUMN: Beijing Trail Map + Prominent Aircraft & Seals Footer (614 x 502) ===
+  // === RIGHT COLUMN: Aerial Trail Map + Prominent Aircraft & Seals Footer (614 x 502) ===
   const rx = 544;
   const rw = 614;
   const mapH = 354;

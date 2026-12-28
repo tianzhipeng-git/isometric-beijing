@@ -1,0 +1,23 @@
+{
+  "name": "sky-beijing-promo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render SkyBeijingVertical out/sky-beijing-promo-vertical.mp4 --codec=h264 --crf=18 --pixel-format=yuv420p",
+    "still": "remotion still SkyBeijingVertical out/sky-beijing-cover.png --frame=90"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/media-utils": "^4.0.290",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "^4.0.290"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.8.0"
+  }
+}

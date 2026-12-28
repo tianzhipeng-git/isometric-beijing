@@ -1,5 +1,5 @@
 /**
- * Flight & World Event FX dispatcher for Sky Beijing:
+ * Flight & World Event FX dispatcher for Cloud Wings:
  * translates typed physics and director events into camera punch/trauma,
  * VFX bursts/shockwaves/popups, and non-duplicated SFX triggers.
  */

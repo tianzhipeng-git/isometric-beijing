@@ -341,7 +341,7 @@ export interface PersistedProgress {
   unlockedStunts: StuntId[];
   /** Unified outer economy state: 航券 balance, unlocks, 3-track upgrades, Express difficulty. */
   economy: EconomyState;
-  /** Mode 2 persistent 京钞 currency & 32-item Beijing Museum Vault stash. */
+  /** Mode 2 persistent 云钞 currency & Museum Vault stash. */
   expeditionStash: ExpeditionStashState;
   /** Mode 4 persistent Courier career balance, star rating, unlocked shifts & rig upgrades. */
   courierProfile: CourierProfile;

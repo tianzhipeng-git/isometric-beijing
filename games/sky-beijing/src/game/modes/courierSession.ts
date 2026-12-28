@@ -1,5 +1,5 @@
 /**
- * Mode 4 Plugin: 京城专送 (`courier`).
+ * Mode 4 Plugin: 云端专送 (`courier`).
  * Wires CourierOrderBoard, CourierCargoPack, load-coupled flight physics,
  * altitude/weather cargo condition, 5 supply depots, 4 aircraft active-skill synergies,
  * slow-mo tactical drawer (0.22x), and shift settlement.

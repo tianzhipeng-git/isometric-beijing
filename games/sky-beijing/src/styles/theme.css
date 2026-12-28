@@ -47,10 +47,10 @@
   --shadow-gold-glow: 0 0 0 1px rgba(243, 199, 94, 0.45), 0 8px 24px rgba(212, 150, 56, 0.25);
 
   /* Safe Area Insets & Dynamic Viewport */
-  --safe-top: env(safe-area-inset-top, 0px);
-  --safe-right: env(safe-area-inset-right, 0px);
-  --safe-bottom: env(safe-area-inset-bottom, 0px);
-  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-top: max(env(safe-area-inset-top, 0px), var(--platform-safe-top, 0px));
+  --safe-right: max(env(safe-area-inset-right, 0px), var(--platform-safe-right, 0px));
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--platform-safe-bottom, 0px));
+  --safe-left: max(env(safe-area-inset-left, 0px), var(--platform-safe-left, 0px));
   --app-w: 100vw;
   --app-h: 100dvh;
 
@@ -318,8 +318,8 @@ body {
 dialog.arcade-dialog {
   margin: auto;
   padding: 0;
-  width: min(92vw, var(--dialog-max-w, 760px));
-  max-height: min(90dvh, 840px);
+  width: min(calc(var(--app-w, 100vw) - var(--safe-left) - var(--safe-right) - 24px), var(--dialog-max-w, 760px));
+  max-height: min(calc(var(--app-h, 100dvh) - var(--safe-top) - var(--safe-bottom) - 24px), 840px);
   color: var(--text-ivory);
   background:
     radial-gradient(circle at top right, rgba(212, 150, 56, 0.12), transparent 52%),
@@ -346,6 +346,7 @@ dialog.arcade-dialog {
 }
 
 dialog.arcade-dialog:modal {
+  inset: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--safe-left);
   overscroll-behavior: contain;
 }
 

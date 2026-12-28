@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Repeatable incremental image build pipeline for Sky Beijing.
+ * Repeatable incremental image build pipeline for Cloud Wings.
  * Encodes lossless PNG masters under `assets-src/{icons,sprites}` into compressed
  * WebP runtime assets under `public/assets/{icons,sprites}` using local `cwebp`
  * (or `vips` fallback), with sha256 incremental caching & opt-in `--prune` cleanup.

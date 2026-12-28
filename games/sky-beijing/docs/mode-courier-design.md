@@ -1,6 +1,6 @@
-# SKY BEIJING · 京城专送 (`courier`) 设计与实现蓝图
+# CLOUD WINGS · 云端专送 (`courier`) 设计与实现蓝图
 
-Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城急递）、`expedition`（全境寻珍）、`free-flight`（自由巡游）并列共存。
+Mode 4：**云端专送**（`mode: 'courier'`），与现有 `express`（极速冲关）、`expedition`（全境寻珍）、`free-flight`（自由巡游）并列共存。
 
 核心闭环：**班前整备与装备规划 → 实时接单与顺路排线 → 低空取件装仓 → 飞行载重与高度控温/防震护航 → 低空交付结算 → 骑手生涯与装备升级**。
 
@@ -48,27 +48,27 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 
 | 机型 | 专送定位 | 基础货箱 | 专格分布（保温 / 防震 / 通用） | 最大载重 | 主动技专送联动 |
 |---|---|---|---|---:|---|
-| `swallow-kite` 沙燕风筝 | 胡同轻骑 | `4×3` (12格) | 3 保温 / 3 防震 / 6 通用 | `28 kg` | **旋风速取**：激活期间取送半径 `+80%`，且瞬时完成取件/交付 |
+| `swallow-kite` 沙燕风筝 | 穿巷轻骑 | `4×3` (12格) | 3 保温 / 3 防震 / 6 通用 | `28 kg` | **旋风速取**：激活期间取送半径 `+80%`，且瞬时完成取件/交付 |
 | `red-biplane` 红星双翼 | 重货专运 | `6×4` (24格) | 4 保温 / 6 防震 / 14 通用 | `62 kg` | **铁翼护货**：激活期间易碎货完全免疫湍流、高过载与撞击 |
-| `pigeon-jet` 京鸽喷气 | 加急特快 | `4×4` (16格) | 4 保温 / 2 防震 / 10 通用 | `38 kg` | **音爆冻结**：激活期间暂停所有在途单 SLA 倒计时与温控衰减 |
-| `imperial-crane` 御风仙鹤 | 冷链长航 | `5×4` (20格) | 6 保温 / 4 防震 / 10 通用 | `46 kg` | **灵域稳态**：激活瞬间为所有在途热食/冷链恢复 `+18%` 品相并稳定易碎货 |
+| `pigeon-jet` 云鸽喷气 | 加急特快 | `4×4` (16格) | 4 保温 / 2 防震 / 10 通用 | `38 kg` | **音爆冻结**：激活期间暂停所有在途单 SLA 倒计时与温控衰减 |
+| `imperial-crane` 乘风仙鹤 | 冷链长航 | `5×4` (20格) | 6 保温 / 4 防震 / 10 通用 | `46 kg` | **灵域稳态**：激活瞬间为所有在途热食/冷链恢复 `+18%` 品相并稳定易碎货 |
 
-### 1.5 15 种京城特色货品 (`COURIER_CARGO_ITEMS`)
+### 1.5 15 种全城特色货品 (`COURIER_CARGO_ITEMS`)
 
-所有图标为 `256×256` 透明 PNG，位于 `public/assets/icons/courier/<id>.png`：
+所有图标为 `128×128` 透明 WebP，位于 `public/assets/icons/courier/<id>.webp`：
 
 | ID | 名称 | 特性 | 尺寸 | 重量(kg) | 基础运价(¥) | SLA(s) | 常见取件地标 |
 |---|---|---|---|---:|---:|---:|---|
-| `roast-duck-box` | 全聚德片皮烤鸭 | `hot` | `2×1` | 4.5 | 320 | 68 | `tiananmen`, `forbidden-city`, `drum-tower` |
+| `roast-duck-box` | 果木脆皮烤鸭 | `hot` | `2×1` | 4.5 | 320 | 68 | `tiananmen`, `forbidden-city`, `drum-tower` |
 | `copper-hotpot` | 铜锅涮肉外送 | `hot` | `2×2` | 8.0 | 460 | 72 | `drum-tower`, `beihai-park`, `yonghe-temple` |
-| `zhajiang-noodles` | 老北京炸酱面 | `hot` | `1×1` | 2.5 | 210 | 58 | `sanlitun`, `workers-stadium`, `temple-of-heaven` |
+| `zhajiang-noodles` | 手工大碗炸酱面 | `hot` | `1×1` | 2.5 | 210 | 58 | `sanlitun`, `workers-stadium`, `temple-of-heaven` |
 | `iced-milk-tea` | 冰镇茉莉奶白 | `cold` | `1×1` | 2.0 | 220 | 56 | `sanlitun`, `cbd-china-zun`, `zhongguancun` |
 | `artisan-gelato` | 手工意式冰激凌 | `cold` | `2×1` | 3.5 | 340 | 54 | `chaoyang-park`, `wangjing-soho`, `798-art-zone` |
 | `fresh-seafood-crate` | 冰鲜海产礼箱 | `cold` | `2×2` | 9.5 | 540 | 76 | `beijing-south-stn`, `capital-airport`, `tongzhou-canal` |
-| `imperial-pastry` | 宫廷酥点礼盒 | `fragile` | `2×1` | 3.0 | 360 | 70 | `forbidden-city`, `beihai-park`, `summer-palace` |
-| `798-ceramic-vase` | 798 手工陶艺瓶 | `fragile` | `1×2` | 4.0 | 440 | 78 | `798-art-zone`, `yuanmingyuan`, `olympic-tower` |
+| `imperial-pastry` | 古法酥点礼盒 | `fragile` | `2×1` | 3.0 | 360 | 70 | `forbidden-city`, `beihai-park`, `summer-palace` |
+| `798-ceramic-vase` | 897 手工陶艺瓶 | `fragile` | `1×2` | 4.0 | 440 | 78 | `798-art-zone`, `yuanmingyuan`, `olympic-tower` |
 | `floral-bouquet` | 鲜花永生礼篮 | `fragile` | `2×2` | 5.0 | 490 | 72 | `sanlitun`, `cbd-china-zun`, `universal-beijing` |
-| `server-blade-rack` | 中关村算力机箱 | `heavy` | `2×2` | 15.0 | 620 | 88 | `zhongguancun`, `wangjing-soho`, `cbd-china-zun` |
+| `server-blade-rack` | 码农村算力机箱 | `heavy` | `2×2` | 15.0 | 620 | 88 | `zhongguancun`, `wangjing-soho`, `cbd-china-zun` |
 | `airport-freight-case` | 航空货运大箱 | `heavy` | `3×2` | 21.0 | 880 | 105 | `capital-airport`, `daxing-airport`, `beijing-west-stn` |
 | `stage-audio-trunk` | 演出音响重箱 | `heavy` | `2×2` | 14.0 | 580 | 90 | `workers-stadium`, `birds-nest`, `shougang-park` |
 | `medical-cold-pack` | 急救血浆专盒 | `urgent` | `1×1` | 2.5 | 520 | 44 | `yonghe-temple`, `cctv-tower`, `beijing-west-stn` |
@@ -89,8 +89,8 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
   - 取件基础半径 `64px`、悬停/低通耗时 `0.85s`（`ultra_low` 下 `0.45s`）；交付基础半径 `68px`、耗时 `0.65s`（`ultra_low` 下瞬时完成）。
   - 取件前若货箱容量或 `1.25×` 重量上限不足，弹出清晰提示「货箱空间/载重不足，按 Tab 理货」。
 - **中途补给站 (`COURIER_SUPPLY_DEPOTS`，5 处)**：
-  - 内城/五环（全班次启用）：`drum-tower` 鼓楼中转站、`cbd-china-zun` 国贸中转站、`summer-palace` 颐和园中转站。
-  - 远郊（仅 `storm_greater` 班次启用）：`capital-airport` 首都机场枢纽、`daxing-airport` 大兴枢纽。
+  - 内城/环城（全班次启用）：`drum-tower` 钟鼓中转站、`cbd-china-zun` 花瓶中转站、`summer-palace` 园林中转站。
+  - 远郊（仅 `storm_greater` 班次启用）：`capital-airport` 东航机场枢纽、`daxing-airport` 海星枢纽。
   - 低空通过 `0.9s` 触发补给（单站冷却 `25s`，装备速挂绞盘减至 `17.5s`）：回满 `+40%` 气流、修复 `+1` 耐久、所有在途热食/冷链品相 `+25%`，并立即刷新 2 张附近高价顺路单。
 
 ### 1.7 结算公式、三档班次与骑手装备规划
@@ -107,8 +107,8 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 | ID | 名称 | 解锁条件 | 时长 | 目标单量 / 目标营收 | 区域范围 | 气象演变 | 基础倍率 / 高峰浪潮 |
 |---|---|---|---:|---|---|---|---:|
 | `morning_core` | 早高峰 · 内城快送 | 初始解锁 | `210s` | `5单` / `¥2,400` | `core` + `mid_ring` | `dawn → noon` | `1.0×` / 90s 起 `1.30×` |
-| `noon_ring` | 午高峰 · 环城爆单 | 完成1次早高峰 或 生涯 `≥3.8★` | `240s` | `7单` / `¥4,800` | 五环及近郊 4 站 | `noon → sunset` | `1.30×` / 100s 起 `1.55×` |
-| `storm_greater` | 暴雨夜班 · 全境专送 | 完成1次午高峰 或 生涯 `≥4.3★` | `270s` | `8单` / `¥8,500` | 全大北京 16 区 | `night → storm → snow` | `1.75×` / 120s 起 `2.10×` |
+| `noon_ring` | 午高峰 · 环城爆单 | 完成1次早高峰 或 生涯 `≥3.8★` | `240s` | `7单` / `¥4,800` | 环城及近郊 4 站 | `noon → sunset` | `1.30×` / 100s 起 `1.55×` |
+| `storm_greater` | 暴雨夜班 · 全境专送 | 完成1次午高峰 或 生涯 `≥4.3★` | `270s` | `8单` / `¥8,500` | 全城 16 区 | `night → storm → snow` | `1.75×` / 120s 起 `2.10×` |
 
 - **班次结算与星级奖金**：
   - 时间归零：若 `deliveredCount >= shift.targetOrders && shiftRating >= 3.0`，判定 `courier_shift_complete`（达标）；否则 `clock_expired`（未达标，仍结算已送订单收入）。
@@ -126,7 +126,7 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 | `smart_dispatch` | 顺路雷达 | `¥500 / ¥1,350 / ¥2,700` | 并发接单上限 `+1 / +2 / +3`，连单上限提至 `+60% / +70% / +80%` |
 | `quick_winch` | 速挂绞盘 | `¥500 / ¥1,300 / ¥2,600` | 取送半径与捕获速度 `+25% / +45% / +65%`，补给站冷却 `-30%` |
 
-- **持久化 (`PersistedProgress.courierProfile`)**：初始资金 `courierFunds: 600`，初始等级 `rankLevel: 1`（5 级：见习飞手 / 城区专送 / 环线调度 / 京城王牌 / 首席空运官，按 `completedShifts` 与 `totalDelivered` 晋级），初始 `careerRating: 5.0`，`unlockedShiftIds: ['morning_core']`。
+- **持久化 (`PersistedProgress.courierProfile`)**：初始资金 `courierFunds: 600`，初始等级 `rankLevel: 1`（5 级：见习飞手 / 城区专送 / 环线调度 / 云端王牌 / 首席空运官，按 `completedShifts` 与 `totalDelivered` 晋级），初始 `careerRating: 5.0`，`unlockedShiftIds: ['morning_core']`。
 
 ---
 
@@ -178,14 +178,14 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 
 ## 4. 美术与音效资源清单 (`assets-dev`)
 
-视觉风格与现有 `public/assets/icons/loot/` 和 `public/assets/sprites/` 保持一致：京韵像素精绘 / 暖金深漆轮廓 / 干净透明背景（RGBA，无背景色块、无文字水印）。
+视觉风格与现有 `public/assets/icons/loot/` 和 `public/assets/sprites/` 保持一致：像素精绘 / 暖金深漆轮廓 / 干净透明背景（RGBA，无背景色块、无文字水印）。
 
 ### 4.1 货物与装备图标（`public/assets/icons/courier/`，21 张，`256×256` 透明 PNG）
 
 **15 张货物图标**：
 1. `roast-duck-box.png` — 朱红鎏金外卖烤鸭保温盒，飘散微热气
-2. `copper-hotpot.png` — 老北京景泰蓝铜锅外送保温套盒
-3. `zhajiang-noodles.png` — 青花瓷碗配漆盒装老北京炸酱面
+2. `copper-hotpot.png` — 景泰蓝铜锅外送保温套盒
+3. `zhajiang-noodles.png` — 青花瓷碗配漆盒装手工炸酱面
 4. `iced-milk-tea.png` — 冰霜凝结的国风冷饮杯与冰袋提袋
 5. `artisan-gelato.png` — 淡蓝冷链保温盒装双球手工冰激凌
 6. `fresh-seafood-crate.png` — 低温干冰冷链泡沫海鲜保鲜箱
@@ -211,7 +211,7 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 
 1. `pickup-hub.png` — 琥珀金与青玉配色空中快递取件坪，带清晰取件光框与包裹平台
 2. `dropoff-hub.png` — 翠绿与鎏金配色收件停机坪，带发光收货标靶纹样
-3. `supply-depot.png` — 天青与暖金配色京城中转补给站，带温控冷热舱与维修平台
+3. `supply-depot.png` — 天青与暖金配色云端中转补给站，带温控冷热舱与维修平台
 
 ### 4.3 音效资源（`public/assets/audio/`，6 个短促 MP3）
 
@@ -226,7 +226,7 @@ Mode 4：**京城专送**（`mode: 'courier'`），与现有 `express`（京城�
 
 ## 5. UI 与文案克制检查清单（交付验收红线）
 
-- 首页模式网格改为 `2×2`（`title.css`），`京城专送` 卡片仅保留「图标 + 标题 + 生涯徽章」与一句核心描述（`接单取送、控温减震，规划容量与航线`）。
+- 首页模式网格改为 `2×2`（`title.css`），`云端专送` 卡片仅保留「图标 + 标题 + 生涯徽章」与一句核心描述（`接单取送、控温减震，规划容量与航线`）。
 - 禁止空洞宣传副标题与无意义英文后缀（如禁止写 `COURIER SHIFT`、`HOT FOOD`、`RIG LOADOUT`）；仅保留标准仪表单位（`km/h`、`km`、`kg`、`s`、`¥`、`★`、`Lv.`）。
 - 订单卡片、装备卡片、班次卡片均严格不超过两层信息，不出现 `·` 拼接的同义重复标签。
 - 所有货物与装备必须渲染生成的 PNG 图标，禁止使用单汉字方块替代图标。

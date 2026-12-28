@@ -1,6 +1,6 @@
 /**
  * Shared geometric drawing primitives & Legendary Overdrive transformation renderer
- * for Sky Beijing skins (unfolding phoenix wings, lightning valkyrie wing-blades,
+ * for Cloud Wings skins (unfolding phoenix wings, lightning valkyrie wing-blades,
  * starlight warp wings, Feitian silk ribbons, coiling azure dragon energy,
  * fanned flying-sword formation, solar-flare bow cone, holographic constellation roc wings).
  */

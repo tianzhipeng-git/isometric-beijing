@@ -8,7 +8,11 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: clamp(14px, 2.2vw, 26px);
+  padding:
+    max(clamp(14px, 2.2vw, 26px), var(--safe-top))
+    max(clamp(14px, 2.2vw, 26px), var(--safe-right))
+    max(clamp(14px, 2.2vw, 26px), var(--safe-bottom))
+    max(clamp(14px, 2.2vw, 26px), var(--safe-left));
   pointer-events: none;
   background:
     radial-gradient(ellipse at 50% 44%, rgba(12, 16, 28, 0.16) 0%, rgba(10, 13, 22, 0.72) 100%),
@@ -295,6 +299,7 @@
   width: min(840px, 100%);
 }
 
+/* 5 cards: 2 on top + 3 on bottom */
 .mode-grid > :nth-child(1),
 .mode-grid > :nth-child(2) {
   grid-column: span 3;
@@ -304,7 +309,17 @@
   grid-column: span 2;
 }
 
-.mode-grid--six > :nth-child(n) {
+/* 4 cards (e.g. Bilibili Toy): balanced 2x2 */
+.mode-grid[data-count="4"] {
+  width: min(720px, 100%);
+}
+
+.mode-grid[data-count="4"] > :nth-child(n) {
+  grid-column: span 3;
+}
+
+/* 6 cards: balanced 3x2 */
+.mode-grid[data-count="6"] > :nth-child(n) {
   grid-column: span 2;
 }
 
@@ -472,7 +487,8 @@
     gap: 8px;
   }
 
-  .mode-grid > :nth-child(n) {
+  .mode-grid > :nth-child(n),
+  .mode-grid[data-count] > :nth-child(n) {
     grid-column: span 1;
   }
 

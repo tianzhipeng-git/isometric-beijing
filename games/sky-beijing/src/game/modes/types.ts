@@ -1,6 +1,6 @@
 /**
  * Declarative ModeRules, polymorphic ModeMarker, ModeAction, ModeSummaryModel,
- * ModeSession lifecycle, and GameModeDefinition plugin contracts for Sky Beijing.
+ * ModeSession lifecycle, and GameModeDefinition plugin contracts for Cloud Wings.
  */
 
 import type { SpawnProfile, TelegraphScheduleEntry } from '../../data/entities';

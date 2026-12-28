@@ -538,7 +538,7 @@ function summarizeReport(allResults) {
 }
 
 function printReport(allResults, summary) {
-  console.log('\n================ SKY BEIJING UI LAYOUT & INTERACTION AUDIT ================');
+  console.log('\n================ CLOUD WINGS UI LAYOUT & INTERACTION AUDIT ================');
   for (const r of allResults) {
     const status = r.findings.length === 0 ? 'PASS' : `FAIL (${r.findings.length})`;
     const extra = r.metrics.topCenterBottomPct !== undefined

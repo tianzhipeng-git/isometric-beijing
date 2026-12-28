@@ -1,5 +1,5 @@
 /**
- * Mode 4 "京城专送" (`courier`) World-Space Canvas Renderer.
+ * Mode 4 "云端专送" (`courier`) World-Space Canvas Renderer.
  * Renders the animated multi-stop route polyline with flow chevrons, amber Pickup Hubs,
  * emerald Dropoff Hubs, cyan Supply Depots, hover capture arcs/beams, and crisp
  * screen-edge next-stop guidance across all 5 altitude tiers.

@@ -1,5 +1,5 @@
 /**
- * High-juice Canvas2D Visual Effects (VFX) system for Sky Beijing.
+ * High-juice Canvas2D Visual Effects (VFX) system for Cloud Wings.
  * Renders aircraft-colored wingtip contrails, bursts, lightning bolts, chain-zap arcs,
  * magnet tether beams, sonic afterimages, thermal spirals, wind tunnels, and radial speedlines.
  */

@@ -273,8 +273,8 @@
 /* --- Bottom-Right: Live Airspace Mini-Radar --- */
 .hud-radar-wrap {
   position: absolute;
-  right: 12px;
-  bottom: 12px;
+  right: max(12px, var(--safe-right));
+  bottom: max(12px, var(--safe-bottom));
   padding: 7px;
   display: flex;
   flex-direction: column;
@@ -378,8 +378,8 @@
 /* --- Bottom-Left Progress & Secondary Contracts --- */
 .hud-bottom-left {
   position: absolute;
-  left: 12px;
-  bottom: 12px;
+  left: max(12px, var(--safe-left));
+  bottom: max(12px, var(--safe-bottom));
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -425,9 +425,9 @@
 .touch-controls {
   display: none;
   position: absolute;
-  left: 12px;
-  right: 12px;
-  bottom: 12px;
+  left: max(12px, var(--safe-left));
+  right: max(12px, var(--safe-right));
+  bottom: max(12px, var(--safe-bottom));
   justify-content: space-between;
   align-items: flex-end;
   pointer-events: none;

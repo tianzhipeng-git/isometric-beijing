@@ -1,5 +1,5 @@
 /**
- * Strategy-mapped aircraft exhaust propulsion & bespoke active skill VFX for Sky Beijing.
+ * Strategy-mapped aircraft exhaust propulsion & bespoke active skill VFX for Cloud Wings.
  * Supports all 8 aircraft propulsion styles (`ribbon_kite`, `radial_flame`, `mach_diamond`,
  * `spirit_feather`, `rotor_wash`, `maglev_arc`, `rocket_pulse`, `clockwork_wing`) and
  * re-exports all 8 active skill renderers from `src/art/skillVfx.ts`.
@@ -259,7 +259,7 @@ const drawSpiritFeatherExhaust: ExhaustDrawFn = ({ ctx, p, surge, throttle }) =>
   }
 };
 
-/** 紫禁玄蜓 — Swirling twin-nacelle rotor downdraft & tilt-vector slipstream. */
+/** 玄玉蜻蜓 — Swirling twin-nacelle rotor downdraft & tilt-vector slipstream. */
 const drawRotorWashExhaust: ExhaustDrawFn = ({ ctx, p, surge, throttle }) => {
   const { spriteSize, baseScale, time, exhaust, hoverFactor01 = 0 } = p;
   const tailY = spriteSize * 0.26;

@@ -1,4 +1,4 @@
-# Sky Beijing — Unified Economy & Balance System
+# Cloud Wings — Unified Economy & Balance System
 
 Reference architecture, formulas, safety envelopes, and verification gates for `games/sky-beijing`.
 
@@ -18,7 +18,7 @@ Reference architecture, formulas, safety envelopes, and verification gates for `
 ## Currency & VPM Architecture
 
 - **Unified outer currency**: **航券** (`skyCoins`, integer `0..999,999`). Used for aircraft unlocks, 3-track upgrades, and skins.
-- **Mode-internal currencies (preserved)**: Mode 2 **京钞** (`jingchao`) and Mode 4 **专送运费** (`courierFunds`) remain independent working-capital economies. Mode 4 persistent rigs have zero wear on normal shifts and charge an accident-only repair fee (`15%` of current-level rig cost per equipped rig, rounded to `¥10`, balance floored at `¥0`) when the hull is destroyed.
+- **Mode-internal currencies (preserved)**: Mode 2 **云钞** (`jingchao`) and Mode 4 **专送运费** (`courierFunds`) remain independent working-capital economies. Mode 4 persistent rigs have zero wear on normal shifts and charge an accident-only repair fee (`15%` of current-level rig cost per equipped rig, rounded to `¥10`, balance floored at `¥0`) when the hull is destroyed.
 - **Direct mode settlement**: All 3 active modes settle `skyCoins` on run completion anchored to `TARGET_VPM = 100 航券/min` with a `±18%` cross-mode fairness envelope (`VPM_TOLERANCE_RATIO = 0.18`).
 - **Zero-AFK + Anti-Micro-Session Enforcement**: Zero-activity or non-positive-duration runs settle `0 航券`. `capSettlementToDurationEnvelope` bounds `direct + estimated exchange` VPM within `TARGET_VPM * tierMult * 1.17` across all durations while leaving nominal runs untouched.
 - **Free Flight (`free-flight`)**: `0` time-based farming; allows free trial flights of all 8 aircraft; awards non-repeatable first-discovery bonuses.
@@ -27,15 +27,15 @@ Reference architecture, formulas, safety envelopes, and verification gates for `
 
 | Tier | Rec. Level | Mult | Target VPM | Express | Expedition | Courier |
 | --- | --- | --- | --- | --- | --- | --- |
-| Tier 1 | Lv.1+ | `1.00×` | `100 / min` | `standard` (标准航线) | `hutong_knife` (胡同跑刀场) | `morning_core` (早高峰·内城) |
-| Tier 2 | Lv.3+ | `1.45×` | `145 / min` | `gale` (疾风特快) | `ring_expedition` (五环进阶场) | `noon_ring` (午高峰·环城) |
-| Tier 3 | Lv.5 | `2.00×` | `200 / min` | `apex` (雷雪决战) | `classified_beijing` (绝密京城场) | `storm_greater` (暴雨夜班·全境) |
+| Tier 1 | Lv.1+ | `1.00×` | `100 / min` | `standard` (标准航线) | `hutong_knife` (小巷跑刀) | `morning_core` (早高峰·内城) |
+| Tier 2 | Lv.3+ | `1.45×` | `145 / min` | `gale` (疾风特快) | `ring_expedition` (外环警戒) | `noon_ring` (午高峰·环城) |
+| Tier 3 | Lv.5 | `2.00×` | `200 / min` | `apex` (雷雪决战) | `classified_beijing` (高危封锁) | `storm_greater` (暴雨夜班·全境) |
 
 ### Controlled One-Way Overflow Exchange
 
 | Source | Exchange Rate | Reserve Floor | Per-Tx Cap | Conservation Guarantee |
 | --- | --- | --- | --- | --- |
-| `jingchao` → `skyCoins` | `20,000 : 1` | `100,000` 京钞 | `500` 航券 | Steps capped by `SKY_COINS_MAX - skyCoins`; never burns source currency at cap. |
+| `jingchao` → `skyCoins` | `20,000 : 1` | `100,000` 云钞 | `500` 航券 | Steps capped by `SKY_COINS_MAX - skyCoins`; never burns source currency at cap. |
 | `courierFunds` → `skyCoins` | `100 : 1` | `1,000` 运费 | `500` 航券 | Steps capped by `SKY_COINS_MAX - skyCoins`; never drops below reserve floor. |
 
 ### One-Time Discovery Bonuses

@@ -1,5 +1,5 @@
 /**
- * Continuous reactive flight ambience bed for Sky Beijing (京城飞翼).
+ * Continuous reactive flight ambience bed for Cloud Wings (云端飞翼).
  * Data-driven propulsion presets (`AUDIO_BED_PRESETS`) referenced by `audioProfileId`,
  * plus aerodynamic wind, water-skim spray, snow wind/bells, ultra_low ground-effect
  * bass hum, and stratosphere shimmer.

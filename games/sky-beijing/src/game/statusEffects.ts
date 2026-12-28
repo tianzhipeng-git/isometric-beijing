@@ -1,5 +1,5 @@
 /**
- * Generic timed status-effect & declarative effect-payload pipeline for Sky Beijing.
+ * Generic timed status-effect & declarative effect-payload pipeline for Cloud Wings.
  * Unifies positive buffs, negative debuffs, and instant pickup/hazard deltas so
  * FlightState physics and worldCollisions no longer need per-effect bespoke timers.
  */

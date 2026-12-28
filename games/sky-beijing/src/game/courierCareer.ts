@@ -1,5 +1,5 @@
 /**
- * Persistent Mode 4 "京城专送" career progression, rig upgrades, loadout validation,
+ * Persistent Mode 4 "云端专送" career progression, rig upgrades, loadout validation,
  * and shift settlement accounting.
  */
 

@@ -208,22 +208,24 @@ export function TitleOverlay({
             <span className="title-pilot-switch">换机 ▸</span>
           </button>
 
-          <button
-            type="button"
-            className={`title-spawn-pill lacquer-pill ${isGeoActive ? 'title-spawn-pill--active' : ''}`}
-            disabled={spawnLocation.status === 'locating' || spawnLocation.status === 'unsupported'}
-            title={
-              spawnLocation.status === 'in_beijing'
-                ? useGeoSpawn
-                  ? '点击切换回随机空域起飞'
-                  : '点击切换为当前定位起飞'
-                : '申请浏览器定位权限，在空域范围内将从当前位置起飞'
-            }
-            onClick={handleSpawnPillClick}
-          >
-            {isGeoActive ? <LocateFixed size={13} /> : <MapPin size={13} />}
-            <span>{spawnLabel}</span>
-          </button>
+          {platform.capabilities.geolocation ? (
+            <button
+              type="button"
+              className={`title-spawn-pill lacquer-pill ${isGeoActive ? 'title-spawn-pill--active' : ''}`}
+              disabled={spawnLocation.status === 'locating' || spawnLocation.status === 'unsupported'}
+              title={
+                spawnLocation.status === 'in_beijing'
+                  ? useGeoSpawn
+                    ? '点击切换回随机空域起飞'
+                    : '点击切换为当前定位起飞'
+                  : '申请浏览器定位权限，在空域范围内将从当前位置起飞'
+              }
+              onClick={handleSpawnPillClick}
+            >
+              {isGeoActive ? <LocateFixed size={13} /> : <MapPin size={13} />}
+              <span>{spawnLabel}</span>
+            </button>
+          ) : null}
         </div>
 
         <nav className="title-top-actions" aria-label="主菜单导航">
@@ -359,14 +361,19 @@ export function TitleOverlay({
           </div>
         </div>
 
-        <div
-          className={`mode-grid${platform.capabilities.mapViewer && platform.capabilities.freeDrawingModes ? ' mode-grid--six' : ''}`}
-          role="group"
-          aria-label="选择游戏模式"
-        >
-          {MODE_REGISTRY.filter(
+        {(() => {
+          const visibleModes = MODE_REGISTRY.filter(
             (m) => platform.capabilities.freeDrawingModes || m.id !== 'skywriting'
-          ).map((m) => {
+          );
+          const modeCardCount = visibleModes.length + (platform.capabilities.mapViewer ? 1 : 0);
+          return (
+            <div
+              className="mode-grid"
+              data-count={modeCardCount}
+              role="group"
+              aria-label="选择游戏模式"
+            >
+              {visibleModes.map((m) => {
             const badge = m.formatTitleBadge(progress, dailySeed);
             const isFreeFlight = m.id === 'free-flight';
             const isSandbox = isFreeFlight || m.id === 'skywriting';
@@ -432,7 +439,9 @@ export function TitleOverlay({
               <span className="mode-card__desc">自由缩放或驾沙燕漫游全城</span>
             </button>
           ) : null}
-        </div>
+            </div>
+          );
+        })()}
       </main>
 
       {/* Bottom 1-line Control Strip */}

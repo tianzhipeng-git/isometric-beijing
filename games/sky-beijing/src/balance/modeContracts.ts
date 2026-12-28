@@ -79,7 +79,7 @@ export const EXPEDITION_DIFFICULTY_TIER: Record<RaidDifficultyId, DifficultyTier
   blackout_apex: 3,
 };
 
-/** Reference gross extracted 京钞 haul per raid tier for smooth performance scaling. */
+/** Reference gross extracted 云钞 haul per raid tier for smooth performance scaling. */
 export const EXPEDITION_REFERENCE_HAUL: Record<RaidDifficultyId, number> = {
   hutong_knife: 450_000,
   ring_expedition: 1_100_000,

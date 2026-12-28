@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Repeatable incremental audio build pipeline for Sky Beijing.
+ * Repeatable incremental audio build pipeline for Cloud Wings.
  * Transcodes master audio files under `assets-src/audio/` into AAC `.m4a` runtime
  * assets under `public/assets/audio/` using local `ffmpeg`, with sha256 incremental
  * caching & orphan cleanup.

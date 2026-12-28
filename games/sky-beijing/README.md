@@ -1,6 +1,6 @@
-# Sky Beijing · 京城飞翼（Agent 开发接手指南）
+# Cloud Wings · 云端飞翼（Agent 开发接手指南）
 
-基于父级 2.5D 大北京 DZI 地图的独立 60fps 飞行动作小游戏（React 19 + TypeScript + Vite 8 + Canvas 2D）。本文档面向后续 Coding Agent，用于快速定位架构、修改点、验证门禁与资源/排障流程。玩法与数值细节见 [DESIGN.md](DESIGN.md) 与 `docs/`。
+基于父级 2.5D 都会 DZI 地图的独立 60fps 飞行动作小游戏（React 19 + TypeScript + Vite 8 + Canvas 2D）。本文档面向后续 Coding Agent，用于快速定位架构、修改点、验证门禁与资源/排障流程。玩法与数值细节见 [DESIGN.md](DESIGN.md) 与 `docs/`。
 
 ---
 
@@ -43,7 +43,7 @@ src/
 ├── game/                   # 主循环控制器、物理、输入、存档、调试句柄与各模式状态机
 │   ├── modes/              # 5 个游戏模式的 Session 实现与统一注册表
 │   ├── expedition/         # 模式 2（摸金撤离）子系统：背包、战斗、AI 对手、撤离、契约
-│   ├── courier/            # 模式 4（京城专送）子系统：分格货箱、载重/温控物理、派单
+│   ├── courier/            # 模式 4（云端专送）子系统：分格货箱、载重/温控物理、派单
 │   └── skills/             # 机型主动技能注册表
 ├── data/                   # 静态配置表（机型、皮肤、地标、水域、遗物、战利品、货物等）
 ├── balance/                # 统一经济、属性解算（statResolver）、进度与模拟测试
@@ -99,7 +99,7 @@ src/
 - [docs/economy-balance-system.md](docs/economy-balance-system.md)：双/多货币经济与数值平衡框架
 - [docs/mobile-adaptation.md](docs/mobile-adaptation.md)：移动端横屏适配、触控与渲染档位说明
 - [docs/mode-expedition-extraction-design.md](docs/mode-expedition-extraction-design.md)：模式 2（全境寻珍·摸金撤离）设计文档
-- [docs/mode-courier-design.md](docs/mode-courier-design.md)：模式 4（京城专送）设计文档
+- [docs/mode-courier-design.md](docs/mode-courier-design.md)：模式 4（云端专送）设计文档
 - [docs/mode-skywriting-studio.md](docs/mode-skywriting-studio.md)：天书绘空（Skywriting）模式设计文档
 - [docs/todo.md](docs/todo.md)：待办玩法想法与已知待修问题清单
 

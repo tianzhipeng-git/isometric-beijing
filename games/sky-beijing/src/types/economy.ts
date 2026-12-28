@@ -1,6 +1,6 @@
 /**
  * Unified Economy, Progression, Difficulty Tiers, and Stat Pipeline contracts
- * for Sky Beijing (京城飞翼).
+ * for Cloud Wings (云端飞翼).
  */
 
 import type { GameMode } from './core';

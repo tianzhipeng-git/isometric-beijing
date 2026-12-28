@@ -1,5 +1,5 @@
 /**
- * Unified Pure Stat Pipeline for Sky Beijing:
+ * Unified Pure Stat Pipeline for Cloud Wings:
  * Base Aircraft Stats -> 3-Track Meta Upgrades -> Mode Adapter -> Run/Loadout Buffs -> Smooth/Hard Safety Clamps.
  * Preserves per-aircraft identity rankings across all upgrade levels and buff stacks.
  */

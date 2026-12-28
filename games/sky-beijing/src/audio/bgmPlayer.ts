@@ -1,5 +1,5 @@
 /**
- * Per-weather adaptive BGM player for Sky Beijing (京城飞翼).
+ * Per-weather adaptive BGM player for Cloud Wings (云端飞翼).
  * Maps each of the 6 WeatherTypes (dawn, noon, sunset, night, storm, snow) to its
  * dedicated seamless-loop AAC (.m4a) track with on-demand decoding, a 2-track LRU
  * RAM budget, ~1.4s equal-power crossfade on weather transitions, and continuous

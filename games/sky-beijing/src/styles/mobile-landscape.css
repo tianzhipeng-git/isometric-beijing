@@ -5,7 +5,7 @@
 
 /* --- Top-Layer Portrait Rotate Overlay (always above native <dialog>) --- */
 dialog.portrait-rotate-dialog {
-  margin: 0; padding: 24px; width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0;
+  margin: 0; padding: max(24px, var(--safe-top)) max(24px, var(--safe-right)) max(24px, var(--safe-bottom)) max(24px, var(--safe-left)); width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0;
   color: var(--text-ivory); background: radial-gradient(circle at 50% 42%, #192136 0%, #0b0e17 100%); overflow: hidden;
 }
 dialog.portrait-rotate-dialog[open] { display: grid; place-items: center; }
@@ -106,6 +106,9 @@ dialog.portrait-rotate-dialog::backdrop { background: #0b0e17; }
 :root[data-mobile-landscape="true"] .mode-grid > :nth-child(1),
 :root[data-mobile-landscape="true"] .mode-grid > :nth-child(2) { grid-column: span 3; }
 :root[data-mobile-landscape="true"] .mode-grid > :nth-child(n + 3) { grid-column: span 2; }
+:root[data-mobile-landscape="true"] .mode-grid[data-count="4"] { width: min(680px, 100%); }
+:root[data-mobile-landscape="true"] .mode-grid[data-count="4"] > :nth-child(n) { grid-column: span 3; }
+:root[data-mobile-landscape="true"] .mode-grid[data-count="6"] > :nth-child(n) { grid-column: span 2; }
 :root[data-mobile-landscape="true"] .mode-card { gap: 3px; padding: 7px 10px; min-height: 48px; }
 :root[data-mobile-landscape="true"] .mode-card__title { font-size: 13px; }
 :root[data-mobile-landscape="true"] .mode-card__badge { font-size: 9.5px; padding: 1px 5px; }
@@ -211,6 +214,22 @@ dialog.portrait-rotate-dialog::backdrop { background: #0b0e17; }
   top: calc(max(5px, var(--safe-top)) + 42px); right: calc(max(8px, var(--safe-right)) + 88px);
   bottom: auto; justify-content: flex-start; pointer-events: none; transition: opacity 0.14s ease;
 }
+
+/* Bilibili App Landscape: dock top-right action buttons & mission bar on the top row,
+   shifting action buttons left of Bilibili's floating capsule so the sky stays open. */
+:root[data-bili-app="true"][data-mobile-landscape="true"] .flight-hud__top {
+  top: 8px;
+}
+:root[data-bili-app="true"][data-mobile-landscape="true"] .hud-score-cluster {
+  margin-top: max(0px, calc(var(--safe-top) - 8px));
+}
+:root[data-bili-app="true"][data-mobile-landscape="true"] .hud-actions-cluster {
+  margin-right: 162px;
+}
+:root[data-bili-app="true"][data-mobile-landscape="true"] .hud-radar-wrap,
+:root[data-bili-app="true"][data-mobile-landscape="true"] .hud-right-rail {
+  top: max(54px, var(--safe-top));
+}
 :root[data-mobile-landscape="true"] .flight-hud--radar-expanded .hud-right-rail {
   opacity: 0; visibility: hidden;
 }
@@ -292,8 +311,6 @@ dialog.portrait-rotate-dialog::backdrop { background: #0b0e17; }
 :root[data-mobile-landscape="true"] .exp-hud-cargo-btn { padding: 3px 6px; font-size: 10px; }
 :root[data-mobile-landscape="true"] .exp-hud-cons-btn { padding: 3px 4px; font-size: 9.5px; }
 :root[data-mobile-landscape="true"] .sw-hud-bar { bottom: max(58px, calc(var(--safe-bottom) + 50px)); }
-:root[data-mobile-landscape="true"] .exp-hud-bounty { top: calc(max(5px, var(--safe-top)) + 40px); padding: 3px 8px; }
-:root[data-mobile-landscape="true"] .exp-hud-reveal { top: calc(max(5px, var(--safe-top)) + 72px); padding: 5px 10px; }
 :root[data-mobile-landscape="true"] .freeflight-dock {
   left: max(8px, var(--safe-left)); top: calc(max(5px, var(--safe-top)) + 112px); bottom: auto;
   max-width: min(340px, calc(var(--app-w, 100vw) - 24px));

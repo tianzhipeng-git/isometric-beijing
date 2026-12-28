@@ -1,5 +1,5 @@
 /**
- * Bespoke 16-skin Propulsion & Trail Wake Renderer for Sky Beijing.
+ * Bespoke 16-skin Propulsion & Trail Wake Renderer for Cloud Wings.
  * Renders distinct motifs for every `SkinTrailStyle` (sakura petals, phoenix flame ribbons,
  * dual lightning arcs, cyber glitch ribbons, starlight comets, calligraphy ink strokes,
  * jade lotus streams, dragon mist, flying sword qi, cryo diamonds, solar flares,

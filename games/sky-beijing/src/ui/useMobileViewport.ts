@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import type { SafeAreaInsets } from '../platform';
 
 export interface MobileViewportState {
   width: number;
@@ -42,6 +43,15 @@ export function readMobileViewport(): MobileViewportState {
     isMobileLandscape,
     isPortraitTouch,
   };
+}
+
+export function applyPlatformSafeArea(insets: SafeAreaInsets): void {
+  if (typeof document === 'undefined') return;
+  const root = document.documentElement;
+  root.style.setProperty('--platform-safe-top', `${insets.top}px`);
+  root.style.setProperty('--platform-safe-right', `${insets.right}px`);
+  root.style.setProperty('--platform-safe-bottom', `${insets.bottom}px`);
+  root.style.setProperty('--platform-safe-left', `${insets.left}px`);
 }
 
 function applyViewportAttributes(state: MobileViewportState): void {

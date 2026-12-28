@@ -1,5 +1,5 @@
 /**
- * Mode 4 "京城专送" 2D compartmentalized delivery pack (`standard` | `insulated` | `padded`).
+ * Mode 4 "云端专送" 2D compartmentalized delivery pack (`standard` | `insulated` | `padded`).
  * Supports 90° rotation, trait-aware auto-packing, manual slot movement, and specialized coverage calculation.
  */
 

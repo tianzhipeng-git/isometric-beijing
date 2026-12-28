@@ -1,8 +1,8 @@
 /**
- * Distinct 4-aircraft arcade flight physics for Sky Beijing.
+ * Distinct 4-aircraft arcade flight physics for Cloud Wings.
  * Implements silky continuous vertical-velocity altitude (`ultra_low`..`stratosphere`),
  * explosive Wind Boost acceleration, `[F]` Power Dive plunge & pull-up shockwaves,
- * rich banking/pitch kinematics, full Greater Beijing unlocked bounds, and Free-Flight hot-swap.
+ * rich banking/pitch kinematics, full-map unlocked bounds, and Free-Flight hot-swap.
  */
 
 import { AIRCRAFT_BY_ID } from '../data/aircraft';

@@ -1,5 +1,5 @@
 /**
- * Hybrid Web Audio API sound & adaptive per-weather music engine for Sky Beijing (京城飞翼).
+ * Hybrid Web Audio API sound & adaptive per-weather music engine for Cloud Wings (云端飞翼).
  * Lazily decodes tiered AAC (.m4a) SFX buffers (core on unlock, mode-specific on demand)
  * + active per-weather BGM track within a 2-track LRU RAM budget (bgmPlayer.ts),
  * with procedural synthesis fallbacks (sfxBank.ts), equal-power crossfading, ducking,

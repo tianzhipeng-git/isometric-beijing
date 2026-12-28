@@ -1,5 +1,5 @@
 /**
- * Upgraded dual-layer (Under + Over) assault skill VFX for Sky Beijing:
+ * Upgraded dual-layer (Under + Over) assault skill VFX for Cloud Wings:
  *  - `barrel_ram`  (铁翼滚筒): 3D helical corkscrew slipstream + multi-tone ram bow-wave + sparks
  *  - `solar_nova`  (炎龙冲霄): Dragon-comet plasma bow shock + twin whisker flares + braided helix tails
  *  - `mach_burst`  (音爆穿云): Prandtl-Glauert vapor V-cone + tilted supersonic shock rings + nose diamond

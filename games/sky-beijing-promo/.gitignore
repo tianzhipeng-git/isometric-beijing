@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.remotion/
+dist/
+build/
+out/
+
+# Generated promo media (rebuilt via scripts/record_clips.mjs & scripts/generate_audio.py)
+public/clips/
+public/audio/
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a

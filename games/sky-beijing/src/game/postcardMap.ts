@@ -1,5 +1,5 @@
 /**
- * Clean Beijing pixel-art map viewport, hairline ring-road/axis cartography,
+ * Clean pixel-art map viewport, hairline ring-road/axis cartography,
  * landmark pins, Enclave discovery markers, flight trail, and luminous calligraphic
  * Sky-Canvas artwork renderer for settlement postcards.
  */
@@ -181,7 +181,7 @@ function drawSubtleAxisAndRings(
   ctx.lineTo(caE.px, caE.py);
   ctx.stroke();
 
-  // Subtle Beijing Central Axis hairline
+  // Subtle Central Axis hairline
   const axN = proj(7284, 9440);
   const axS = proj(7289, 11060);
   ctx.strokeStyle = 'rgba(232, 96, 72, 0.32)';
@@ -444,7 +444,7 @@ export function drawBeijingTrailMap(
   ctx.rect(x, y, w, h);
   ctx.clip();
 
-  // Clean, coordinate-aligned Beijing map tiles with active map style & seamless void fill
+  // Clean, coordinate-aligned map tiles with active map style & seamless void fill
   let pendingTiles = 0;
   if (mapRenderer) {
     const viewWorldRect: [number, number, number, number] = [

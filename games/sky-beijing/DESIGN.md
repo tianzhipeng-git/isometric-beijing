@@ -1,15 +1,15 @@
-# SKY BEIJING · 京城飞翼 — Game Design & Contracts
+# CLOUD WINGS · 云端飞翼 — Game Design & Contracts
 
-Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Greater Beijing DZI map (`public/scenes/beijing-coarse-v2/`).
+Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art city DZI map (`public/scenes/beijing-coarse-v2/`).
 
 ## 1. Full Map Space, Water & Visual Alignment
 
 - **Map Space**: All simulation & camera coordinates use **Coarse Pixel Space** (`17408 × 17408`, `1 px = 12.5 m`, `80 px = 1 km`). Fine 5th-Ring region occupies `[6016, 9344, 2432, 2432]` at `8×` scale (`19456 × 19456`).
-- **Unlocked Playable Bounds**: Full Greater Beijing including all 16 districts and both SE Qinghe Exclaves (`MAP_CONSTANTS.FULL_WORLD_BOUNDS`: `x: 400..17000, y: 250..17200`, hard clamp `128..17280`).
-- **Pixel-Aligned Water (`WaterZone`)**: Discriminated union supporting `'circle' | 'ring' | 'ellipse' | 'polygon' | 'polyline'` (e.g., hollow moat ring for 故宫筒子河, river polylines for 永定河/大运河/通惠河, ellipses/polygons for 密云/怀柔/昆明湖/中南海/奥海).
+- **Unlocked Playable Bounds**: Full map including all 16 districts and both SE Exclaves (`MAP_CONSTANTS.FULL_WORLD_BOUNDS`: `x: 400..17000, y: 250..17200`, hard clamp `128..17280`).
+- **Pixel-Aligned Water (`WaterZone`)**: Discriminated union supporting `'circle' | 'ring' | 'ellipse' | 'polygon' | 'polyline'` (e.g., hollow moat ring, river polylines, ellipses/polygons for lakes & reservoirs).
 - **Organic Wind Corridors (`WindCorridor`)**: Multi-waypoint `points: WorldCoord[]` splines rendered as tapered aerodynamic streamlines.
 - **Per-Aircraft Exhaust (`AircraftExhaustConfig`)**: Palette-matched propulsion across 8 styles (`ribbon_kite`, `radial_flame`, `mach_diamond`, `spirit_feather`, `rotor_wash`, `maglev_arc`, `rocket_pulse`, `clockwork_wing`).
-- **Weather (`WeatherType`)**: `dawn`, `noon`, `sunset`, `night`, `storm`, and `snow` (瑞雪京城), defined centrally in `WEATHER_META`.
+- **Weather (`WeatherType`)**: `dawn`, `noon`, `sunset`, `night`, `storm`, and `snow` (瑞雪纷飞), defined centrally in `WEATHER_META`.
 
 ## 2. Controls, 5-Tier Altitude Breakthrough & Power Dive
 
@@ -30,27 +30,27 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 | `low` (低空掠影) | `0.15` | `4.6` | Precision Low-Pass (`+50%`), Water-Skimming refill, Kite hazards, Mode 2 crate scan/extract hover, Mode 4 pickup/dropoff/depot capture |
 | `mid` (云端巡航) | `0.50` | `2.2` | Balanced cruise, Sky Rings, Rush Slalom Gates, Balloons & Flocks, Secret/Enclave crate scanning |
 | `high` (高空急流) | `0.92` | `0.85` | Fast cruise, `[F]` Power Dive ready, Storm Cells & Lightning |
-| `stratosphere` (九霄平流) | `1.35` | `0.42` | Panoramic Greater Beijing, clears low/mid hazards, `[F]` Meteor Power Dive (`imperial-crane` innate or `stratosphere-pinions` relic) |
+| `stratosphere` (九霄平流) | `1.35` | `0.42` | Panoramic full-map view, clears low/mid hazards, `[F]` Meteor Power Dive (`imperial-crane` innate or `stratosphere-pinions` relic) |
 
 ## 3. Four Distinct Game Modes (`GameMode`)
 
-1. **京城急递 · 三幕冲关 (`express`)**: 10-stop 3-Act escalating campaign (`EXPRESS_ACTS`):
-   - **Act 1 · 皇城晨钟** (Stops 1–3, `dawn/noon`, Imperial Core): `+14s`, `+1 Hull`, Draft.
+1. **极速冲关 · 三幕航线 (`express`)**: 10-stop 3-Act escalating campaign (`EXPRESS_ACTS`):
+   - **Act 1 · 古堡晨钟** (Stops 1–3, `dawn/noon`, City Core): `+14s`, `+1 Hull`, Draft.
    - **Act 2 · 环城逐风** (Stops 4–6, `sunset/snow`, Mid-Ring): wind corridors, slalom gates, lightning telegraphs; `+16s`, `+1 Hull`, `+3000 pts`, Draft.
-   - **Act 3 · 雷雪决战** (Stops 7–10, `storm/snow`, Greater Beijing): full-map storm & blizzard finale -> `express_victory` + optional Endless Overdrive (`act 4+`).
-2. **全境寻珍 · 京城摸金撤离 (`expedition`)**: Extraction-raid mode (`RaidPrepModal` -> low-altitude crate scanning -> 2D cargo & safe box management -> Red-Loot bounty & AI interception -> timed extraction -> 京城珍宝馆 & 京钞 economy). See Section 4.
-3. **京城专送 (`courier`)**: Real aerial logistics & delivery mode (`CourierPrepModal` -> live dispatch & route planning -> low-altitude pickup & 2D compartmentalized packing -> load/altitude-coupled transport -> dropoff settlement -> persistent courier career & rig upgrades). See Section 5.
+   - **Act 3 · 雷雪决战** (Stops 7–10, `storm/snow`, Full-Map): full-map storm & blizzard finale -> `express_victory` + optional Endless Overdrive (`act 4+`).
+2. **全境寻珍 · 云端摸金撤离 (`expedition`)**: Extraction-raid mode (`RaidPrepModal` -> low-altitude crate scanning -> 2D cargo & safe box management -> Red-Loot bounty & AI interception -> timed extraction -> 云端珍宝馆 & 云钞 economy). See Section 4.
+3. **云端专送 (`courier`)**: Real aerial logistics & delivery mode (`CourierPrepModal` -> live dispatch & route planning -> low-altitude pickup & 2D compartmentalized packing -> load/altitude-coupled transport -> dropoff settlement -> persistent courier career & rig upgrades). See Section 5.
 4. **自由巡游 · 天际画布 (`free-flight`)**: Zero-stress sandbox with no hull bar, zero skill cooldown, instant `1–8` aircraft hot-swap, live 3-skin switcher, manual weather switcher (including `snow`), all 5 altitude tiers unlocked, and persistent **Sky-Canvas Contrail Painting** (`SKY_PAINT_PALETTE`, exported directly onto Souvenir Postcards).
 
-## 4. Mode 2: 全境寻珍 · 京城摸金撤离
+## 4. Mode 2: 全境寻珍 · 云端摸金撤离
 
 ### 4.1 Pre-Run Raid Prep (`RaidPrepModal` & `src/data/expeditionZones.ts`)
 
 | Difficulty (`RaidDifficultyId`) | Entry Fee | Duration | Loot Mult | Red Bonus | AI Rivals | Storm |
 |---|---:|---:|---:|---:|---:|---:|
-| `hutong_knife` (胡同跑刀场) | `¥0` | `180s` | `1.0×` | `+0%` | `3` | `0.25` |
-| `ring_expedition` (五环进阶场) | `¥120,000` | `210s` | `1.35×` | `+4%` | `5` | `0.55` |
-| `classified_beijing` (绝密京城场) | `¥450,000` | `240s` | `1.85×` | `+10%` | `7` | `0.90` |
+| `hutong_knife` (小巷跑刀) | `¥0` | `180s` | `1.0×` | `+0%` | `3` | `0.22` |
+| `ring_expedition` (外环警戒) | `¥120,000` | `210s` | `1.35×` | `+4%` | `5` | `0.52` |
+| `classified_beijing` (高危封锁) | `¥420,000` | `240s` | `1.85×` | `+10%` | `7` | `0.85` |
 
 - **4 Single-Raid Tactical Gear Items (`TACTICAL_GEAR_LIST`)**:
   - `red_radar` (大红探测雷达, `¥85,000`): reveals secret crates & red signals within `1400px`.
@@ -58,10 +58,10 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
   - `ecm_chaff` (电子干扰箔条, `¥65,000`): delays Red-Loot bounty by `18s`, cuts hunter lock range by `35%`.
   - `heavy_armor_coat` (重甲防雷涂装, `¥95,000`): `+1` starting hull, halves lightning damage.
 
-### 4.2 32 Beijing Collectibles & Low-Altitude Scan Suspense (`src/data/expeditionLoot.ts`)
+### 4.2 Curated Collectibles & Low-Altitude Scan Suspense (`src/data/expeditionLoot.ts`)
 
-- **4 Crate Tiers (`CRATE_DEFS`)**: `common` (青铜胡同空投箱, `low`), `royal` (朱红鎏金皇家密匣, `low`), `secret` (黑金绝密航空保险箱, `mid`), and `enclave_vault` (清河飞地绝密金库, `mid`, spawned on Qinghe enclave discovery).
-- **5 Loot Rarities (`LOOT_RARITY_META`)** across **32 curated Beijing items** (`public/assets/icons/loot/<id>.png`) — scan reveal duration encodes rarity suspense:
+- **4 Crate Tiers (`CRATE_DEFS`)**: `common` (青铜小巷空投箱, `low`), `royal` (朱红鎏金密匣, `low`), `secret` (黑金绝密航空保险箱, `mid`), and `enclave_vault` (东南孤岛绝密金库, `mid`, spawned on enclave discovery).
+- **5 Loot Rarities (`LOOT_RARITY_META`)** across curated items (`public/assets/icons/loot/<id>.webp`) — scan reveal duration encodes rarity suspense:
   - `green` (寻常, 5 items, `0.3–0.4s`, `¥8k–¥22k`)
   - `blue` (精良, 5 items, `0.45–0.65s`, `¥32k–¥68k`)
   - `purple` (稀世, 6 items, `0.75–1.0s`, `¥95k–¥180k`)
@@ -73,17 +73,17 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 - **2D Cargo Grid (`src/game/expedition/cargoGrid.ts`)**: Auto 90°-rotation packing, automatic Safe Box priority for `red`/`gold` loot, value-per-cell `[G]` quick-swap when full, and `[Tab]` slow-mo (`0.22×`) `CargoDrawer` for safe-box transfers/drops. Cargo load `> 80%` `maxWeight` slightly trims cruise accel (`-8%`).
 - **7 AI Rival Pilots (`AI_RIVAL_PROFILES` & `src/game/expedition/aiRivals.ts`)**: Four archetypes (`rusher`, `camper`, `brawler`, `hunter`) loot crates, ambush pads, and pursue bounty targets. Carrying unprotected `red` loot triggers **Red-Loot Bounty** (`extract_alarm` SFX + radar pulse + hunter pursuit; cleared once secured in Safe Box and out of lock range). Knocking down AI via `[F]` Power Dive, `[E]` Active Skill, or Boost spawns a `45s` `DroppedLootBag`; taking unshielded AI hits drops 1 non-safe-box cargo item.
 - **3 Active Extraction Points (`EXTRACTION_POINTS` & `src/game/expedition/extractionSystem.ts`)**: Drawn from 7 landmark-anchored sites per raid (**2 `standard`** + **1 conditional `lever` or `lightweight` (`<= 18kg`)**). Low-altitude hover (`3.0–4.0s`) extracts all Cargo + Safe Box loot (`extract_success`); crash/timeout/manual-finish loses Cargo Bay items while retaining **100% of Safe Box items**.
-- **京城珍宝馆 & 京钞 Economy (`src/game/expeditionStash.ts` & `MuseumVaultModal`)**: Initial balance `¥200,000` (`INITIAL_EXPEDITION_JINGCHAO`); extracted & safe-box items automatically credit 京钞 and permanently unlock entries in the 32-item Museum Vault (`PersistedProgress.expeditionStash`).
+- **云端珍宝馆 & 云钞 Economy (`src/game/expeditionStash.ts` & `MuseumVaultModal`)**: Initial balance `¥200,000` (`INITIAL_EXPEDITION_JINGCHAO`); extracted & safe-box items automatically credit 云钞 and permanently unlock entries in the Museum Vault (`PersistedProgress.expeditionStash`).
 
-## 5. Mode 4: 京城专送 (`courier`)
+## 5. Mode 4: 云端专送 (`courier`)
 
 ### 5.1 Shifts, Career & Persistent Rig Planning (`CourierPrepModal` & `src/data/courierCatalog.ts`)
 
 | Shift (`CourierShiftId`) | Scope | Duration | Target | Weather | Base / Rush Surge |
 |---|---|---:|---|---|---:|
 | `morning_core` (早高峰 · 内城快送) | `core` + `mid_ring` | `210s` | `5单` / `¥2,400` | `dawn → noon` | `1.0×` / `1.30×` (`90s+`) |
-| `noon_ring` (午高峰 · 环城爆单) | 5th Ring + 4 near-outer hubs | `240s` | `7单` / `¥4,800` | `noon → sunset` | `1.30×` / `1.55×` (`100s+`) |
-| `storm_greater` (暴雨夜班 · 全境专送) | Full Greater Beijing (16 districts) | `270s` | `8单` / `¥8,500` | `night → storm → snow` | `1.75×` / `2.10×` (`120s+`) |
+| `noon_ring` (午高峰 · 环城爆单) | Mid-Ring + 4 near-outer hubs | `240s` | `7单` / `¥4,800` | `noon → sunset` | `1.30×` / `1.55×` (`100s+`) |
+| `storm_greater` (暴雨夜班 · 全境专送) | Full Map (16 districts) | `270s` | `8单` / `¥8,500` | `night → storm → snow` | `1.75×` / `2.10×` (`120s+`) |
 
 - **6 Upgradable Rig Modules (`COURIER_RIGS`, Lv.0–3)** + **2–3 Active Loadout Slots** (2 slots at Rank 1, 3 slots from Rank 2+, funded by persistent `courierProfile.courierFunds`, initial `¥600`, icons at `public/assets/icons/courier/rig-<id>.png`):
   - `cargo_expander` (扩容货箱): expands grid columns/rows & `+10/+20/+32 kg` max load.
@@ -95,7 +95,7 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 
 ### 5.2 Altitude/Load-Coupled Cargo Physics, 2D Pack & Route Planning
 
-- **15 Beijing Cargo Items (`COURIER_CARGO_ITEMS`, `public/assets/icons/courier/<id>.png`)** across **5 Traits (`CARGO_TRAIT_META`)**:
+- **15 City Cargo Items (`COURIER_CARGO_ITEMS`, `public/assets/icons/courier/<id>.webp`)** across **5 Traits (`CARGO_TRAIT_META`)**:
   - `hot` (热食): cools faster at `high` (`2.2×`) / `stratosphere` (`3.2×`) & `snow`/`storm`; retains heat at `low`/`ultra_low` and **reheats inside thermals (`+6%/s`)**.
   - `cold` (冷链): warms faster at `low`/`ultra_low` & `noon`/`dawn`; stays chilled at `high`, **rechills in `stratosphere` (`+5%/s`), `snow` (`+3%/s`), and water-skimming (`+4%/s`)**.
   - `fragile` (易碎): zero passive decay; damaged by high-G turns (`gForce > 2.6`), storm turbulence, Power Dive impact (`-28%`), and hull hits (`-32%`).
@@ -107,7 +107,7 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 
 ## 6. Hidden Enclaves, Relics, Eight Aircraft & 24 Skins
 
-- **2 Beijing Enclave Easter Eggs (`EnclaveDef`)**: Detached SE Qinghe exclaves (`qinghe-west-exclave` at `15362,16753` and `qinghe-east-exclave` at `16119,16541`), awarding Mythic bonuses, Passport/Postcard stamps, and Mode 2 `enclave_vault` crates.
+- **2 Hidden Enclave Easter Eggs (`EnclaveDef`)**: Detached SE island exclaves (`qinghe-west-exclave` at `15362,16753` and `qinghe-east-exclave` at `16119,16541`), awarding Mythic bonuses, Passport/Postcard stamps, and Mode 2 `enclave_vault` crates.
 - **20 Relics (`RARITY_META` & `src/data/upgrades.ts`)**: `common` (6), `rare` (6), `epic` (4, incl. `ground-effect-wings`), `legendary` (4, incl. `stratosphere-pinions`).
 - **Eight Aircraft across Five Flight Models (`src/data/aircraft.ts`, `src/game/flightModels.ts`, `AIRCRAFT_CARGO_SPECS`, `AIRCRAFT_COURIER_SPECS`)**:
 
@@ -115,9 +115,9 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 |---|---|---|---|---|---|
 | `swallow-kite` 沙燕风筝 | `fixed_wing` 经典气动 | `ultra_low` | `gale_snap` 御风旋涡 | `4×3` / `2×1` / `24 kg` | `4×3` (3温/3震) · `28 kg` · 旋风速取 (`+80%`半径瞬时取送) |
 | `red-biplane` 红星双翼 | `fixed_wing` 经典气动 | — | `barrel_ram` 铁翼滚筒 | `6×4` / `2×2` / `48 kg` | `6×4` (4温/6震) · `62 kg` · 铁翼护货 (易碎免冲击) |
-| `pigeon-jet` 京鸽喷气 | `fixed_wing` 经典气动 | — | `mach_burst` 音爆穿云 | `4×4` / `2×1` / `32 kg` | `4×4` (4温/2震) · `38 kg` · 音爆冻结 (暂停倒计时与温衰) |
-| `imperial-crane` 御风仙鹤 | `fixed_wing` 经典气动 | `stratosphere` | `celestial_phase` 九霄灵域 | `5×4` / `2×2` / `38 kg` | `5×4` (6温/4震) · `46 kg` · 灵域稳态 (热冷品相 `+18%`) |
-| `dragonfly-heli` 紫禁玄蜓 | `vtol` 垂起悬停 | — | `rotor_pulse` 旋翼震荡 | `5×5` / `2×2` / `52 kg` | `5×5` (5温/6震) · `58 kg` · 旋翼稳吊 (`+60%`半径瞬时悬停装卸+免震) |
+| `pigeon-jet` 云鸽喷气 | `fixed_wing` 经典气动 | — | `mach_burst` 音爆穿云 | `4×4` / `2×1` / `32 kg` | `4×4` (4温/2震) · `38 kg` · 音爆冻结 (暂停倒计时与温衰) |
+| `imperial-crane` 乘风仙鹤 | `fixed_wing` 经典气动 | `stratosphere` | `celestial_phase` 九霄灵域 | `5×4` / `2×2` / `38 kg` | `5×4` (6温/4震) · `46 kg` · 灵域稳态 (热冷品相 `+18%`) |
+| `dragonfly-heli` 玄玉蜻蜓 | `vtol` 垂起悬停 | — | `rotor_pulse` 旋翼震荡 | `5×5` / `2×2` / `52 kg` | `5×5` (5温/6震) · `58 kg` · 旋翼稳吊 (`+60%`半径瞬时悬停装卸+免震) |
 | `maglev-dart` 磁浮飞梭 | `drift_slingshot` 三段漂移 | — | `rail_warp` 磁轨折跃 | `4×4` / `2×1` / `30 kg` | `4×4` (3温/3震) · `34 kg` · 磁轨无阻 (无视载重+暂停倒计时+免过载) |
 | `rocket-pulse` 神机火龙 | `pulse_ballistic` 脉冲弹道 | `stratosphere` | `solar_nova` 炎龙冲霄 | `5×3` / `2×2` / `40 kg` | `5×3` (4温/2震) · `50 kg` · 炎龙免载 (无视载重+热食回温 `+12%/s`) |
 | `mech-ornithopter` 墨家机关鹏 | `ornithopter` 振翼扑动 | `ultra_low` | `chrono_talon` 墨影时停 | `5×4` / `2×2` / `36 kg` | `5×4` (5温/5震) · `42 kg` · 墨影护箱 (冻结温控/时限+免冲击+品相 `+12%`) |
@@ -135,8 +135,8 @@ Standalone 60 FPS aerial action-roguelite set over the full 2.5D pixel-art Great
 - `src/data/aircraft.ts`, `src/data/skins.ts`, `src/data/upgrades.ts`, `src/data/landmarks.ts`, `src/data/waterZones.ts`: 8-aircraft roster, 24-skin livery/exhaust catalog, 20 relics, landmarks, enclaves, wind corridors, thermals, and water zones.
 - `src/game/flightModels.ts`, `src/game/physics.ts`, `src/game/skills/registry.ts`: 4 bespoke flight models, continuous altitude kinematics, load-coupled drag/climb, and unified 8-skill registry.
 - `src/art/skinBaker.ts`, `src/art/imageSprites.ts`, `src/art/aircraftExhaust.ts`, `src/art/skillVfx.ts`, `src/art/aircraftVisualOverlays.ts`, `src/ui/HudMechanicGauge.tsx`: Procedural 24-skin canvas baker, 8 exhaust styles, bespoke rotor/drift/flap/skill VFX, and contextual mechanic HUD gauge.
-- `src/data/expeditionLoot.ts` & `src/data/expeditionZones.ts`: 32 Beijing collectibles, weighted loot rolling, 3 raid difficulties, 4 tactical gear items, 4 crate tiers, 7 extraction points, per-aircraft cargo specs, and 7 AI rival profiles.
-- `src/game/expedition/` (`cargoGrid.ts`, `crateSystem.ts`, `aiRivals.ts`, `extractionSystem.ts`), `src/game/expeditionStash.ts`, `src/game/modes/expeditionSession.ts`: Mode 2 simulation, 2D cargo packing, AI rivals/bounty, extraction loop, and persistent 京钞/珍宝馆 stash.
+- `src/data/expeditionLoot.ts` & `src/data/expeditionZones.ts`: Curated collectibles, weighted loot rolling, raid difficulties, tactical gear items, crate tiers, extraction points, per-aircraft cargo specs, and 7 AI rival profiles.
+- `src/game/expedition/` (`cargoGrid.ts`, `crateSystem.ts`, `aiRivals.ts`, `extractionSystem.ts`), `src/game/expeditionStash.ts`, `src/game/modes/expeditionSession.ts`: Mode 2 simulation, 2D cargo packing, AI rivals/bounty, extraction loop, and persistent 云钞/珍宝馆 stash.
 - `src/art/expeditionRenderer.ts`, `src/ui/ExpeditionHud.tsx`, `src/ui/CargoDrawer.tsx`, `src/ui/RaidPrepModal.tsx`, `src/ui/MuseumVaultModal.tsx`, `src/ui/ExpeditionSummaryPanel.tsx`, `src/styles/expedition-hud.css`, `src/styles/expedition-modals.css`: Mode 2 world rendering, HUD, cargo drawer, prep/museum/summary UI, and isolated styles.
 - `src/data/courierCatalog.ts`, `src/game/courier/` (`cargoPack.ts`, `orderBoard.ts`, `cargoPhysics.ts`, `courier.test.ts`, `courierInvariants.test.ts`), `src/game/courierCareer.ts`, `src/game/modes/courierSession.ts`: Mode 4 catalog, 2D compartmentalized packing, order board & route planner, altitude/load cargo physics, persistent career/rigs, and unit/fuzz gates.
 - `src/art/courierRenderer.ts`, `src/ui/CourierPrepModal.tsx`, `src/ui/CourierHud.tsx`, `src/ui/CourierTacticalDrawer.tsx`, `src/ui/CourierPackGrid.tsx`, `src/ui/CourierOrderBoard.tsx`, `src/ui/CourierSummaryPanel.tsx`, `src/styles/courier-hud.css`, `src/styles/courier-modals.css`: Mode 4 world rendering (route polyline, pickup/dropoff hubs, supply depots), HUD, full-pause tactical drawer, prep/summary UI, and isolated styles.

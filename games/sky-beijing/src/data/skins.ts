@@ -86,7 +86,7 @@ export const SKIN_ROSTER: readonly SkinSpec[] = [
     stageTheme: { bgTop: '#102042', bgBottom: '#070E1F', spotlightColor: 'rgba(37, 99, 235, 0.36)', ringColor: '#60F5FF', particleColor: '#F5C451' },
   },
 
-  // 3. 京鸽喷气 (pigeon-jet)
+  // 3. 云鸽喷气 (pigeon-jet)
   {
     id: 'pigeon-jet-default', aircraftId: 'pigeon-jet',
     nameZh: '青空音爆', nameEn: 'Azure Mach', rarity: 'common', seriesZh: '蓝天卫士',
@@ -125,7 +125,7 @@ export const SKIN_ROSTER: readonly SkinSpec[] = [
     stageTheme: { bgTop: '#161742', bgBottom: '#08091C', spotlightColor: 'rgba(99, 102, 241, 0.36)', ringColor: '#F5C451', particleColor: '#A5B4FC' },
   },
 
-  // 4. 御风仙鹤 (imperial-crane)
+  // 4. 乘风仙鹤 (imperial-crane)
   {
     id: 'imperial-crane-default', aircraftId: 'imperial-crane',
     nameZh: '玉羽金翎', nameEn: 'Ivory & Gold', rarity: 'common', seriesZh: '云端祥瑞',
@@ -164,7 +164,7 @@ export const SKIN_ROSTER: readonly SkinSpec[] = [
     stageTheme: { bgTop: '#0E2E2D', bgBottom: '#061515', spotlightColor: 'rgba(20, 184, 166, 0.36)', ringColor: '#FDE68A', particleColor: '#5EEAD4' },
   },
 
-  // 5. 紫禁玄蜓 (dragonfly-heli)
+  // 5. 玄玉蜻蜓 (dragonfly-heli)
   {
     id: 'dragonfly-heli-default', aircraftId: 'dragonfly-heli',
     nameZh: '玄玉蜻蜓', nameEn: 'Obsidian Jade', rarity: 'common', seriesZh: '墨玉玄甲',

@@ -76,7 +76,7 @@ export function renderSkywritingPortraitPostcard(
   ctx.fillText('彩绘', sx + 38, sy + 39);
   ctx.restore();
 
-  // 3. Large vertical Beijing Map + Artwork Viewport (964 × 1240)
+  // 3. Large vertical Aerial Map + Artwork Viewport (964 × 1240)
   const mapScope = drawBeijingTrailMap(
     ctx,
     58,

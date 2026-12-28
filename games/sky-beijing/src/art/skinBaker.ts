@@ -1,5 +1,5 @@
 /**
- * Procedural offscreen Canvas livery baker for Sky Beijing's 24-skin system.
+ * Procedural offscreen Canvas livery baker for Cloud Wings' 24-skin system.
  * Transforms each base aircraft PNG according to `SkinLiverySpec` (hue shift,
  * saturation, brightness, contrast, hybrid tint, metallic/gloss/ink/holographic
  * finish, and crisp silhouette-matched rim glow) while strictly preserving

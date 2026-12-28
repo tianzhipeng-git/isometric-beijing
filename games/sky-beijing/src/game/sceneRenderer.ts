@@ -1,5 +1,5 @@
 /**
- * Scene rendering pass for Sky Beijing:
+ * Scene rendering pass for Cloud Wings:
  * composites DZI MapRenderer, organic curved wind corridors, persistent Sky-Canvas
  * contrail paintings, thermal columns, Enclave mystery portals, Expedition Sky Vault
  * beacons, telegraphed hazards, stratosphere cloud deck, altitude-sorted world entities

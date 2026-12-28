@@ -1,7 +1,7 @@
 /**
  * Pure frontend Canvas timelapse recorder using `HTMLCanvasElement.captureStream(30)`
  * and `MediaRecorder`. Composites the pure gameplay canvas (zero React HUD) with a
- * subtle Beijing corner watermark onto an offscreen recording surface.
+ * subtle Cloud Wings corner watermark onto an offscreen recording surface.
  */
 
 import type { SkywritingVideoArtifact } from '../types';

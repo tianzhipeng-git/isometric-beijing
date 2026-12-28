@@ -13,7 +13,7 @@ type BoardKey = 'express' | 'expedition' | 'courier';
 
 const BOARD_TABS: readonly { key: BoardKey; label: string; unit: string }[] = [
   { key: 'express', label: '极速冲关', unit: '分' },
-  { key: 'expedition', label: '全境寻珍', unit: '京钞' },
+  { key: 'expedition', label: '全境寻珍', unit: '云钞' },
   { key: 'courier', label: '云端专送', unit: '收益' },
 ];
 

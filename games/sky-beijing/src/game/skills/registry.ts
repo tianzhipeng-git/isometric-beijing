@@ -1,5 +1,5 @@
 /**
- * Unified Active Skill Registry for Sky Beijing.
+ * Unified Active Skill Registry for Cloud Wings.
  * Consolidates skill metadata, declarative physics/collision/mode capabilities,
  * and minimal visual/activation hooks in one place so adding a new skill never
  * requires scattering `if (skillId === ...)` across 9 files.

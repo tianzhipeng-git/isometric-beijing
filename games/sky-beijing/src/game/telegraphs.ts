@@ -1,5 +1,5 @@
 /**
- * Data-driven Telegraph Registry for Sky Beijing.
+ * Data-driven Telegraph Registry for Cloud Wings.
  * Centralizes creation, trigger resolution, continuous force sampling, and rendering
  * for timed area hazards (`lightning_strike`, `crosswind_gust`, and future telegraphs).
  */

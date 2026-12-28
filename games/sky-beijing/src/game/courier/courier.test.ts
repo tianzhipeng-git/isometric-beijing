@@ -1,5 +1,5 @@
 /**
- * Unit tests for Mode 4 "京城专送" (`courier`):
+ * Unit tests for Mode 4 "云端专送" (`courier`):
  * - 2D compartmentalized delivery pack (auto-pack, 90° rotation, manual move, slot coverage, weight cap)
  * - Load-coupled flight physics (`climb_mult`, `boost_drain_mult`, heavy dive bonus)
  * - Altitude/weather/G-force cargo condition formulas & slot protection

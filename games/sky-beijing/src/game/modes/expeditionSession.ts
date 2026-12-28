@@ -1,5 +1,5 @@
 /**
- * Mode 2 Plugin: 全境寻珍 · 京城摸金撤离 (`expedition`).
+ * Mode 2 Plugin: 全境寻珍 · 云端摸金撤离 (`expedition`).
  * Slim session coordinator delegating runtime handlers to `expeditionSessionRuntime.ts`
  * and projections to `expeditionSessionHelpers.ts` (strictly <= 500 lines).
  */

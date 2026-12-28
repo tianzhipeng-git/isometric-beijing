@@ -1,5 +1,5 @@
 /**
- * Browser-injected DOM layout & interaction invariant checks for Sky Beijing UI Guardrail.
+ * Browser-injected DOM layout & interaction invariant checks for Cloud Wings UI Guardrail.
  * Covers 5 defect classes:
  *   C1_BANNER_BUDGET  - Transient banner intrusion (area/height/width) & duration budgets
  *   C2_LAYOUT_JITTER  - Dynamic readout width/position stability across digit changes

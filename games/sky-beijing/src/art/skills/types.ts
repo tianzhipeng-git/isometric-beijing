@@ -1,5 +1,5 @@
 /**
- * Shared types & skin-motif resolver for Sky Beijing active skill VFX.
+ * Shared types & skin-motif resolver for Cloud Wings active skill VFX.
  * Keeps assault/field skill renderers decoupled from skin data tables while
  * letting every Epic & Legendary skin tint and accent its active skill.
  */

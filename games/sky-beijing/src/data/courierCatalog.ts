@@ -1,6 +1,6 @@
 /**
- * Mode 4 "京城专送" static catalog:
- * 15 Beijing cargo items, 4 aircraft courier specs, 3 shift contracts,
+ * Mode 4 "云端专送" static catalog:
+ * 15 city cargo items, 4 aircraft courier specs, 3 shift contracts,
  * 6 persistent rig upgrades, and 5 supply depots anchored to verified landmarks.
  */
 

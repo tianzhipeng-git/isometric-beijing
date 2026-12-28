@@ -1,4 +1,4 @@
-# Sky Beijing 测试与验证体系
+# Cloud Wings 测试与验证体系
 
 面向后续 Coding Agent 的验证门禁速查文档，用于在改动后快速选择合适的回归方式并防止同类问题复发。
 

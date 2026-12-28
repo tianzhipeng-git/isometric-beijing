@@ -196,11 +196,18 @@ html[data-touch-device='true'] .touch-controls {
 html[data-mobile-landscape='true'] .tc-right-sector {
   right: max(12px, calc(var(--safe-right, 0px) + 8px));
   bottom: max(10px, calc(var(--safe-bottom, 0px) + 6px));
-  gap: 10px;
+  gap: 7px;
 }
 
-html[data-mobile-landscape='true'] .tc-col {
-  gap: 8px;
+html[data-mobile-landscape='true'] .tc-col,
+html[data-mobile-landscape='true'] .tc-alt-pair {
+  gap: 6px;
+}
+
+html[data-mobile-landscape='true'] .tc-btn {
+  width: 44px;
+  height: 44px;
+  font-size: 10px;
 }
 
 .tc-btn {
@@ -403,13 +410,30 @@ html[data-mobile-landscape='true'] .tc-col {
 }
 
 html[data-mobile-landscape='true'] .tc-btn--boost {
-  width: 58px;
-  height: 58px;
+  width: 52px;
+  height: 52px;
+  font-size: 11px;
 }
 
 html[data-mobile-landscape='true'] .tc-btn--alt {
-  width: 56px;
-  height: 54px;
+  width: 48px;
+  height: 48px;
+  font-size: 10.5px;
+}
+
+html[data-mobile-landscape='true'] .tc-btn--skill,
+html[data-mobile-landscape='true'] .tc-btn--fire {
+  width: 46px;
+  height: 46px;
+  font-size: 10px;
+}
+
+html[data-mobile-landscape='true'] .tc-btn--flare,
+html[data-mobile-landscape='true'] .tc-btn--dive,
+html[data-mobile-landscape='true'] .tc-btn--mode {
+  width: 44px;
+  height: 44px;
+  font-size: 10px;
 }
 
 @keyframes tc-pulse {

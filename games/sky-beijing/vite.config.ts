@@ -194,6 +194,18 @@ const GAME_ART_RE = /[\\/]src[\\/]art[\\/]/;
 const MEDIA_EXPORT_RE =
   /[\\/]src[\\/]game[\\/](postcard|postcardPortrait|postcardExpedition|canvasRecorder|skywritingSvg|skywritingAutopilot)\./;
 
+function toySdkInjectPlugin(): Plugin {
+  return {
+    name: 'cloud-wings-inject-toy-sdk',
+    transformIndexHtml(html) {
+      return html.replace(
+        '</head>',
+        '    <script src="//s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>\n  </head>'
+      );
+    },
+  };
+}
+
 export default defineConfig({
   base: process.env.VITE_BASE_PATH || '/',
   resolve: {
@@ -205,6 +217,7 @@ export default defineConfig({
     react(),
     serveRootScenesPlugin(),
     devErrorLogPlugin(),
+    ...(platformTarget === 'bilibili-toy' ? [toySdkInjectPlugin()] : []),
     ...(process.env.VITE_TARGET === 'cloudflare' ? [cloudflare()] : []),
   ],
   build: {

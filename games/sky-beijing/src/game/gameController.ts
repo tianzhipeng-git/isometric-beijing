@@ -1,5 +1,5 @@
 /**
- * Main GameController for SKY BEIJING · 京城飞翼.
+ * Main GameController for CLOUD WINGS · 云端飞翼.
  * Thin 60 FPS loop orchestrator delegating mode-specific rules, actions, and features
  * (Express 3-Act, Expedition Vaults, Free-Flight Sky-Canvas, etc.) to `WorldDirector` + `ModeSession`.
  */

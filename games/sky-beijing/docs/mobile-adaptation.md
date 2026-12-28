@@ -10,7 +10,7 @@
 |---|---|---|
 | **视口与横屏状态** | `index.html`、`src/ui/useMobileViewport.ts` | `viewport-fit=cover`、`visualViewport` 同步 `--app-w`/`--app-h`、在 `<html>` 维护 `data-mobile-landscape` / `data-touch-device`、拦截 iOS `gesturestart` 双指缩放。 |
 | **竖屏遮罩与自动暂停** | `src/ui/PortraitRotateOverlay.tsx`、`src/App.tsx` | 原生 `<dialog>.showModal()` Top Layer 遮罩（仅触屏竖屏弹出，压住 `ArcadeDialog`）；`pausedForPortraitRef` 驱动竖屏自动 `pause()`、横屏自动 `resume()`。 |
-| **安全区与横屏样式** | `src/styles/theme.css`、`src/styles/mobile-landscape.css` | `--safe-top/right/bottom/left`（`env(safe-area-inset-*)`）；手机横屏统一走 `[data-mobile-landscape="true"]`，顶栏单行、雷达迁至右上暂停钮下方、所有弹窗保持多列不折叠。 |
+| **安全区与横屏样式** | `src/styles/theme.css`、`src/styles/mobile-landscape.css`、`src/platform/bilibiliToy.ts` | `--safe-top/right/bottom/left` 取 `max(env(safe-area-inset-*), var(--platform-safe-*, 0px))`（B站 Toy 宿主经 `window.toy.getContainerState/onContainerChange` 注入）；手机横屏统一走 `[data-mobile-landscape="true"]`，顶栏单行、雷达迁至右上暂停钮下方、所有弹窗保持多列不折叠。 |
 | **触控配置与震动** | `src/game/mobileControlsConfig.ts` | 持久化 `localStorage['sky-beijing:mobile-controls-v1']`（`scheme: 'heading' \| 'rudder' \| 'drag'`、`floatingJoystick`、`expeditionAutoFire`、`hapticsEnabled`），变更派发 `sky-beijing:mobile-controls-changed`；安全封装 `haptic()`（iOS 静默降级）。 |
 | **输入隔离与防卡键** | `src/game/inputManager.ts` | Canvas 按 `pointerId` + `pointerType` 隔离（触屏默认忽略空白画布，仅 `drag` 模式启用）；`setVirtualHeading()` 支持 360° 航向摇杆并兼容 `drift_slingshot` 蓄力弹射；`resetAllInputs()` 在 `blur`/`pause`/`visibilitychange`/`pagehide`/切状态时清空全部输入与开火态。 |
 | **摇杆与动作扇区** | `src/ui/VirtualJoystick.tsx`、`src/ui/HudTouchControls.tsx`、`src/styles/touch-controls.css` | Pointer Events + `setPointerCapture` 独立追踪每个控件的 `activePointerId`；左手浮动/固定摇杆（死区 0.12、避让边缘侧滑返回）；右手分层动作扇区（喷射/技能/滑切升降/条件俯冲/模式动态槽）。 |

@@ -1,5 +1,5 @@
 /**
- * Procedural SFX synthesizer & sound cue bank for Sky Beijing (京城飞翼).
+ * Procedural SFX synthesizer & sound cue bank for Cloud Wings (云端飞翼).
  * Handles all arcade cues: boosted radar sonar chimes, snow-bell chimes,
  * altitude breakthroughs, Power Dive impact, Enclave imperial guzheng fanfare,
  * Act transitions, Expedition vaults, craft hot-swap, and Sky-Paint brush cues.

@@ -1,5 +1,5 @@
 /**
- * Mode 2 "全境寻珍 · 京城摸金撤离" Combat Data Tables.
+ * Mode 2 "全境寻珍 · 云端摸金撤离" Combat Data Tables.
  * Strictly Expedition-only weapon specs, per-aircraft combat affinities,
  * active-skill anti-spam combat profiles, and 5-archetype AI rival profiles.
  * Never mutates shared `AIRCRAFT_ROSTER` or other modes.

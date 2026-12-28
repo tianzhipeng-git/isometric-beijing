@@ -1,5 +1,5 @@
 /**
- * Mode 2 "全境寻珍 · 京城摸金撤离" TypeScript contracts.
+ * Mode 2 "全境寻珍 · 云端摸金撤离" TypeScript contracts.
  * Covers loot, contraband, relic sets, threat tiers, loadout/consumables,
  * hideout facilities, faction contracts, black market, cargo, and persistent stash v2.
  * Re-exports Combat & World Expedition sub-contracts as a single import surface.
@@ -119,7 +119,7 @@ export interface LootItemDef {
   itemKind: LootItemKind;
   gridW: 1 | 2 | 3;
   gridH: 1 | 2 | 3;
-  /** Base valuation in 京钞 (¥). */
+  /** Base valuation in 云钞 (¥). */
   baseValue: number;
   weight: number;
   scanDurationSec: number;

@@ -1,6 +1,6 @@
 /**
- * Mode 1: 京城急递 · 三幕冲关 (`express`) contract generation, delivery scoring,
- * unmistakable 3-Act transitions (皇城晨钟 -> 环城逐风 -> 雷雪决战), Stop 10 Victory,
+ * Mode 1: 极速冲关 · 三幕航线 (`express`) contract generation, delivery scoring,
+ * unmistakable 3-Act transitions (古堡晨钟 -> 环城逐风 -> 雷雪决战), Stop 10 Victory,
  * and Endless Overdrive weather cycling.
  */
 

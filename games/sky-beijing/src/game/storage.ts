@@ -1,5 +1,5 @@
 /**
- * Safe localStorage persistence for Sky Beijing high scores, Expedition Daily Medals,
+ * Safe localStorage persistence for Cloud Wings high scores, Expedition Daily Medals,
  * per-aircraft Mastery Badges, 38-landmark Stamp Passport, 2 Hidden Enclaves, and audio settings.
  */
 
@@ -492,7 +492,7 @@ export function recordStampDiscovery(
   return { progress: next, isNew: !alreadyStamped, skyCoinsGained: claim.gained };
 }
 
-/** Persists a hidden Beijing Enclave discovery immediately (with one-time 航券 discovery reward). */
+/** Persists a hidden Enclave discovery immediately (with one-time 航券 discovery reward). */
 export function recordEnclaveDiscovery(
   current: PersistedProgress,
   enclaveId: string
@@ -526,7 +526,7 @@ export function deductAndSaveRaidCost(
   return { ok: true, progress: next, cost: res.cost };
 }
 
-/** Credits (or debits) 京钞 in persistent Mode 2 stash and saves immediately. */
+/** Credits (or debits) 云钞 in persistent Mode 2 stash and saves immediately. */
 export function addAndSaveJingchao(
   current: PersistedProgress,
   amount: number

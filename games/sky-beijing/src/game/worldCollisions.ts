@@ -1,7 +1,7 @@
 /**
  * Data-driven entity movement, collision, pickup/negative-item resolution,
  * pixel-accurate Water-Skimming, Active Skill combat/vacuum fields, Magnet Tethers,
- * Chain-Lightning Aura, and Telegraph Registry execution for Sky Beijing.
+ * Chain-Lightning Aura, and Telegraph Registry execution for Cloud Wings.
  */
 
 import { AIRCRAFT_BY_ID } from '../data/aircraft';

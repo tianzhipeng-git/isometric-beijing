@@ -1,5 +1,5 @@
 /**
- * World-space beacon & zone marker renderers for Sky Beijing:
+ * World-space beacon & zone marker renderers for Cloud Wings:
  * - Rising thermal updraft spirals (`drawThermalColumn`)
  * - Pulsing delivery drop-zone rings (`drawDeliveryZone`)
  * - Expedition multi-tier Sky Vault beacons (`drawExpeditionVaultBeacon`)
@@ -167,7 +167,7 @@ export function drawExpeditionVaultBeacon(
 }
 
 /**
- * Renders an Enclave Mystery Easter-Egg portal (北京隐藏飞地):
+ * Renders an Enclave Mystery Easter-Egg portal (全境隐藏飞地):
  * shimmering imperial golden-jade octagonal seal with orbiting spirit runes.
  */
 export function drawEnclaveMysteryPortal(

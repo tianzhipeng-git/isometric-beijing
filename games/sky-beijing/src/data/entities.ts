@@ -1,5 +1,5 @@
 /**
- * Declarative Entity Catalog & Mode Spawn Profiles for Sky Beijing.
+ * Declarative Entity Catalog & Mode Spawn Profiles for Cloud Wings.
  * Single source of truth for world entity roles, polarities, collision capabilities,
  * default spawn parameters, visual metadata, and declarative effect payloads.
  */

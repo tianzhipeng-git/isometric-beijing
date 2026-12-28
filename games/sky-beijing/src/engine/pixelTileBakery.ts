@@ -9,7 +9,7 @@ import type { DziLayerSpec, TileMetrics } from './dzi';
 import type { Pixel16StyleParams } from './mapStyleConfig';
 import type { TileDrawable } from './tileCache';
 
-// Curated 32-color retro arcade palette harmonized with Sky Beijing's aircraft sprites.
+// Curated 32-color retro arcade palette harmonized with Cloud Wings' aircraft sprites.
 const RETRO_PALETTE: ReadonlyArray<readonly [number, number, number]> = [
   // Deep indigo-plum shadows (3)
   [28, 24, 38], [48, 42, 64], [74, 68, 92],

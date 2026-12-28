@@ -21,7 +21,7 @@ import { TitleOverlay } from './ui/TitleOverlay';
 import { FlightHud } from './ui/FlightHud';
 import { AppModals } from './ui/AppModals';
 import { PortraitRotateOverlay } from './ui/PortraitRotateOverlay';
-import { useMobileViewport } from './ui/useMobileViewport';
+import { applyPlatformSafeArea, useMobileViewport } from './ui/useMobileViewport';
 import './styles/mobile-landscape.css';
 
 export function App() {
@@ -74,11 +74,13 @@ export function App() {
     };
   }, []);
 
-  // Platform init, user profile, cloud save sync, and visibilitychange flush
+  // Platform init, safe-area sync, user profile, cloud save sync, and visibilitychange flush
   useEffect(() => {
     let cancelled = false;
+    let unsubSafeArea: (() => void) | null = null;
     void platform.init().then(async () => {
       if (cancelled) return;
+      unsubSafeArea = platform.onSafeAreaChange(applyPlatformSafeArea);
       if (platform.capabilities.auth) {
         const user = await platform.getUser().catch(() => null);
         if (!cancelled) setPlatformUser(user);
@@ -96,7 +98,11 @@ export function App() {
       }
     };
     document.addEventListener('visibilitychange', onVisibilityChange);
-    return () => { cancelled = true; document.removeEventListener('visibilitychange', onVisibilityChange); };
+    return () => {
+      cancelled = true;
+      unsubSafeArea?.();
+      document.removeEventListener('visibilitychange', onVisibilityChange);
+    };
   }, []);
 
   // Flush cloud save & submit leaderboard score once per settled run
@@ -115,6 +121,7 @@ export function App() {
   }, [snapshot]);
 
   const handleRequestLocation = useCallback(() => {
+    if (!platform.capabilities.geolocation) return;
     setSpawnLocation((prev) => ({ ...prev, status: 'locating' }));
     void requestBeijingGeolocation().then((result) => {
       setSpawnLocation(result);

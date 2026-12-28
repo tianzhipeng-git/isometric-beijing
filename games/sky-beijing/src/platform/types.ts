@@ -12,6 +12,7 @@ export interface PlatformCapabilities {
   auth: boolean;
   freeDrawingModes: boolean;
   mapViewer: boolean;
+  geolocation: boolean;
 }
 
 export interface LeaderboardEntry {
@@ -22,10 +23,18 @@ export interface LeaderboardEntry {
   isSelf?: boolean;
 }
 
+export interface SafeAreaInsets {
+  top: number;
+  right: number;
+  bottom: number;
+  left: number;
+}
+
 export interface PlatformAdapter {
   readonly id: PlatformId;
   readonly capabilities: PlatformCapabilities;
   init(): Promise<void>;
+  onSafeAreaChange(listener: (insets: SafeAreaInsets) => void): () => void;
   getUser(): Promise<PlatformUser | null>;
   loadCloudSave(): Promise<string | null>;
   saveCloudSave(serializedJson: string): Promise<void>;

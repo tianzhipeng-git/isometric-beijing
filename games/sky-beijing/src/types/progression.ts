@@ -1,5 +1,5 @@
 /**
- * Aircraft, Active Skill, Unified Rarity, and Roguelite Upgrade contracts for Sky Beijing.
+ * Aircraft, Active Skill, Unified Rarity, and Roguelite Upgrade contracts for Cloud Wings.
  */
 
 import type { BurstPreset, SoundEventId } from './core';

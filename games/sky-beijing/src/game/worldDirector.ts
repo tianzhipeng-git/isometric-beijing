@@ -1,5 +1,5 @@
 /**
- * Shared aerial world simulation & ModeSession host for Sky Beijing.
+ * Shared aerial world simulation & ModeSession host for Cloud Wings.
  * Owns reusable world state (entities, telegraphs, weather, water/thermal/wind collisions,
  * stamps, enclaves, stunts, combo/fever, trail, RNG) and delegates mode-specific lifecycle
  * to `this.session: ModeSession` created via `MODE_REGISTRY`.

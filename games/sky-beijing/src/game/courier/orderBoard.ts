@@ -1,5 +1,5 @@
 /**
- * Mode 4 "京城专送" dynamic order board, corridor alignment scorer,
+ * Mode 4 "云端专送" dynamic order board, corridor alignment scorer,
  * strict pickup-before-dropoff waypoint queue, and smart route planner.
  */
 

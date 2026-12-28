@@ -1,7 +1,7 @@
 /**
- * Renders a shareable 1200x675 Beijing Pixel Flight Postcard PNG onto an offscreen canvas.
- * Supports full unlocked Greater Beijing dynamic framing (postcardMap.ts), luminous
- * calligraphic Sky-Canvas artwork ("京城航迹画卷"), Enclave Discovery imperial stamps,
+ * Renders a shareable 1200x675 Cloud Wings Pixel Flight Postcard PNG onto an offscreen canvas.
+ * Supports full unlocked map dynamic framing (postcardMap.ts), luminous
+ * calligraphic Sky-Canvas artwork ("云端航迹画卷"), Enclave Discovery stamps,
  * Expedition Daily Medals, all modes & outcomes, aircraft sprite, and vermilion seals.
  */
 
@@ -43,7 +43,7 @@ const STUNT_NAME_ZH: Record<StuntId, string> = {
 };
 
 /**
- * Generates a PNG data URL for the completed run's Beijing Air Mail Flight Postcard.
+ * Generates a PNG data URL for the completed run's Cloud Wings Air Mail Flight Postcard.
  * Uses clean DZI map tiles from `mapRenderer` (never the live gameplay canvas).
  * Returns `{ dataUrl: null, pendingTiles: 0 }` when invoked without Canvas2D.
  */

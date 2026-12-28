@@ -1,5 +1,5 @@
 /**
- * Mode 1 Plugin: 京城急递 · 三幕冲关 (`express`).
+ * Mode 1 Plugin: 极速冲关 · 三幕航线 (`express`).
  * Owns active contracts, 3-Act transitions, Endless Overdrive, and Express summary/markers.
  */
 

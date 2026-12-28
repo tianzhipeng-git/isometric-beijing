@@ -54,3 +54,5 @@ data/city-coarse/
 data/city-fine/
 # Local LoRA training datasets, checkpoints, and run artifacts
 data/train/
+
+games/sky-beijing/docs/todo.md

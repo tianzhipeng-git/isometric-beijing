@@ -220,7 +220,7 @@
 
 .cr-drawer-backdrop {
   position: absolute; inset: 0; display: grid; place-items: center; padding: 14px;
-  background: rgba(8, 12, 20, 0.62); backdrop-filter: blur(5px); pointer-events: auto; z-index: 32;
+  background: rgba(8, 12, 20, 0.62); backdrop-filter: blur(5px); pointer-events: auto; z-index: 45;
 }
 .cr-drawer {
   width: min(96vw, 1020px); max-height: min(94dvh, 800px);

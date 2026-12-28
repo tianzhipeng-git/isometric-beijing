@@ -1,5 +1,5 @@
 /**
- * Mode 2 "全境寻珍 · 京城摸金撤离" World-Space Canvas Renderer.
+ * Mode 2 "全境寻珍 · 云端摸金撤离" World-Space Canvas Renderer.
  * Composites district effects (searchlights/lockdowns), asymmetric extraction pads,
  * interactables, crates/bags (`expeditionCrateRenderer.ts`), combat layers, rivals,
  * world events, scan arcs, and extraction beams in 3 z-layers.

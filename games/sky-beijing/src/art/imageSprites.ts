@@ -1,5 +1,5 @@
 /**
- * Transparent WebP sprite registry & async preloader for Sky Beijing.
+ * Transparent WebP sprite registry & async preloader for Cloud Wings.
  * Derives aircraft/skin sprite files from `SKIN_ROSTER` and loads world-entity
  * sprites from `public/assets/sprites/`, baking alpha-silhouette ground shadow canvases.
  * Safe in browser, Vite dev/build, and Vitest Node/jsdom (graceful `null` fallback).

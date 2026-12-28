@@ -1,5 +1,5 @@
 /**
- * Pixel-art sprite registry & high-level renderers for all 4 Sky Beijing aircraft
+ * Pixel-art sprite registry & high-level renderers for all 4 Cloud Wings aircraft
  * and all 9 DESIGN.md world entities.
  *
  * Aircraft sprites face UP (-Y) in pixel-grid coordinates; `drawAircraft()` rotates

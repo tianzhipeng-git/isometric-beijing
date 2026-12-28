@@ -1,4 +1,4 @@
-# Sky Beijing 资源加工管线与静态发布说明
+# Cloud Wings 资源加工管线与静态发布说明
 
 面向后续 Coding Agent 的速查文档。
 

@@ -1,5 +1,5 @@
 /**
- * High-craft Player Aircraft Renderer for Sky Beijing.
+ * High-craft Player Aircraft Renderer for Cloud Wings.
  * - Renders livery-baked 24-skin aircraft sprites with 2.5D directional banking,
  *   expressive climb/dive pitch kinematics, and altitude-reactive NW ground shadows.
  * - Renders bespoke flight-model animations:

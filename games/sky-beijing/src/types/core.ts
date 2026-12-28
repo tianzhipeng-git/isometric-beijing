@@ -1,5 +1,5 @@
 /**
- * Core spatial, altitude, weather, mode, outcome, and event contracts for Sky Beijing (京城飞翼).
+ * Core spatial, altitude, weather, mode, outcome, and event contracts for Cloud Wings (云端飞翼).
  */
 
 export interface WorldCoord {

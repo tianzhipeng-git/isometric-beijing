@@ -1,5 +1,5 @@
 /**
- * Mode 4 "京城专送" (`courier`) TypeScript contracts.
+ * Mode 4 "云端专送" (`courier`) TypeScript contracts.
  * Covers cargo traits, compartmentalized 2D delivery pack, aircraft courier specs,
  * shifts, persistent rig upgrades, dynamic orders, route waypoints, depots & HUD state.
  */

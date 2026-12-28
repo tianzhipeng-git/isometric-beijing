@@ -7,4 +7,5 @@ export type {
   PlatformCapabilities,
   PlatformId,
   PlatformUser,
+  SafeAreaInsets,
 } from './types';

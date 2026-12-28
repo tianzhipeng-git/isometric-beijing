@@ -1,5 +1,5 @@
 /**
- * Shared TypeScript contracts for Sky Beijing (京城飞翼).
+ * Shared TypeScript contracts for Cloud Wings (云端飞翼).
  * Single source of truth barrel re-exporting core, progression, and world contracts.
  */
 

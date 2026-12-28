@@ -1,5 +1,5 @@
 /**
- * Honor-of-Kings-grade procedural Aura & Orbital VFX renderer for Sky Beijing skins.
+ * Honor-of-Kings-grade procedural Aura & Orbital VFX renderer for Cloud Wings skins.
  * Re-exports `drawSkinOverdrive` from `src/art/skinOverdriveRenderer.ts` so both
  * in-flight `aircraftRenderer.ts` and Hangar `SkinShowcaseCanvas.tsx` share one import.
  *

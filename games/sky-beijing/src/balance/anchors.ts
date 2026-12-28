@@ -1,7 +1,7 @@
 /**
  * Economy & Balance Design Constitution (Single Source of Truth).
  * Every aircraft price, upgrade cost, skin price, VPM payout, exchange rate,
- * and physical safety clamp across Sky Beijing derives strictly from these anchors.
+ * and physical safety clamp across Cloud Wings derives strictly from these anchors.
  */
 
 import type {

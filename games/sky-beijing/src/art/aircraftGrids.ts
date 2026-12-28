@@ -1,5 +1,5 @@
 /**
- * Handcrafted 18×18 multi-frame pixel-art sprite matrices for all 4 Sky Beijing aircraft.
+ * Handcrafted 18×18 multi-frame pixel-art sprite matrices for all 4 Cloud Wings aircraft.
  * Each craft includes level + left-bank silhouettes (right-bank mirrored cleanly) and
  * 2 propulsion/tail animation frames. Sprites face UP (-Y).
  */

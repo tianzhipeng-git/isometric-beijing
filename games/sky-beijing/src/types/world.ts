@@ -1,6 +1,6 @@
 /**
  * World geography, Express Acts, Expedition Vaults, Enclaves, Sky-Canvas Painting,
- * and Postcard contracts for Sky Beijing (京城飞翼).
+ * and Postcard contracts for Cloud Wings (云端飞翼).
  */
 
 import type {
@@ -31,9 +31,9 @@ export interface LandmarkDef {
   nameEn: string;
   district: string;
   category: LandmarkCategory;
-  /** Spatial tier for Expedition multipliers & outer-Beijing economy. */
+  /** Spatial tier for Expedition multipliers & outer-region economy. */
   regionTier: RegionTier;
-  /** Preferred Express Act tier (1 = Imperial Core, 2 = Mid-Ring, 3 = Greater Beijing Climax). */
+  /** Preferred Express Act tier (1 = City Core, 2 = Mid-Ring, 3 = Outer Region Climax). */
   actTier: 1 | 2 | 3;
   coord: WorldCoord;
   fineCoord: WorldCoord | null;

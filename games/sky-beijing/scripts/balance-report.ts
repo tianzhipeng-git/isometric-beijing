@@ -38,7 +38,7 @@ function fmtHr(v: number | null): string {
 export function runBalanceReport(): void {
   const line = '='.repeat(86);
   console.log(line);
-  console.log(` SKY BEIJING — ECONOMY & BALANCE AUDIT REPORT (TARGET_VPM=${TARGET_VPM}/min, ±${Math.round(VPM_TOLERANCE_RATIO * 100)}%)`);
+  console.log(` CLOUD WINGS — ECONOMY & BALANCE AUDIT REPORT (TARGET_VPM=${TARGET_VPM}/min, ±${Math.round(VPM_TOLERANCE_RATIO * 100)}%)`);
   console.log(line);
 
   // 1. Aircraft Pricing
@@ -70,7 +70,7 @@ export function runBalanceReport(): void {
   // 3. Cross-Mode VPM & Exchange No-Arbitrage Matrix
   console.log('\n[3] CROSS-MODE VPM FAIRNESS & EXCHANGE AUDIT');
   console.log(
-    `  Exchange Rates: 京钞 ${EXCHANGE_CONTRACTS.jingchao.sourcePerSkyCoin.toLocaleString()}:1 (floor ${EXCHANGE_CONTRACTS.jingchao.reserveFloor.toLocaleString()}) | 运费 ${EXCHANGE_CONTRACTS.courierFunds.sourcePerSkyCoin}:1 (floor ${EXCHANGE_CONTRACTS.courierFunds.reserveFloor.toLocaleString()})`
+    `  Exchange Rates: 云钞 ${EXCHANGE_CONTRACTS.jingchao.sourcePerSkyCoin.toLocaleString()}:1 (floor ${EXCHANGE_CONTRACTS.jingchao.reserveFloor.toLocaleString()}) | 运费 ${EXCHANGE_CONTRACTS.courierFunds.sourcePerSkyCoin}:1 (floor ${EXCHANGE_CONTRACTS.courierFunds.reserveFloor.toLocaleString()})`
   );
   console.log('  Mode       | Difficulty         | Tier | Target | Direct | Exch  | Total  | Dev%    | OK');
   console.log('  ' + '-'.repeat(84));

@@ -1,6 +1,6 @@
 /**
  * Thin barrel re-exporting shared skill VFX types and all 16 dual-layer
- * (`Under` + `Over`) active skill renderers for Sky Beijing's 8 aircraft.
+ * (`Under` + `Over`) active skill renderers for Cloud Wings' 8 aircraft.
  */
 
 export {

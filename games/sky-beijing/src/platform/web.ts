@@ -6,6 +6,7 @@ const WEB_CAPABILITIES: PlatformCapabilities = {
   auth: false,
   freeDrawingModes: true,
   mapViewer: true,
+  geolocation: true,
 };
 
 export function createWebPlatformAdapter(): PlatformAdapter {
@@ -13,6 +14,9 @@ export function createWebPlatformAdapter(): PlatformAdapter {
     id: 'web',
     capabilities: WEB_CAPABILITIES,
     async init(): Promise<void> {},
+    onSafeAreaChange(): () => void {
+      return () => {};
+    },
     async getUser(): Promise<PlatformUser | null> {
       return null;
     },

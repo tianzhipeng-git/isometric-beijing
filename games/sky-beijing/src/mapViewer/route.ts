@@ -1,5 +1,5 @@
 /**
- * Route helpers for the standalone Beijing Map Viewer (`/map` or `#/map`).
+ * Route helpers for the standalone Cloud Wings Map Viewer (`/map` or `#/map`).
  */
 
 function getNormalizedBaseUrl(): string {

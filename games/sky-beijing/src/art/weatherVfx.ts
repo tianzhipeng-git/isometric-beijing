@@ -1,6 +1,6 @@
 /**
  * Atmospheric weather, snow, stratosphere cloud-deck, and altitude-breakthrough VFX
- * for Sky Beijing.
+ * for Cloud Wings.
  * - Eliminates hard-edged translucent white ovals from sky layers.
  * - Delivers multi-layer parallax snow (bokeh foreground, crisp mid flakes, wind flurries).
  * - Renders starry indigo stratosphere shift + soft volumetric cloud deck beneath craft.
@@ -149,7 +149,7 @@ export interface SnowOverlayParams {
 }
 
 /**
- * Renders multi-layer parallax Beijing snowfall ("瑞雪京城"):
+ * Renders multi-layer parallax snowfall ("瑞雪纷飞"):
  * - Far wind-blown diagonal snow flurries
  * - Mid-layer crisp crystalline snowflakes with gentle horizontal sway
  * - Soft bokeh foreground snow orbs

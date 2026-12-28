@@ -1,5 +1,5 @@
 /**
- * Randomized fuzz invariant gate for Mode 4 "京城专送" (`courier`).
+ * Randomized fuzz invariant gate for Mode 4 "云端专送" (`courier`).
  * Covers all 3 shifts × all 4 aircraft with randomized flight controls, drawer slow-mo,
  * order accepts, parcel moves/rotations/auto-pack, waypoint reorders/smart-sort,
  * low-altitude pickups/dropoffs/depots, active skills, and shift settlement.

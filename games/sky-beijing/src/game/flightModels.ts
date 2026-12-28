@@ -1,5 +1,5 @@
 /**
- * 4 Bespoke Arcade Flight Models for Sky Beijing (京城飞翼):
+ * 4 Bespoke Arcade Flight Models for Cloud Wings (云端飞翼):
  *  - `vtol` (`dragonfly-heli`): near-zero hover, 360° zero-radius pivot, lateral strafe, auto-hover, vector dash + downwash
  *  - `drift_slingshot` (`maglev-dart`): 3-stage drift-charge slingshot (cyan/gold/violet) + magnetic rail-lock
  *  - `pulse_ballistic` (`rocket-pulse`): hold-to-pressurize aiming & release-to-detonate Rocket Blast + smooth inertial coast
