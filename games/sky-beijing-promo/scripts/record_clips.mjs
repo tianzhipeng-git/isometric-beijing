@@ -414,7 +414,7 @@ async function main() {
       `
     );
 
-    // 9. Mode: Aerial Courier (京城专送)
+    // 9. Mode: Aerial Courier (云端专送)
     await recordClip(
       cdp, uploadBase, '09-mode-courier',
       `
