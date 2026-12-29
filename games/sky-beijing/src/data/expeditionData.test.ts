@@ -4,14 +4,21 @@ import type { LootZoneTier, RaidDifficultyId } from '../types/expedition';
 import { ALL_AIRCRAFT_IDS } from './aircraft';
 import { BEIJING_ENCLAVES, ENCLAVE_BY_ID, LANDMARK_BY_ID } from './landmarks';
 import {
+  GENDOU_HIDDEN_RED_IDS,
   KEYCARD_ITEM_IDS,
   LOOT_BY_ID,
   LOOT_TABLE,
   RELIC_SETS,
   SALVAGE_ITEM_IDS,
   rollCrateLoot,
+  rollGendouCrateLoot,
   rollSingleLoot,
 } from './expeditionLoot';
+import {
+  CrateSystem,
+  GENDOU_DOWNTOWN_CRATE_COORD,
+  GENDOU_DOWNTOWN_CRATE_ID,
+} from '../game/expedition/crateSystem';
 import {
   EXPEDITION_CONSUMABLES,
   EXPEDITION_WEAPONS,
@@ -37,11 +44,11 @@ function makeSeededRng(seed: number): () => number {
 }
 
 describe('Expedition Loot Table, Sets & Meta Catalog Contracts', () => {
-  it('contains 52 unique curated items covering collectibles, contraband, keycards, and salvage', () => {
-    expect(LOOT_TABLE).toHaveLength(52);
+  it('contains 54 unique curated items covering collectibles, hidden Gendou reds, contraband, keycards, and salvage', () => {
+    expect(LOOT_TABLE).toHaveLength(54);
     const uniqueIds = new Set(LOOT_TABLE.map((item) => item.id));
-    expect(uniqueIds.size).toBe(52);
-    expect(Object.keys(LOOT_BY_ID)).toHaveLength(52);
+    expect(uniqueIds.size).toBe(54);
+    expect(Object.keys(LOOT_BY_ID)).toHaveLength(54);
 
     const contraband = LOOT_TABLE.filter((i) => i.itemKind === 'contraband');
     expect(contraband).toHaveLength(6);
@@ -197,6 +204,58 @@ describe('Monte Carlo Loot Roll Distribution', () => {
       expect(items.length).toBeLessThanOrEqual(5);
       const redIds = items.filter((item) => item.rarity === 'red').map((item) => item.id);
       expect(new Set(redIds).size).toBe(redIds.length);
+    }
+  });
+
+  it('keeps 大麻花 and 任记熏鸡 out of normal Beijing crate rolls and drops them at high rate in 哏儿都主城 crate', () => {
+    const hiddenSet = new Set<string>(GENDOU_HIDDEN_RED_IDS);
+    expect(LOOT_BY_ID['gendou-giant-twist']?.nameZh).toBe('大麻花');
+    expect(LOOT_BY_ID['renji-smoked-chicken']?.nameZh).toBe('任记熏鸡');
+    for (const id of GENDOU_HIDDEN_RED_IDS) {
+      const item = LOOT_BY_ID[id];
+      expect(item.rarity).toBe('red');
+      expect(item.exclusivePool).toBe('gendou');
+      expect(`${item.nameZh}${item.loreZh}`).not.toMatch(/天津|武清|蓟州|宝坻|宁河|北辰|东丽|西青|和平|河西|河东|南开|河北|红桥|滨海|静海/);
+    }
+
+    // Standard Beijing crates never drop hidden Gendou reds
+    const rngStd = makeSeededRng(2026);
+    for (const zone of ['core', 'mid_ring', 'outer', 'enclave'] as const) {
+      for (let i = 0; i < 400; i++) {
+        const items = rollCrateLoot({ zone, difficultyId: 'blackout_apex', crateTier: 'enclave_vault', rng: rngStd });
+        expect(items.some((it) => hiddenSet.has(it.id))).toBe(false);
+      }
+    }
+
+    // Dedicated 哏儿都主城 crate rolls hidden reds at high rate (~90% any, ~60% each)
+    const rngGendou = makeSeededRng(777);
+    const TRIALS = 1000;
+    let anyHidden = 0;
+    let twistHits = 0;
+    let chickenHits = 0;
+    for (let i = 0; i < TRIALS; i++) {
+      const items = rollGendouCrateLoot('ring_expedition', 0, rngGendou);
+      const ids = items.map((it) => it.id);
+      const redIds = items.filter((it) => it.rarity === 'red').map((it) => it.id);
+      expect(new Set(redIds).size).toBe(redIds.length);
+      const hasTwist = ids.includes('gendou-giant-twist');
+      const hasChicken = ids.includes('renji-smoked-chicken');
+      if (hasTwist) twistHits++;
+      if (hasChicken) chickenHits++;
+      if (hasTwist || hasChicken) anyHidden++;
+    }
+    expect(anyHidden / TRIALS).toBeGreaterThanOrEqual(0.8);
+    expect(twistHits / TRIALS).toBeGreaterThanOrEqual(0.45);
+    expect(chickenHits / TRIALS).toBeGreaterThanOrEqual(0.45);
+
+    // CrateSystem spawns the dedicated 哏儿都主城 crate at the exact reachable coord across all difficulties
+    for (const diff of ['hutong_knife', 'ring_expedition', 'classified_beijing', 'blackout_apex'] as const) {
+      const sys = new CrateSystem(diff, makeSeededRng(314));
+      const crate = sys.getCrates().find((c) => c.id === GENDOU_DOWNTOWN_CRATE_ID);
+      expect(crate).toBeDefined();
+      expect(crate!.tier).toBe('enclave_vault');
+      expect(crate!.coord).toEqual(GENDOU_DOWNTOWN_CRATE_COORD);
+      expect(crate!.items.length).toBeGreaterThanOrEqual(4);
     }
   });
 });

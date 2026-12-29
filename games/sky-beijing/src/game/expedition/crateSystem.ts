@@ -5,7 +5,7 @@
  */
 
 import { getDistrictForLandmark } from '../../data/expeditionDistricts';
-import { LOOT_BY_ID, LOOT_BY_RARITY, rollCrateLoot } from '../../data/expeditionLoot';
+import { LOOT_BY_ID, LOOT_BY_RARITY, rollCrateLoot, rollGendouCrateLoot } from '../../data/expeditionLoot';
 import { CRATE_BY_TIER, EXTRACTION_POINTS } from '../../data/expeditionZones';
 import { ENCLAVE_BY_ID, LANDMARKS } from '../../data/landmarks';
 import {
@@ -31,13 +31,9 @@ import type { FlightState } from '../physics';
 const DECAY_SEC = 1.5;
 const BAG_TTL_SEC = 45;
 const BAG_PICKUP_SQ = 88 * 88;
-const SCAN_PULSE_INTERVAL: Record<LootRarity, number> = {
-  green: 0.16,
-  blue: 0.2,
-  purple: 0.24,
-  gold: 0.28,
-  red: 0.34,
-};
+export const GENDOU_DOWNTOWN_CRATE_ID = 'crate-gendou-downtown';
+export const GENDOU_DOWNTOWN_CRATE_COORD: WorldCoord = { x: 12867, y: 17335 };
+const SCAN_PULSE_INTERVAL: Record<LootRarity, number> = { green: 0.16, blue: 0.2, purple: 0.24, gold: 0.28, red: 0.34 };
 
 export interface RevealedLootItem {
   crate: ActiveCrate;
@@ -221,37 +217,22 @@ export class CrateSystem {
         const tier = pickCrateTier(zone, district.id, difficultyId, rng);
         const angle = rng() * Math.PI * 2;
         const dist = 18 + rng() * 18;
-        const items = rollCrateLoot({
-          zone,
-          difficultyId,
-          crateTier: tier,
-          districtId: district.id,
-          landmarkId: lm.id,
-          highTierBonus: this.highTierBonus,
-          rng,
-        });
-        const rawCoord = clampCoord({
-          x: lm.coord.x + Math.cos(angle) * dist,
-          y: lm.coord.y + Math.sin(angle) * dist,
-        });
-        const safeCoord = pushOutsideExclusionZones(
-          rawCoord,
-          CRATE_BY_TIER[tier].searchRadius,
-          exclusionZones
-        );
+        const items = rollCrateLoot({ zone, difficultyId, crateTier: tier, districtId: district.id, landmarkId: lm.id, highTierBonus: this.highTierBonus, rng });
+        const rawCoord = clampCoord({ x: lm.coord.x + Math.cos(angle) * dist, y: lm.coord.y + Math.sin(angle) * dist });
+        const safeCoord = pushOutsideExclusionZones(rawCoord, CRATE_BY_TIER[tier].searchRadius, exclusionZones);
         this.crates.push({
-          id: `crate-${this.nextCrateSeq++}`,
-          tier,
-          zone,
-          districtId: district.id,
-          landmarkId: lm.id,
-          coord: safeCoord,
-          items: buildSlots(items),
-          opened: false,
-          depleted: items.length === 0,
+          id: `crate-${this.nextCrateSeq++}`, tier, zone, districtId: district.id, landmarkId: lm.id,
+          coord: safeCoord, items: buildSlots(items), opened: false, depleted: items.length === 0,
         });
       }
     }
+
+    const gendouItems = rollGendouCrateLoot(difficultyId, this.highTierBonus, rng);
+    this.crates.push({
+      id: GENDOU_DOWNTOWN_CRATE_ID, tier: 'enclave_vault', zone: 'enclave', districtId: 'outer_suburbs',
+      coord: pushOutsideExclusionZones(clampCoord(GENDOU_DOWNTOWN_CRATE_COORD), CRATE_BY_TIER.enclave_vault.searchRadius, exclusionZones),
+      items: buildSlots(gendouItems), opened: false, depleted: gendouItems.length === 0,
+    });
   }
 
   /** Spawns an idempotent `enclave_vault` on Qinghe discovery with high `qinghe-secret-dossier` affinity. */

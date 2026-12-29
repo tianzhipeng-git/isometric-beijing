@@ -12,6 +12,7 @@ import {
   THERMAL_ZONES,
   WATER_ZONES,
 } from '../data/landmarks';
+import { findTianjinRegionAt } from '../data/tianjinRegions';
 import type { FlightCamera } from '../engine/camera';
 import type {
   CourierHudState,
@@ -71,6 +72,7 @@ export function buildHudSnapshot(p: HudBuildParams): HudSnapshot {
   } = p;
   const playerCoord = { x: flight.x, y: flight.y };
   const nearest = director.getNearestLandmark(playerCoord);
+  const tianjinRegion = findTianjinRegionAt(playerCoord.x, playerCoord.y);
   const markers = director.getMarkers(playerCoord);
   const primaryMarkerId = markers.find((m) => m.isPrimary)?.id ?? null;
   const expeditionBeacons = director.getExpeditionBeacons(playerCoord);
@@ -255,10 +257,18 @@ export function buildHudSnapshot(p: HudBuildParams): HudSnapshot {
     activeTelegraphsCount: director.telegraphs.length,
     lightningWarningActive,
     crosswindWarningActive,
-    currentDistrict: nearest.landmark.district,
-    nearestLandmarkId: nearest.distPx <= 320 ? nearest.landmark.id : null,
-    nearestLandmarkNameZh: nearest.distPx <= 320 ? nearest.landmark.nameZh : null,
-    nearestLandmarkNameEn: nearest.distPx <= 320 ? nearest.landmark.nameEn : null,
+    currentDistrict: tianjinRegion ? tianjinRegion.districtName : nearest.landmark.district,
+    nearestLandmarkId: tianjinRegion ? null : nearest.distPx <= 320 ? nearest.landmark.id : null,
+    nearestLandmarkNameZh: tianjinRegion
+      ? tianjinRegion.regionLabel
+      : nearest.distPx <= 320
+        ? nearest.landmark.nameZh
+        : null,
+    nearestLandmarkNameEn: tianjinRegion
+      ? tianjinRegion.regionLabelEn
+      : nearest.distPx <= 320
+        ? nearest.landmark.nameEn
+        : null,
     activeContracts,
     primaryContract: activeContracts.find((c) => c.isPrimary) ?? activeContracts[0] ?? null,
     compassTargets,

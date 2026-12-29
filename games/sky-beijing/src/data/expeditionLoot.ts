@@ -1,6 +1,7 @@
 /**
- * 52 curated Beijing Expedition items (all with pre-rendered 128×128 transparent WebP icons):
+ * 54 curated Greater Beijing Expedition items (all with pre-rendered 128×128 transparent WebP icons):
  * - 32 original Beijing collectibles
+ * - 2 hidden Gendou red collectibles (`exclusivePool: 'gendou'`)
  * - 8 district-exclusive specialty relics
  * - 6 volatile high-risk contraband items (`safeBoxAllowed: false`)
  * - 4 district vault keycards (`keycard`)
@@ -27,6 +28,7 @@ interface MakeItemExtra {
   itemKind?: LootItemKind;
   enclaveIds?: readonly string[];
   districtIds?: readonly ExpeditionDistrictId[];
+  exclusivePool?: string;
   safeBoxAllowed?: boolean;
   volatility?: ContrabandSpec;
   keycardTargetDistrictId?: ExpeditionDistrictId;
@@ -63,6 +65,7 @@ function makeItem(
     landmarkIds,
     ...(extra.enclaveIds ? { enclaveIds: extra.enclaveIds } : {}),
     ...(extra.districtIds ? { districtIds: extra.districtIds } : {}),
+    ...(extra.exclusivePool ? { exclusivePool: extra.exclusivePool } : {}),
     ...(extra.safeBoxAllowed !== undefined ? { safeBoxAllowed: extra.safeBoxAllowed } : {}),
     ...(extra.volatility ? { volatility: extra.volatility } : {}),
     ...(extra.keycardTargetDistrictId ? { keycardTargetDistrictId: extra.keycardTargetDistrictId } : {}),
@@ -100,6 +103,14 @@ export const LOOT_TABLE: readonly LootItemDef[] = [
   makeItem('cbd-vault-gold-case', '花瓶绝密金砖箱', 'red', 2, 3, 880_000, 8.5, 2.0,
     'mid_ring', ['cbd-china-zun'], '满载足金金条的钛合金密码箱，沉重而耀眼。',
     { districtIds: ['cbd_canyon'], setId: 'olympic_metro' }),
+
+  // --- HIDDEN GENDOU REDS (2 — exclusive to 哏儿都主城 vault crate) ---
+  makeItem('gendou-giant-twist', '大麻花', 'red', 2, 1, 1_880_000, 2.6, 2.2,
+    'enclave', [], '哏儿都老字号非遗巨型什锦麻花，金黄酥脆香飘十里，藏家重金难求。',
+    { exclusivePool: 'gendou' }),
+  makeItem('renji-smoked-chicken', '任记熏鸡', 'red', 2, 2, 1_760_000, 3.2, 2.15,
+    'enclave', [], '哏儿都百年秘卤松柏熏鸡，枣红油亮骨酥肉香，黑市常年高价悬赏。',
+    { exclusivePool: 'gendou' }),
 
   // --- GOLD (8) ---
   makeItem('temple-cobalt-finial', '蓝顶琉璃宝顶', 'gold', 2, 2, 520_000, 3.6, 1.5,
@@ -316,12 +327,19 @@ export const SALVAGE_ITEM_IDS: readonly string[] = LOOT_TABLE
   .filter((i) => i.itemKind === 'salvage')
   .map((i) => i.id);
 
+export const GENDOU_HIDDEN_RED_IDS = [
+  'gendou-giant-twist',
+  'renji-smoked-chicken',
+] as const;
+
+const STANDARD_LOOT_TABLE = LOOT_TABLE.filter((i) => !i.exclusivePool);
+
 export const LOOT_BY_RARITY: Record<LootRarity, readonly LootItemDef[]> = {
-  green: LOOT_TABLE.filter((i) => i.rarity === 'green'),
-  blue: LOOT_TABLE.filter((i) => i.rarity === 'blue'),
-  purple: LOOT_TABLE.filter((i) => i.rarity === 'purple'),
-  gold: LOOT_TABLE.filter((i) => i.rarity === 'gold'),
-  red: LOOT_TABLE.filter((i) => i.rarity === 'red'),
+  green: STANDARD_LOOT_TABLE.filter((i) => i.rarity === 'green'),
+  blue: STANDARD_LOOT_TABLE.filter((i) => i.rarity === 'blue'),
+  purple: STANDARD_LOOT_TABLE.filter((i) => i.rarity === 'purple'),
+  gold: STANDARD_LOOT_TABLE.filter((i) => i.rarity === 'gold'),
+  red: STANDARD_LOOT_TABLE.filter((i) => i.rarity === 'red'),
 };
 
 export const RELIC_SETS: readonly RelicSetDef[] = [
@@ -528,6 +546,31 @@ export function rollCrateLoot(options: RollCrateLootOptions): LootItemDef[] {
     const item = rollSingleLoot({ ...options, crateTier, rng }, rolledRedIds);
     if (item.rarity === 'red') rolledRedIds.add(item.id);
     results.push(item);
+  }
+  return results;
+}
+
+/** Rolls the dedicated 哏儿都主城 vault crate with high probability (~90%) for hidden reds 大麻花 / 任记熏鸡. */
+export function rollGendouCrateLoot(
+  difficultyId: RaidDifficultyId,
+  highTierBonus = 0,
+  rng: () => number = Math.random
+): LootItemDef[] {
+  const results = rollCrateLoot({
+    zone: 'enclave',
+    difficultyId,
+    crateTier: 'enclave_vault',
+    highTierBonus: highTierBonus + 0.4,
+    rng,
+  });
+  const firstIdx = rng() < 0.5 ? 0 : 1;
+  const primary = LOOT_BY_ID[GENDOU_HIDDEN_RED_IDS[firstIdx]];
+  const secondary = LOOT_BY_ID[GENDOU_HIDDEN_RED_IDS[1 - firstIdx]];
+  if (primary && results.length > 0 && rng() < 0.9) {
+    results[results.length - 1] = primary;
+    if (secondary && results.length > 1 && rng() < 0.35) {
+      results[results.length - 2] = secondary;
+    }
   }
   return results;
 }

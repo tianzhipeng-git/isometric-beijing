@@ -130,6 +130,8 @@ export interface LootItemDef {
   landmarkIds: readonly string[];
   enclaveIds?: readonly string[];
   districtIds?: readonly ExpeditionDistrictId[];
+  /** Hidden/exclusive loot pool tag (excluded from standard Beijing crate rolls). */
+  exclusivePool?: string;
   /** Defaults to true; `false` forbids placing volatile contraband inside Safe Box. */
   safeBoxAllowed?: boolean;
   volatility?: ContrabandSpec;

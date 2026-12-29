@@ -437,10 +437,10 @@ export const MAP_CONSTANTS = {
   FINE_SCALE: 8,
   METERS_PER_COARSE_PX: 12.5,
   SHADOW_DIR: { x: -0.6, y: -0.8 },
-  /** Full Greater Beijing playable coarse bounds (soft wind-turnback reaches all 16 districts + SE enclaves). */
-  FULL_WORLD_BOUNDS: { minX: 400, maxX: 17000, minY: 250, maxY: 17200 } as const,
+  /** Full Greater Beijing + southeast neighbor playable coarse bounds (soft wind-turnback reaches all districts, SE enclaves, and 哏儿都主城). */
+  FULL_WORLD_BOUNDS: { minX: 400, maxX: 17000, minY: 250, maxY: 17360 } as const,
   /** Absolute hard clamp inside the 17408×17408 coarse tile canvas. */
-  HARD_WORLD_BOUNDS: { minX: 128, maxX: 17280, minY: 128, maxY: 17280 } as const,
+  HARD_WORLD_BOUNDS: { minX: 128, maxX: 17280, minY: 128, maxY: 17392 } as const,
   /** Safe urban high-detail region (strictly inside FINE_BOUNDS) for randomized default takeoff. */
   RANDOM_SPAWN_BOUNDS: { minX: 6300, maxX: 8150, minY: 9600, maxY: 11450 } as const,
   /** Forbidden City Hall of Supreme Harmony in coarse world coordinates (map center reference). */
